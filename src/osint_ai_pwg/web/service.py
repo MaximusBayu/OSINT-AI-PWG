@@ -15,6 +15,7 @@ from osint_ai_pwg.collect.store import save_observations
 from osint_ai_pwg.collect.verify import verify_observations
 from osint_ai_pwg.evaluate.metrics import guess_number
 from osint_ai_pwg.guess.prompt import build_passllm_object
+from osint_ai_pwg.normalize.consistency import find_conflicts
 from osint_ai_pwg.normalize.normalize import normalize
 from osint_ai_pwg.normalize.summary import confidence_tier, profile_summary
 from osint_ai_pwg.personas.schema import GroundTruth, validate
@@ -172,6 +173,9 @@ def _assemble_result(
             for f, pf in osint_profile.fields.items()
         },
         "profile_summary": profile_summary(osint_profile),
+        "profile_warnings": find_conflicts(
+            {f: pf.value for f, pf in osint_profile.fields.items()}
+        ),
         "budget": _BUDGET,
         "conditions": conditions_out,
         "export": _export_entry(gt, osint_profile, gt_profile),

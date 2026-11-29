@@ -23,6 +23,7 @@ from pathlib import Path
 
 from osint_ai_pwg.collect.store import load_observations
 from osint_ai_pwg.guess.prompt import build_passllm_object
+from osint_ai_pwg.normalize.consistency import find_conflicts
 from osint_ai_pwg.normalize.normalize import normalize
 from osint_ai_pwg.normalize.summary import avg_confidence
 from osint_ai_pwg.personas.schema import GroundTruth
@@ -87,6 +88,7 @@ def main() -> None:
             "prompt_keys": sorted(obj),
             "avg_confidence": round(avg_confidence(profile), 3),
             "provenance": {f: pf.provenance for f, pf in profile.fields.items()},
+            "conflicts": find_conflicts({f: pf.value for f, pf in profile.fields.items()}),
             "empty_fields": sorted(set(profile.fields) - set(obj)),
         })
 
