@@ -57,6 +57,9 @@ def main() -> None:
     ap.add_argument("--targets", nargs="+", default=["max", "t01", "t11"])
     ap.add_argument("--condition", default="C3", choices=["C2", "C3"])
     ap.add_argument("--variants", default="full,projected")
+    ap.add_argument("--prompt-dir", type=Path, default=None,
+                    help="Read the prompt actually sent from <dir>/<target>.jsonl instead of "
+                         "rebuilding it from ground truth, which is wrong for C2.")
     args = ap.parse_args()
 
     header = f"{'target':6} {'variant':10} {'keys':5} {'passllm':8} {'ci':5} {'expand':7} {'hybrid':7} {'hit100':7} {'hit1000':8}"
@@ -85,7 +88,11 @@ def main() -> None:
             e_rank = expanded.index(gt.password) + 1 if gt.password in expanded else None
             hybrid = list(dict.fromkeys(expanded + passwords))
             h_rank = rank_of(hybrid, gt.password)
-            keys = len(build_passllm_object(profile, condition, project_to_trained=project))
+            if args.prompt_dir is not None and (args.prompt_dir / f"{target}.jsonl").exists():
+                prompt = json.loads((args.prompt_dir / f"{target}.jsonl").read_text().splitlines()[0])
+                keys = len(prompt)
+            else:
+                keys = len(build_passllm_object(profile, condition, project_to_trained=project))
             print(f"{target:6} {variant:10} {keys:<5} {str(p_rank):8} {str(p_rank_ci):5} "
                   f"{str(e_rank):7} {str(h_rank):7} "
                   f"{str(bool(p_rank and p_rank <= 100)):7} {str(bool(p_rank and p_rank <= 1000)):8}")
