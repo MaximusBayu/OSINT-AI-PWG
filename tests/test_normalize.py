@@ -17,24 +17,25 @@ def test_grade_for() -> None:
 
 
 def test_agreement_raises_confidence() -> None:
-    one = normalize([_obs("username", "rina48", "sherlock:github")])
+    # Independent sources, not account checkers: see test_dependence for why.
+    one = normalize([_obs("name", "Rina Wati", "theharvester:bing")])
     three = normalize([
-        _obs("username", "rina48", "sherlock:github"),
-        _obs("username", "rina48", "sherlock:twitter"),
-        _obs("username", "rina48", "sherlock:linkedin"),
+        _obs("name", "Rina Wati", "theharvester:bing"),
+        _obs("name", "Rina Wati", "github_api:user"),
+        _obs("name", "Rina Wati", "tavily:search"),
     ])
-    assert three.fields["username"].sources == 3
-    assert three.fields["username"].confidence > one.fields["username"].confidence
+    assert three.fields["name"].sources == 3
+    assert three.fields["name"].confidence > one.fields["name"].confidence
 
 
 def test_conflict_resolved_by_support() -> None:
     obs = [
-        _obs("email", "a@x", "holehe:twitter.com", FieldGroup.CONTACT),
-        _obs("email", "a@x", "holehe:spotify.com", FieldGroup.CONTACT),
-        _obs("email", "b@x", "theharvester:bing", FieldGroup.CONTACT),
+        _obs("email", "a@x", "theharvester:bing", FieldGroup.CONTACT),
+        _obs("email", "a@x", "tavily:search", FieldGroup.CONTACT),
+        _obs("email", "b@x", "github_api:user", FieldGroup.CONTACT),
     ]
     prof = normalize(obs)
-    assert prof.fields["email"].value == "a@x"   # 2 sources beat 1
+    assert prof.fields["email"].value == "a@x"   # 2 independent sources beat 1
     assert prof.fields["email"].sources == 2
 
 

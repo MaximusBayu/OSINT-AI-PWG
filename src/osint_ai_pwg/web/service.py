@@ -250,7 +250,11 @@ def run_real(
             pct = 10 + int(65 * state["done"] / total)
             progress(pct, f"collect — {name} timed out")
 
-    observations = collect_target(target_id, seed, collectors, timeout_s=120, on_collector=on_collector)
+    collector_status: dict[str, dict] = {}
+    observations = collect_target(
+        target_id, seed, collectors, timeout_s=120, on_collector=on_collector,
+        status_sink=collector_status,
+    )
     if verify_links:
         progress(76, "verify — checking proof links")
         observations, dropped, _ = verify_observations(observations)
@@ -259,6 +263,7 @@ def run_real(
         save_observations(target_id, observations, Path(obs_dir))
     progress(80, "normalize — dedupe + confidence scoring")
     result = _assemble_result(gt, seed, observations, engine, mode="real", real_guesses=real_guesses)
+    result["collector_status"] = collector_status
     progress(98, "guess + evaluate — complete")
     return result
 
