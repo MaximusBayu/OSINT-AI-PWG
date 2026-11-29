@@ -95,7 +95,8 @@ class ProfileReaderCollector(Collector):
         timeout: float = 15.0,
         max_pages: int = 5,
     ) -> None:
-        self.templates = dict(templates or DEFAULT_TEMPLATES)
+        # An explicit empty dict means no templates, not the default set.
+        self.templates = dict(DEFAULT_TEMPLATES if templates is None else templates)
         self.extractor = extractor or HeuristicExtractor()
         self.structured = structured if structured is not None else StructuredExtractor()
         self._fetch = fetcher or self._http_get
