@@ -23,6 +23,7 @@ from osint_ai_pwg.schemas import Directness, FieldGroup, Observation
 
 # Public pages worth reading for a handle. Ordered by how often they carry a real bio.
 DEFAULT_TEMPLATES: dict[str, str] = {
+    "github": "https://github.com/{username}",
     "aboutme": "https://about.me/{username}",
     "github_pages": "https://{username}.github.io",
     "devto": "https://dev.to/{username}",
