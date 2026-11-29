@@ -118,6 +118,7 @@ def test_registry_general_plus_region(tmp_path: Path) -> None:
     assert {"sherlock", "holehe", "maigret", "linkedin", "github"} <= names
     # no region -> general tools only
     base = {"sherlock", "holehe", "maigret", "h8mail", "tavily", "profile-reader",
+            "bluesky", "mastodon",
             "nexfil", "github-api", "ghunt", "instaloader", "toutatis"}
     assert {c.name for c in build_collectors(region=None, config_path=cfg)} == base
 
@@ -128,6 +129,7 @@ def test_registry_includes_hosted_services_when_urls_given() -> None:
     assert {"sherlock", "holehe", "maigret", "spiderfoot", "theharvester"} <= names
     # no URLs -> hosted services stay out
     base = {"sherlock", "holehe", "maigret", "h8mail", "tavily", "profile-reader",
+            "bluesky", "mastodon",
             "nexfil", "github-api", "ghunt", "instaloader", "toutatis"}
     assert {c.name for c in build_collectors()} == base
 
