@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import urllib.error
 import urllib.request
+from urllib.parse import urlparse
 from collections.abc import Callable
 from html.parser import HTMLParser
 
@@ -110,10 +111,20 @@ class ProfileReaderCollector(Collector):
             return r.read(2_000_000).decode(charset, errors="replace")
 
     def _urls(self, seed: dict[str, str]) -> list[tuple[str, str]]:
+        # Explicit pages first. A planted or personal page has no username template, so
+        # the run has to be able to say where it is.
+        urls: list[tuple[str, str]] = []
+        explicit = seed.get("profile_urls") or ""
+        if isinstance(explicit, str):
+            explicit = [u for u in explicit.replace(";", ",").split(",")]
+        for url in explicit:
+            url = url.strip()
+            if url.startswith(("http://", "https://")):
+                urls.append((urlparse(url).netloc or "explicit", url))
+
         username = seed.get("username")
         if not username:
-            return []
-        urls = []
+            return urls[: self.max_pages]
         for platform, template in self.templates.items():
             try:
                 urls.append((platform, template.format(username=username)))

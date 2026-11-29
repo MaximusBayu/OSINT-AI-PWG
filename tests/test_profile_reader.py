@@ -94,3 +94,18 @@ def test_reader_failure_is_silent_and_empty() -> None:
 
 def test_reader_is_not_query_echo() -> None:
     assert not is_query_echo("profile-reader:aboutme")
+
+
+def test_explicit_profile_url_is_read() -> None:
+    """A planted page has no username template, so the run must be able to name it."""
+    seen: list[str] = []
+
+    def fetcher(url: str) -> str:
+        seen.append(url)
+        return PAGE
+
+    collector = ProfileReaderCollector(templates={}, fetcher=fetcher)
+    obs = collector.collect("t11", {"username": "rina", "profile_urls": "https://rina.example/about"})
+    assert seen == ["https://rina.example/about"]
+    assert {o.field for o in obs} >= {"birth_year", "city"}
+    assert all(o.url == "https://rina.example/about" for o in obs)
