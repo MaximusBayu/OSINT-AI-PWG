@@ -124,7 +124,7 @@ def _assemble_result(
     `[{"password", "confidence", "log_score"}]`, imported from Colab. When present for a
     condition, the real guesses are used for the crack verdict instead of the demo engine.
     """
-    osint_profile = normalize(observations, gt.footprint_tier)
+    osint_profile = normalize(observations, gt.footprint_tier, seeds=seed)
     gt_profile = _gt_profile(gt)
     real = real_guesses or {}
 
@@ -166,6 +166,7 @@ def _assemble_result(
                 "value": pf.value,
                 "confidence": round(pf.confidence, 3),
                 "sources": pf.sources,
+                "provenance": pf.provenance,
                 "tier": confidence_tier(pf.confidence),
             }
             for f, pf in osint_profile.fields.items()

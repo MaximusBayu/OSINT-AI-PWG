@@ -23,6 +23,7 @@ from osint_ai_pwg.collect.tools.holehe import HoleheCollector
 from osint_ai_pwg.collect.tools.maigret import MaigretCollector
 from osint_ai_pwg.collect.tools.sherlock import SherlockCollector
 from osint_ai_pwg.collect.tools.spiderfoot import SpiderFootCollector
+from osint_ai_pwg.collect.tools.profile_reader import ProfileReaderCollector
 from osint_ai_pwg.collect.tools.tavily import TavilyCollector
 from osint_ai_pwg.collect.tools.theharvester import TheHarvesterCollector
 
@@ -51,6 +52,7 @@ def build_collectors(
     """
     collectors: list[Collector] = [
         TavilyCollector(),
+        ProfileReaderCollector(),
         SherlockCollector(runner),
         HoleheCollector(runner),
         MaigretCollector(),

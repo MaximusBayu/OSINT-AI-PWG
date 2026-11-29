@@ -29,6 +29,15 @@ from osint_ai_pwg.personas.schema import GroundTruth
 from osint_ai_pwg.schemas import Condition
 
 
+def _seed_values(gt: GroundTruth) -> dict[str, str]:
+    """Identifiers the collection run starts from: identity fields, not the password."""
+    flat: dict[str, str] = {}
+    for group in gt.pii.values():
+        if isinstance(group, dict):
+            flat.update({k: str(v) for k, v in group.items() if v})
+    return {f: flat[f] for f in ("name", "username", "email") if flat.get(f)}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build C2 PassLLM input files.")
     ap.add_argument("--targets", nargs="+", required=True)
@@ -53,11 +62,18 @@ def main() -> None:
             continue
 
         tier = None
+        seeds: dict[str, str] = {}
         gt_path = args.gt_dir / f"{target}.json"
         if gt_path.exists():
-            tier = GroundTruth.load(gt_path).footprint_tier
+            gt = GroundTruth.load(gt_path)
+            tier = gt.footprint_tier
+            seeds = _seed_values(gt)
 
-        profile = normalize(observations, footprint_tier=tier) if tier else normalize(observations)
+        profile = (
+            normalize(observations, footprint_tier=tier, seeds=seeds)
+            if tier
+            else normalize(observations, seeds=seeds)
+        )
         obj = build_passllm_object(profile, Condition.C2)
         (args.out / f"{target}.jsonl").write_text(
             json.dumps(obj, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -70,6 +86,7 @@ def main() -> None:
             "fields": sorted(profile.fields),
             "prompt_keys": sorted(obj),
             "avg_confidence": round(avg_confidence(profile), 3),
+            "provenance": {f: pf.provenance for f, pf in profile.fields.items()},
             "empty_fields": sorted(set(profile.fields) - set(obj)),
         })
 

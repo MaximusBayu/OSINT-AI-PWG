@@ -108,3 +108,26 @@ def test_orchestrator_records_each_collector() -> None:
     assert status["ok_tool"]["observations"] == 1
     assert status["broken_tool"]["status"] == "error"
     assert "RuntimeError" in status["broken_tool"]["error"]
+
+
+def test_seed_value_wins_over_a_nickname_on_a_page() -> None:
+    """A GitHub display name must not displace the name the participant gave us."""
+    obs = [
+        _obs("name", "Maximus Bayu Proudiasto", "nexfil:github.com"),
+        _obs("name", "Yura", "profile-reader:github"),
+    ]
+    prof = normalize(obs, seeds={"name": "Maximus Bayu Proudiasto"})
+    assert prof.fields["name"].value == "Maximus Bayu Proudiasto"
+    assert prof.fields["name"].provenance == "seed"
+    assert prof.fields["name"].confidence == 1.0
+
+
+def test_discovered_value_is_labelled_evidence() -> None:
+    prof = normalize([_obs("city", "Bandung", "profile-reader:github")])
+    assert prof.fields["city"].provenance == "evidence"
+    assert prof.fields["city"].confidence < 1.0
+
+
+def test_echo_only_value_is_labelled_echo() -> None:
+    prof = normalize([_obs("username", "rina48", "sherlock:github")])
+    assert prof.fields["username"].provenance == "echo"

@@ -12,6 +12,7 @@ it is not inferred from what OSINT happened to recover.
 from __future__ import annotations
 
 from collections import defaultdict
+from collections.abc import Mapping
 
 from osint_ai_pwg.normalize.confidence import DIRECTNESS_SCORE, confidence
 from osint_ai_pwg.normalize.dependence import is_query_echo
@@ -25,13 +26,19 @@ from osint_ai_pwg.schemas import (
 )
 
 
-def _resolve_field(obs_list: list[Observation]) -> tuple[str, int, str, Directness]:
+def _resolve_field(
+    obs_list: list[Observation], seed_values: frozenset[str] = frozenset()
+) -> tuple[str, int, str, Directness, str]:
     """Pick the best-supported value for one field and its confidence inputs.
 
-    Returns (value, n_independent_sources, best_grade, directness). Agreement and
-    directness are computed from independent evidence only. An account existence
-    checker that returns the string we queried is not a second source, it is the
-    first one repeated (see normalize.dependence), so it cannot raise either signal.
+    Returns (value, n_independent_sources, best_grade, directness, provenance).
+    Agreement and directness are computed from independent evidence only. An account
+    existence checker that returns the string we queried is not a second source, it is
+    the first one repeated (see normalize.dependence), so it cannot raise either signal.
+
+    Values the target supplied as seeds outrank everything: they are inputs to the
+    study, not findings, and a nickname on a profile page must not displace the name
+    the participant gave us.
     """
     sources_by_value: dict[str, set[str]] = defaultdict(set)
     grades_by_value: dict[str, list[str]] = defaultdict(list)
@@ -47,11 +54,16 @@ def _resolve_field(obs_list: list[Observation]) -> tuple[str, int, str, Directne
             independent_by_value[o.value].add(o.source)
             independent_directness[o.value].append(o.directness)
 
-    def score(v: str) -> tuple[int, int, int]:
-        # Independent support outranks echo, then total support, then source grade.
-        # A value seen once on a page beats a value we queried forty times.
+    # Computed after the loop: sources_by_value is empty until every observation is in.
+    # Seeds are matched per field, so a username echoed into the name field cannot pass
+    # itself off as the name we were given.
+    seed_hits = {v for v in sources_by_value if v.strip().casefold() in seed_values}
+
+    def score(v: str) -> tuple[int, int, int, int]:
+        # Seed first (it is given), then independent support, then echo, then grade.
         best_grade = min(grades_by_value[v])
-        return (len(independent_by_value[v]), len(sources_by_value[v]), -ord(best_grade))
+        return (int(v in seed_hits), len(independent_by_value[v]),
+                len(sources_by_value[v]), -ord(best_grade))
 
     best = max(sources_by_value, key=score)
     n = len(independent_by_value[best])
@@ -64,25 +76,45 @@ def _resolve_field(obs_list: list[Observation]) -> tuple[str, int, str, Directne
     else:
         # Everything that "confirmed" this value was the query echoed back.
         directness = Directness.INFERRED
-    return best, n, grade, directness
+    if best in seed_hits:
+        provenance = "seed"
+    elif independent_by_value[best]:
+        provenance = "evidence"
+    else:
+        provenance = "echo"
+    return best, n, grade, directness, provenance
 
 
 def normalize(
     observations: list[Observation],
     footprint_tier: FootprintTier = FootprintTier.MODERATE,
+    seeds: Mapping[str, str] | None = None,
 ) -> NormalizedProfile:
-    """Build the normalized profile from a target's observations."""
+    """Build the normalized profile from a target's observations.
+
+    `seeds` are the identifiers the run started from. They let the resolver mark
+    values the target supplied rather than discovered, and stop an account checker
+    from passing its own query off as corroboration.
+    """
+    seed_map = {
+        k: frozenset({v.strip().casefold()}) for k, v in (seeds or {}).items() if v
+    }
     by_field: dict[str, list[Observation]] = defaultdict(list)
     for o in observations:
         by_field[o.field].append(o)
 
     fields: dict[str, ProfileField] = {}
     for field, lst in by_field.items():
-        value, n, grade, directness = _resolve_field(lst)
+        value, n, grade, directness, provenance = _resolve_field(
+            lst, seed_map.get(field, frozenset())
+        )
+        # A seed value is not evidence about the person, it is what they gave us.
+        conf = 1.0 if provenance == "seed" else confidence(grade, n, directness)
         fields[field] = ProfileField(
             value=value,
-            confidence=confidence(grade, n, directness),
+            confidence=conf,
             sources=n,
+            provenance=provenance,
         )
 
     target_id = observations[0].target_id if observations else ""

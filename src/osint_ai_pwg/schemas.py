@@ -106,11 +106,17 @@ class Observation:
 
 @dataclass
 class ProfileField:
-    """One normalized field with its confidence."""
+    """One normalized field with its confidence and where the value came from.
+
+    provenance separates what we were given from what we discovered: "seed" is an
+    identifier the target supplied to the study, "evidence" is a page that states it,
+    "echo" is a service that only repeated our query back.
+    """
 
     value: str
     confidence: float         # [0, 1]
     sources: int              # count of independent sources that concurred
+    provenance: str = "evidence"
 
 
 @dataclass
