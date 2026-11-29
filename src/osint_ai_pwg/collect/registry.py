@@ -24,6 +24,7 @@ from osint_ai_pwg.collect.tools.maigret import MaigretCollector
 from osint_ai_pwg.collect.tools.sherlock import SherlockCollector
 from osint_ai_pwg.collect.tools.spiderfoot import SpiderFootCollector
 from osint_ai_pwg.collect.tools.fediverse import BlueskyCollector, MastodonCollector
+from osint_ai_pwg.collect.tools.instagram_graph import InstagramGraphCollector
 from osint_ai_pwg.collect.tools.profile_reader import ProfileReaderCollector
 from osint_ai_pwg.collect.tools.tavily import TavilyCollector
 from osint_ai_pwg.collect.tools.theharvester import TheHarvesterCollector
@@ -44,6 +45,8 @@ def build_collectors(
     runner=None,
     spiderfoot_url: str | None = None,
     theharvester_url: str | None = None,
+    instagram_token: str | None = None,
+    instagram_user_id: str | None = None,
 ) -> list[Collector]:
     """General tools + any region scrapers configured for `region`.
 
@@ -70,6 +73,9 @@ def build_collectors(
         collectors.append(SpiderFootCollector(spiderfoot_url))
     if theharvester_url:
         collectors.append(TheHarvesterCollector(theharvester_url))
+    if instagram_token and instagram_user_id:
+        # Official API for professional accounts only; personal accounts stay invisible.
+        collectors.append(InstagramGraphCollector(instagram_token, instagram_user_id))
     for scraper_name in _region_scraper_names(region, config_path):
         cls = REGION_SCRAPERS.get(scraper_name)
         if cls is not None:
