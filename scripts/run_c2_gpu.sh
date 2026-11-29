@@ -40,7 +40,9 @@ for f in "$PROMPTS"/*.jsonl; do
   echo "== $target"
   rm -f results/guesses_*.json
   python3 app.py --file "$f" --weights "$WEIGHTS" --fast
-  cp -v results/guesses_*.json "$OUT/full/"
+  # key the copy by target id: max and max2 share a name, so PassLLM writes the
+  # same guesses_<name>.json for both and the second run would overwrite the first
+  cp -v results/guesses_*.json "$OUT/full/guesses_${target}.json"
 done
 
 echo
