@@ -29,6 +29,7 @@ from osint_ai_pwg.web.jobs import JobStore
 from osint_ai_pwg.web.passllm_results import load_results, save_results
 from osint_ai_pwg.web.runs import load_run, save_run
 from osint_ai_pwg.web.service import (
+    derive_seed,
     ConsentRequired,
     TargetNotAllowed,
     create_self_target,
@@ -168,13 +169,13 @@ def last_run(target_id: str) -> dict:
 
 @app.post("/api/collect")
 def collect(payload: dict) -> dict:
-    """Start a REAL SpiderFoot-backed run as a background job (roster-locked)."""
+    """Start a real run of the whole collector fleet as a background job (roster-locked)."""
     target_id = str(payload.get("target_id", ""))
     roster = _roster()
     if target_id not in roster:
         raise HTTPException(status_code=403, detail=f"{target_id!r} is not in the roster")
-    if _MODE != "real" or not _SPIDERFOOT_URL:
-        raise HTTPException(status_code=400, detail="real mode not enabled (set OSINT_MODE=real + SPIDERFOOT_URL)")
+    if _MODE != "real":
+        raise HTTPException(status_code=400, detail="real mode not enabled (set OSINT_MODE=real)")
 
     def body(progress):
         real = load_results(_PASSLLM_DIR, target_id)
@@ -250,7 +251,9 @@ def passllm_guess(payload: dict) -> dict:
 
     gt = roster[target_id]
     obs = load_observations(_OBS_DIR, target_id)
-    osint = normalize(obs, gt.footprint_tier)
+    # Same seeds as the offline builder, or the UI sends a different profile than the
+    # matrix it is being compared against (an echoed handle reads as evidence without them).
+    osint = normalize(obs, gt.footprint_tier, seeds=derive_seed(gt))
     profile = build_passllm_object(osint, Condition.C2)
 
     result = _service_call("/guess", {

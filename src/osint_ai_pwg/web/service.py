@@ -203,7 +203,7 @@ def run_demo(
 def run_real(
     target_id: str,
     roster: dict[str, GroundTruth],
-    spiderfoot_url: str,
+    spiderfoot_url: str | None = None,
     engine: DemoEngine | None = None,
     progress=None,
     theharvester_url: str | None = None,
@@ -214,17 +214,16 @@ def run_real(
 ) -> dict:
     """Real mode: live OSINT from all wired tools, then normalize -> guess -> evaluate.
 
-    Roster-locked (consenting self-targets only). Collection runs sherlock, holehe,
-    maigret, theharvester, and SpiderFoot in parallel (deduped), so it takes minutes and
-    must run inside a background job. Guessing still uses the demo engine — real PassLLM
+    Roster-locked (consenting self-targets only). Collection runs the whole registry in
+    parallel (deduped), including SpiderFoot and the Harvester when they are configured,
+    so it takes minutes and must run inside a background job. Guessing still uses the demo engine — real PassLLM
     is a separate GPU stage. `progress(pct, msg)` is called for the job UI. `collectors`
     is injectable for tests.
     """
     gt = roster.get(target_id)
     if gt is None:
         raise TargetNotAllowed(f"{target_id!r} is not in the synthetic roster")
-    if not spiderfoot_url:
-        raise ValueError("SPIDERFOOT_URL is not configured")
+    # SpiderFoot is one collector of thirteen; its absence must not disable the rest.
     progress = progress or (lambda pct, msg: None)
     engine = engine or DemoEngine()
 
