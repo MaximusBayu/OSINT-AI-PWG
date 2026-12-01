@@ -43,11 +43,15 @@ def main() -> None:
     ap.add_argument("--max-budget", type=int, default=5000)
     args = ap.parse_args()
 
-    rows = list(csv.DictReader((args.matrix / "results.csv").open(encoding="utf-8")))
+    # Hybrid by default: the pipeline ships model output merged with the expansion layer.
+    hybrid = args.matrix / "hybrid.csv"
+    source = hybrid if hybrid.exists() else args.matrix / "results.csv"
+    rank_key = "rank_hybrid" if source is hybrid else "rank_exact"
+    rows = list(csv.DictReader(source.open(encoding="utf-8")))
     by_cond: dict[str, list[int | None]] = {}
     for r in rows:
-        by_cond.setdefault(r["condition"], []).append(
-            int(r["rank_exact"]) if r["rank_exact"] not in ("", "None") else None)
+        value = r.get(rank_key, "")
+        by_cond.setdefault(r["condition"], []).append(int(value) if value.isdigit() else None)
 
     fig, ax = plt.subplots(figsize=(7.4, 4.6), dpi=200)
     for cond in ORDER:
@@ -76,7 +80,7 @@ def main() -> None:
     ax.text(105, 0.02, "100", fontsize=7, color="#444444")
     ax.text(1050, 0.02, "1,000", fontsize=7, color="#444444")
     ax.legend(fontsize=7.5, loc="upper left", frameon=False)
-    ax.set_title("Guess Number Curves, exact match", fontsize=10, color="#1F3B57", loc="left")
+    ax.set_title("Guess Number Curves, exact match, model plus expansion", fontsize=10, color="#1F3B57", loc="left")
     fig.tight_layout()
     args.out.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.out, facecolor="white")
