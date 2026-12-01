@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse
 
 from osint_ai_pwg.visualize.entity_graph import (
@@ -51,6 +52,12 @@ _PASSLLM_SERVICE = os.environ.get("PASSLLM_URL", "").rstrip("/")
 _PASSLLM_SERVICE_TOKEN = os.environ.get("PASSLLM_TOKEN", "")
 
 app = FastAPI(title="OSINT-AI-PWG demo (research, synthetic targets only)")
+
+# Constructed footprint pages for the synthetic personas. C2 needs something to collect,
+# and these targets have no life online, so the pages are generated from their records.
+_PERSONAS_DIR = Path(os.environ.get("PERSONAS_DIR", "data/personas"))
+if _PERSONAS_DIR.is_dir():
+    app.mount("/personas", StaticFiles(directory=str(_PERSONAS_DIR), html=True), name="personas")
 _jobs = JobStore()
 
 

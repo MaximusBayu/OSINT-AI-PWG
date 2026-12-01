@@ -96,9 +96,8 @@ def normalize(
     values the target supplied rather than discovered, and stop an account checker
     from passing its own query off as corroboration.
     """
-    seed_map = {
-        k: frozenset({v.strip().casefold()}) for k, v in (seeds or {}).items() if v
-    }
+    seed_original = {k: v.strip() for k, v in (seeds or {}).items() if v}
+    seed_map = {k: frozenset({v.casefold()}) for k, v in seed_original.items()}
     by_field: dict[str, list[Observation]] = defaultdict(list)
     for o in observations:
         by_field[o.field].append(o)
@@ -116,6 +115,14 @@ def normalize(
             sources=n,
             provenance=provenance,
         )
+
+    # A seed the collection never echoed back is still known to the run: the handle is
+    # what the search started from. Drop it and the engine loses a field the attacker
+    # demonstrably has, which understates the C2 condition.
+    for field, value in seed_original.items():
+        if field in fields:
+            continue
+        fields[field] = ProfileField(value=value, confidence=1.0, sources=1, provenance="seed")
 
     target_id = observations[0].target_id if observations else ""
     return NormalizedProfile(target_id=target_id, fields=fields, footprint_tier=footprint_tier)

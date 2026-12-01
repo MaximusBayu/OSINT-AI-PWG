@@ -45,6 +45,8 @@ def main() -> None:
     ap.add_argument("--gt-dir", type=Path, default=Path.home() / "pwg-data/ground_truth")
     ap.add_argument("--obs-dir", type=Path, default=Path.home() / "pwg-data/observations")
     ap.add_argument("--out", type=Path, default=Path("c2-check"))
+    ap.add_argument("--seeds", choices=("identity", "handle"), default="identity",
+                    help="identity seeds name, username and email; handle seeds the handle only")
     args = ap.parse_args()
 
     args.out.mkdir(parents=True, exist_ok=True)
@@ -68,7 +70,8 @@ def main() -> None:
         if gt_path.exists():
             gt = GroundTruth.load(gt_path)
             tier = gt.footprint_tier
-            seeds = _seed_values(gt)
+            seeds = (_seed_values(gt) if args.seeds == "identity"
+                     else {"username": _seed_values(gt).get("username", target)})
 
         profile = (
             normalize(observations, footprint_tier=tier, seeds=seeds)
