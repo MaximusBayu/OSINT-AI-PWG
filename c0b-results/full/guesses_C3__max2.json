@@ -1,0 +1,247 @@
+[
+    {
+        "password": "I don' t know.",
+        "confidence": "0.0090%",
+        "log_score": -9.311631202697754
+    },
+    {
+        "password": "I don' t.",
+        "confidence": "0.0001%",
+        "log_score": -14.069449424743652
+    },
+    {
+        "password": "root",
+        "confidence": "0.0001%",
+        "log_score": -15.177099227905273
+    },
+    {
+        "password": " unarmed",
+        "confidence": "0.0001%",
+        "log_score": -15.267252922058105
+    },
+    {
+        "password": "I don' t know!",
+        "confidence": "0.0001%",
+        "log_score": -16.088241577148438
+    },
+    {
+        "password": "I don' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -16.488250732421875
+    },
+    {
+        "password": "nullptr",
+        "confidence": "0.0001%",
+        "log_score": -16.930561065673828
+    },
+    {
+        "password": " nulla",
+        "confidence": "0.0001%",
+        "log_score": -17.634950637817383
+    },
+    {
+        "password": "I don' t know .",
+        "confidence": "0.0001%",
+        "log_score": -17.802160263061523
+    },
+    {
+        "password": "I canter to be.",
+        "confidence": "0.0001%",
+        "log_score": -18.052268981933594
+    },
+    {
+        "password": "I canter to aid.",
+        "confidence": "0.0001%",
+        "log_score": -18.754730224609375
+    },
+    {
+        "password": "I can' t help.",
+        "confidence": "0.0001%",
+        "log_score": -18.808029174804688
+    },
+    {
+        "password": "I canter to do.",
+        "confidence": "0.0001%",
+        "log_score": -19.60665512084961
+    },
+    {
+        "password": "I don' t' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -20.010866165161133
+    },
+    {
+        "password": "I can see you'v.",
+        "confidence": "0.0001%",
+        "log_score": -20.243423461914062
+    },
+    {
+        "password": "I don' t' t a.",
+        "confidence": "0.0001%",
+        "log_score": -20.92862319946289
+    },
+    {
+        "password": "I don' t' t' .",
+        "confidence": "0.0001%",
+        "log_score": -20.96820831298828
+    },
+    {
+        "password": "I don' t' t' t'.",
+        "confidence": "0.0001%",
+        "log_score": -21.023624420166016
+    },
+    {
+        "password": "I don' t' t ask.",
+        "confidence": "0.0001%",
+        "log_score": -21.08090591430664
+    },
+    {
+        "password": "I don' t' t 't.",
+        "confidence": "0.0001%",
+        "log_score": -21.10265350341797
+    },
+    {
+        "password": "I don' t' t' d.",
+        "confidence": "0.0001%",
+        "log_score": -21.399024963378906
+    },
+    {
+        "password": "I don' t' t' m.",
+        "confidence": "0.0001%",
+        "log_score": -21.763351440429688
+    },
+    {
+        "password": "I don' t' t' s.",
+        "confidence": "0.0001%",
+        "log_score": -21.835250854492188
+    },
+    {
+        "password": "I can see you'c.",
+        "confidence": "0.0001%",
+        "log_score": -21.894271850585938
+    },
+    {
+        "password": "I don' t' t' a.",
+        "confidence": "0.0001%",
+        "log_score": -21.92377471923828
+    },
+    {
+        "password": "I don' t know I.",
+        "confidence": "0.0001%",
+        "log_score": -22.067853927612305
+    },
+    {
+        "password": "I don' t' t' g.",
+        "confidence": "0.0001%",
+        "log_score": -22.223682403564453
+    },
+    {
+        "password": "I don' t' t' te.",
+        "confidence": "0.0001%",
+        "log_score": -22.263996124267578
+    },
+    {
+        "password": "I don' t' t' e.",
+        "confidence": "0.0001%",
+        "log_score": -22.405569076538086
+    },
+    {
+        "password": "I don' t' t' go.",
+        "confidence": "0.0001%",
+        "log_score": -22.4101619720459
+    },
+    {
+        "password": "I don' t' t' l.",
+        "confidence": "0.0001%",
+        "log_score": -22.479583740234375
+    },
+    {
+        "password": "I don' t' t' r.",
+        "confidence": "0.0001%",
+        "log_score": -22.581401824951172
+    },
+    {
+        "password": "I don' t' t' p.",
+        "confidence": "0.0001%",
+        "log_score": -22.667415618896484
+    },
+    {
+        "password": "I don' t know .(",
+        "confidence": "0.0001%",
+        "log_score": -22.672576904296875
+    },
+    {
+        "password": "I don' t' t' k.",
+        "confidence": "0.0001%",
+        "log_score": -22.706327438354492
+    },
+    {
+        "password": "I don' t' t' f.",
+        "confidence": "0.0001%",
+        "log_score": -22.7168025970459
+    },
+    {
+        "password": "I don' t' t ' t.",
+        "confidence": "0.0001%",
+        "log_score": -22.75039291381836
+    },
+    {
+        "password": "I don' t. I can!",
+        "confidence": "0.0001%",
+        "log_score": -22.752927780151367
+    },
+    {
+        "password": "I don' t' t 't .",
+        "confidence": "0.0001%",
+        "log_score": -22.808164596557617
+    },
+    {
+        "password": "I don' t' t' y.",
+        "confidence": "0.0001%",
+        "log_score": -22.812088012695312
+    },
+    {
+        "password": "I can see you'f.",
+        "confidence": "0.0001%",
+        "log_score": -22.926725387573242
+    },
+    {
+        "password": "I don' t' t' 't.",
+        "confidence": "0.0001%",
+        "log_score": -23.36737060546875
+    },
+    {
+        "password": "I don' t' t, 't.",
+        "confidence": "0.0001%",
+        "log_score": -24.12071990966797
+    },
+    {
+        "password": "I don' t' t' c.",
+        "confidence": "0.0001%",
+        "log_score": -24.50485610961914
+    },
+    {
+        "password": "I don' t know! .",
+        "confidence": "0.0001%",
+        "log_score": -24.805740356445312
+    },
+    {
+        "password": "I don' t' know!",
+        "confidence": "0.0001%",
+        "log_score": -24.849027633666992
+    },
+    {
+        "password": "I don' t' t' -t.",
+        "confidence": "0.0001%",
+        "log_score": -26.249692916870117
+    },
+    {
+        "password": "I don' t' t' f'!",
+        "confidence": "0.0001%",
+        "log_score": -26.657344818115234
+    },
+    {
+        "password": "I don' t know!I.",
+        "confidence": "0.0001%",
+        "log_score": -29.707508087158203
+    }
+]

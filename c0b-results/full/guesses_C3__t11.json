@@ -1,0 +1,1667 @@
+[
+    {
+        "password": "nadia1983",
+        "confidence": "0.2250%",
+        "log_score": -6.096866607666016
+    },
+    {
+        "password": "nadia3183",
+        "confidence": "0.0660%",
+        "log_score": -7.323830604553223
+    },
+    {
+        "password": "nadia83",
+        "confidence": "0.0593%",
+        "log_score": -7.430274486541748
+    },
+    {
+        "password": "Nadia31!",
+        "confidence": "0.0393%",
+        "log_score": -7.841326713562012
+    },
+    {
+        "password": "guess: nadia83",
+        "confidence": "0.0386%",
+        "log_score": -7.8603835105896
+    },
+    {
+        "password": "guess: nadia1983",
+        "confidence": "0.0327%",
+        "log_score": -8.025976181030273
+    },
+    {
+        "password": "nadia31983",
+        "confidence": "0.0082%",
+        "log_score": -9.407166481018066
+    },
+    {
+        "password": "nadia31!",
+        "confidence": "0.0082%",
+        "log_score": -9.408951759338379
+    },
+    {
+        "password": "root",
+        "confidence": "0.0040%",
+        "log_score": -10.134712219238281
+    },
+    {
+        "password": "null",
+        "confidence": "0.0024%",
+        "log_score": -10.625368118286133
+    },
+    {
+        "password": "guess: nadia3183",
+        "confidence": "0.0023%",
+        "log_score": -10.696014404296875
+    },
+    {
+        "password": "nadia311983",
+        "confidence": "0.0006%",
+        "log_score": -12.073843002319336
+    },
+    {
+        "password": "Nadia31983",
+        "confidence": "0.0004%",
+        "log_score": -12.508856773376465
+    },
+    {
+        "password": "I donot know.",
+        "confidence": "0.0003%",
+        "log_score": -12.657896995544434
+    },
+    {
+        "password": "Nadia3183",
+        "confidence": "0.0003%",
+        "log_score": -12.76198959350586
+    },
+    {
+        "password": "I don'7t know.",
+        "confidence": "0.0003%",
+        "log_score": -12.821154594421387
+    },
+    {
+        "password": "locked",
+        "confidence": "0.0002%",
+        "log_score": -12.904455184936523
+    },
+    {
+        "password": "nadia31*",
+        "confidence": "0.0002%",
+        "log_score": -13.182738304138184
+    },
+    {
+        "password": "I don'1t know.",
+        "confidence": "0.0002%",
+        "log_score": -13.226061820983887
+    },
+    {
+        "password": "nadia31*83",
+        "confidence": "0.0002%",
+        "log_score": -13.349413871765137
+    },
+    {
+        "password": "NA",
+        "confidence": "0.0002%",
+        "log_score": -13.377275466918945
+    },
+    {
+        "password": "Nadia31! (1983)",
+        "confidence": "0.0001%",
+        "log_score": -13.437110900878906
+    },
+    {
+        "password": "nadia31!83",
+        "confidence": "0.0001%",
+        "log_score": -13.49265193939209
+    },
+    {
+        "password": "NULL",
+        "confidence": "0.0001%",
+        "log_score": -13.7083740234375
+    },
+    {
+        "password": "nullptr",
+        "confidence": "0.0001%",
+        "log_score": -13.833345413208008
+    },
+    {
+        "password": "Nadia31!83",
+        "confidence": "0.0001%",
+        "log_score": -14.09323501586914
+    },
+    {
+        "password": "Nadia31!1983",
+        "confidence": "0.0001%",
+        "log_score": -14.093326568603516
+    },
+    {
+        "password": "Nadia31!983",
+        "confidence": "0.0001%",
+        "log_score": -14.508014678955078
+    },
+    {
+        "password": "nadia31*1983",
+        "confidence": "0.0001%",
+        "log_score": -14.516157150268555
+    },
+    {
+        "password": "guess: nadia31!",
+        "confidence": "0.0001%",
+        "log_score": -14.714380264282227
+    },
+    {
+        "password": "Nadia31!23",
+        "confidence": "0.0001%",
+        "log_score": -14.790114402770996
+    },
+    {
+        "password": "nadia198331",
+        "confidence": "0.0001%",
+        "log_score": -15.013548851013184
+    },
+    {
+        "password": "Nadia3183!",
+        "confidence": "0.0001%",
+        "log_score": -16.09534454345703
+    },
+    {
+        "password": "Nadia31!2000",
+        "confidence": "0.0001%",
+        "log_score": -16.32549476623535
+    },
+    {
+        "password": "Nadia31983!",
+        "confidence": "0.0001%",
+        "log_score": -16.592206954956055
+    },
+    {
+        "password": " nulla",
+        "confidence": "0.0001%",
+        "log_score": -16.63808822631836
+    },
+    {
+        "password": "guess: nadia8331",
+        "confidence": "0.0001%",
+        "log_score": -16.693933486938477
+    },
+    {
+        "password": "guess: nadia83!",
+        "confidence": "0.0001%",
+        "log_score": -16.777755737304688
+    },
+    {
+        "password": "guess: nadia83.",
+        "confidence": "0.0001%",
+        "log_score": -16.945253372192383
+    },
+    {
+        "password": "Nadia31!2023",
+        "confidence": "0.0001%",
+        "log_score": -17.35109519958496
+    },
+    {
+        "password": "Nadia31!2383",
+        "confidence": "0.0001%",
+        "log_score": -17.37661361694336
+    },
+    {
+        "password": "nadia19831983",
+        "confidence": "0.0001%",
+        "log_score": -17.41154670715332
+    },
+    {
+        "password": "nadia31831983",
+        "confidence": "0.0001%",
+        "log_score": -17.57637596130371
+    },
+    {
+        "password": "guess: nadia83s",
+        "confidence": "0.0001%",
+        "log_score": -17.583728790283203
+    },
+    {
+        "password": "guess: nadia83*",
+        "confidence": "0.0001%",
+        "log_score": -17.666122436523438
+    },
+    {
+        "password": "Nadia31!23?",
+        "confidence": "0.0001%",
+        "log_score": -17.707195281982422
+    },
+    {
+        "password": "guess: nadia31**",
+        "confidence": "0.0001%",
+        "log_score": -17.85562515258789
+    },
+    {
+        "password": "guess: nadia83**",
+        "confidence": "0.0001%",
+        "log_score": -17.985387802124023
+    },
+    {
+        "password": "Nadia31!2024",
+        "confidence": "0.0001%",
+        "log_score": -18.021392822265625
+    },
+    {
+        "password": "nadia1983.",
+        "confidence": "0.0001%",
+        "log_score": -18.10209846496582
+    },
+    {
+        "password": "I donno, I don.",
+        "confidence": "0.0001%",
+        "log_score": -18.107080459594727
+    },
+    {
+        "password": "guess: nadia83?",
+        "confidence": "0.0001%",
+        "log_score": -18.11194610595703
+    },
+    {
+        "password": "nadia3183!",
+        "confidence": "0.0001%",
+        "log_score": -18.157167434692383
+    },
+    {
+        "password": "Nadia31!883",
+        "confidence": "0.0001%",
+        "log_score": -18.239421844482422
+    },
+    {
+        "password": "Nadia31!2000?",
+        "confidence": "0.0001%",
+        "log_score": -18.326093673706055
+    },
+    {
+        "password": "nadia1983senha",
+        "confidence": "0.0001%",
+        "log_score": -18.352819442749023
+    },
+    {
+        "password": "guess: nadia83%",
+        "confidence": "0.0001%",
+        "log_score": -18.368186950683594
+    },
+    {
+        "password": "Nadia31! (2024)",
+        "confidence": "0.0001%",
+        "log_score": -18.533605575561523
+    },
+    {
+        "password": "Nadia31!2003",
+        "confidence": "0.0001%",
+        "log_score": -18.824682235717773
+    },
+    {
+        "password": "nadia319831",
+        "confidence": "0.0001%",
+        "log_score": -18.874942779541016
+    },
+    {
+        "password": "nadia319831983",
+        "confidence": "0.0001%",
+        "log_score": -19.04168128967285
+    },
+    {
+        "password": "Nadia31!23!",
+        "confidence": "0.0001%",
+        "log_score": -19.061540603637695
+    },
+    {
+        "password": "guess: nadia83.1",
+        "confidence": "0.0001%",
+        "log_score": -19.151826858520508
+    },
+    {
+        "password": "I don' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -19.325260162353516
+    },
+    {
+        "password": "Nadia31!23#",
+        "confidence": "0.0001%",
+        "log_score": -19.374347686767578
+    },
+    {
+        "password": "Nadia31! (e1983)",
+        "confidence": "0.0001%",
+        "log_score": -19.447372436523438
+    },
+    {
+        "password": "Nadia31!2025",
+        "confidence": "0.0001%",
+        "log_score": -19.53445053100586
+    },
+    {
+        "password": "I donno, I donu.",
+        "confidence": "0.0001%",
+        "log_score": -19.629274368286133
+    },
+    {
+        "password": "Nadia31!2020",
+        "confidence": "0.0001%",
+        "log_score": -19.791303634643555
+    },
+    {
+        "password": "I donno, I dona.",
+        "confidence": "0.0001%",
+        "log_score": -19.843074798583984
+    },
+    {
+        "password": "I donno, I can'!",
+        "confidence": "0.0001%",
+        "log_score": -19.910633087158203
+    },
+    {
+        "password": "Nadia31! (e)",
+        "confidence": "0.0001%",
+        "log_score": -19.997779846191406
+    },
+    {
+        "password": "Nadia31!888",
+        "confidence": "0.0001%",
+        "log_score": -20.07611656188965
+    },
+    {
+        "password": "Nadia31983.",
+        "confidence": "0.0001%",
+        "log_score": -20.092191696166992
+    },
+    {
+        "password": "Nadia31!2000!",
+        "confidence": "0.0001%",
+        "log_score": -20.10135269165039
+    },
+    {
+        "password": "Nadia31983?",
+        "confidence": "0.0001%",
+        "log_score": -20.25890350341797
+    },
+    {
+        "password": "I donno, I dons.",
+        "confidence": "0.0001%",
+        "log_score": -20.310501098632812
+    },
+    {
+        "password": "nadia31983!",
+        "confidence": "0.0001%",
+        "log_score": -20.323835372924805
+    },
+    {
+        "password": "Nadia31!2001",
+        "confidence": "0.0001%",
+        "log_score": -20.402299880981445
+    },
+    {
+        "password": "Nadia31!2019",
+        "confidence": "0.0001%",
+        "log_score": -20.40802574157715
+    },
+    {
+        "password": "nadia31983983",
+        "confidence": "0.0001%",
+        "log_score": -20.427349090576172
+    },
+    {
+        "password": "Nadia31!2010",
+        "confidence": "0.0001%",
+        "log_score": -20.456069946289062
+    },
+    {
+        "password": "Nadia31! (1983!)",
+        "confidence": "0.0001%",
+        "log_score": -20.520488739013672
+    },
+    {
+        "password": "Nadia31!23*",
+        "confidence": "0.0001%",
+        "log_score": -20.552154541015625
+    },
+    {
+        "password": "Nadia31!83?",
+        "confidence": "0.0001%",
+        "log_score": -20.59326934814453
+    },
+    {
+        "password": "Nadia31!231983",
+        "confidence": "0.0001%",
+        "log_score": -20.6301326751709
+    },
+    {
+        "password": "I don'it. I can.",
+        "confidence": "0.0001%",
+        "log_score": -20.63249969482422
+    },
+    {
+        "password": "guess: nadia83s1",
+        "confidence": "0.0001%",
+        "log_score": -20.646072387695312
+    },
+    {
+        "password": "Nadia31!8883",
+        "confidence": "0.0001%",
+        "log_score": -20.66473388671875
+    },
+    {
+        "password": "I donno, I don'!",
+        "confidence": "0.0001%",
+        "log_score": -20.66942024230957
+    },
+    {
+        "password": "Nadia31!2083",
+        "confidence": "0.0001%",
+        "log_score": -20.69034194946289
+    },
+    {
+        "password": "nadia31983.",
+        "confidence": "0.0001%",
+        "log_score": -20.741100311279297
+    },
+    {
+        "password": "Nadia31!2000#",
+        "confidence": "0.0001%",
+        "log_score": -20.744564056396484
+    },
+    {
+        "password": "Nadia31!1983!",
+        "confidence": "0.0001%",
+        "log_score": -20.760967254638672
+    },
+    {
+        "password": "Nadia31!2023?",
+        "confidence": "0.0001%",
+        "log_score": -20.768434524536133
+    },
+    {
+        "password": "Nadia31!23.",
+        "confidence": "0.0001%",
+        "log_score": -20.79151153564453
+    },
+    {
+        "password": "Nadia31!2024?",
+        "confidence": "0.0001%",
+        "log_score": -20.939590454101562
+    },
+    {
+        "password": "Nadia31!8888",
+        "confidence": "0.0001%",
+        "log_score": -21.035938262939453
+    },
+    {
+        "password": "Nadia31!2345",
+        "confidence": "0.0001%",
+        "log_score": -21.05815887451172
+    },
+    {
+        "password": "Nadia31!23456789",
+        "confidence": "0.0001%",
+        "log_score": -21.110126495361328
+    },
+    {
+        "password": "Nadia31!2003?",
+        "confidence": "0.0001%",
+        "log_score": -21.159332275390625
+    },
+    {
+        "password": "Nadia31!1983?",
+        "confidence": "0.0001%",
+        "log_score": -21.26097869873047
+    },
+    {
+        "password": "Nadia31!2021",
+        "confidence": "0.0001%",
+        "log_score": -21.31494140625
+    },
+    {
+        "password": "Nadia31!2000.",
+        "confidence": "0.0001%",
+        "log_score": -21.329208374023438
+    },
+    {
+        "password": "nadia3119831983",
+        "confidence": "0.0001%",
+        "log_score": -21.331878662109375
+    },
+    {
+        "password": "I donno, I doni.",
+        "confidence": "0.0001%",
+        "log_score": -21.346202850341797
+    },
+    {
+        "password": "I don'it. I don.",
+        "confidence": "0.0001%",
+        "log_score": -21.358016967773438
+    },
+    {
+        "password": "Nadia31!23...",
+        "confidence": "0.0001%",
+        "log_score": -21.395336151123047
+    },
+    {
+        "password": "Nadia31!2004",
+        "confidence": "0.0001%",
+        "log_score": -21.43512535095215
+    },
+    {
+        "password": "Nadia31!2002",
+        "confidence": "0.0001%",
+        "log_score": -21.47555160522461
+    },
+    {
+        "password": "Nadia31!2022",
+        "confidence": "0.0001%",
+        "log_score": -21.516151428222656
+    },
+    {
+        "password": "Nadia31!2383?",
+        "confidence": "0.0001%",
+        "log_score": -21.543447494506836
+    },
+    {
+        "password": "nadia31*1983*83",
+        "confidence": "0.0001%",
+        "log_score": -21.57122802734375
+    },
+    {
+        "password": "Nadia31! (1983).",
+        "confidence": "0.0001%",
+        "log_score": -21.6453914642334
+    },
+    {
+        "password": "Nadia31!23...?",
+        "confidence": "0.0001%",
+        "log_score": -21.653913497924805
+    },
+    {
+        "password": "Nadia31!1983.",
+        "confidence": "0.0001%",
+        "log_score": -21.676685333251953
+    },
+    {
+        "password": "Nadia31! (1983?)",
+        "confidence": "0.0001%",
+        "log_score": -21.687427520751953
+    },
+    {
+        "password": "I donno, I donk.",
+        "confidence": "0.0001%",
+        "log_score": -21.71999740600586
+    },
+    {
+        "password": "Nadia31!2005",
+        "confidence": "0.0001%",
+        "log_score": -21.815349578857422
+    },
+    {
+        "password": "I donno, I donn.",
+        "confidence": "0.0001%",
+        "log_score": -21.8252010345459
+    },
+    {
+        "password": "Nadia31!2025?",
+        "confidence": "0.0001%",
+        "log_score": -21.95223045349121
+    },
+    {
+        "password": "Nadia31! (2023)",
+        "confidence": "0.0001%",
+        "log_score": -22.020519256591797
+    },
+    {
+        "password": "Nadia31!2015",
+        "confidence": "0.0001%",
+        "log_score": -22.12481689453125
+    },
+    {
+        "password": "Nadia31!2020?",
+        "confidence": "0.0001%",
+        "log_score": -22.125350952148438
+    },
+    {
+        "password": "Nadia31!2018",
+        "confidence": "0.0001%",
+        "log_score": -22.131656646728516
+    },
+    {
+        "password": "Nadia31!2001?",
+        "confidence": "0.0001%",
+        "log_score": -22.15511131286621
+    },
+    {
+        "password": "I donno, I dona!",
+        "confidence": "0.0001%",
+        "log_score": -22.18016815185547
+    },
+    {
+        "password": "I don' t' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -22.19386863708496
+    },
+    {
+        "password": "Nadia31!2008",
+        "confidence": "0.0001%",
+        "log_score": -22.255672454833984
+    },
+    {
+        "password": "Nadia31!2011",
+        "confidence": "0.0001%",
+        "log_score": -22.261554718017578
+    },
+    {
+        "password": "I donno. I can'!",
+        "confidence": "0.0001%",
+        "log_score": -22.26288604736328
+    },
+    {
+        "password": "Nadia31!2003!",
+        "confidence": "0.0001%",
+        "log_score": -22.318647384643555
+    },
+    {
+        "password": "nadia1983198331",
+        "confidence": "0.0001%",
+        "log_score": -22.328258514404297
+    },
+    {
+        "password": "Nadia31!200383",
+        "confidence": "0.0001%",
+        "log_score": -22.333913803100586
+    },
+    {
+        "password": "Nadia31!20001983",
+        "confidence": "0.0001%",
+        "log_score": -22.342838287353516
+    },
+    {
+        "password": "Nadia31!2000*",
+        "confidence": "0.0001%",
+        "log_score": -22.352039337158203
+    },
+    {
+        "password": "Nadia31!20031983",
+        "confidence": "0.0001%",
+        "log_score": -22.35395050048828
+    },
+    {
+        "password": "Nadia31!2013",
+        "confidence": "0.0001%",
+        "log_score": -22.481313705444336
+    },
+    {
+        "password": "Nadia31!2006",
+        "confidence": "0.0001%",
+        "log_score": -22.492895126342773
+    },
+    {
+        "password": "Nadia31! (eager)",
+        "confidence": "0.0001%",
+        "log_score": -22.542083740234375
+    },
+    {
+        "password": "Nadia31!2002?",
+        "confidence": "0.0001%",
+        "log_score": -22.564472198486328
+    },
+    {
+        "password": "Nadia31!2019?",
+        "confidence": "0.0001%",
+        "log_score": -22.575454711914062
+    },
+    {
+        "password": "Nadia31!200083",
+        "confidence": "0.0001%",
+        "log_score": -22.58330535888672
+    },
+    {
+        "password": "Nadia31!201983",
+        "confidence": "0.0001%",
+        "log_score": -22.585464477539062
+    },
+    {
+        "password": "Nadia31!23!1983",
+        "confidence": "0.0001%",
+        "log_score": -22.590518951416016
+    },
+    {
+        "password": "Nadia31!2017",
+        "confidence": "0.0001%",
+        "log_score": -22.60095977783203
+    },
+    {
+        "password": "Nadia31!2014",
+        "confidence": "0.0001%",
+        "log_score": -22.622859954833984
+    },
+    {
+        "password": "Nadia31!23!83",
+        "confidence": "0.0001%",
+        "log_score": -22.66205406188965
+    },
+    {
+        "password": "Nadia31!2000a",
+        "confidence": "0.0001%",
+        "log_score": -22.666807174682617
+    },
+    {
+        "password": "Nadia31!983?",
+        "confidence": "0.0001%",
+        "log_score": -22.67470932006836
+    },
+    {
+        "password": "Nadia31!2016",
+        "confidence": "0.0001%",
+        "log_score": -22.70235252380371
+    },
+    {
+        "password": "nadia31*1983*31",
+        "confidence": "0.0001%",
+        "log_score": -22.74129867553711
+    },
+    {
+        "password": "Nadia31!2007",
+        "confidence": "0.0001%",
+        "log_score": -22.741458892822266
+    },
+    {
+        "password": "Nadia31!2010?",
+        "confidence": "0.0001%",
+        "log_score": -22.789793014526367
+    },
+    {
+        "password": "Nadia31!8889",
+        "confidence": "0.0001%",
+        "log_score": -22.795682907104492
+    },
+    {
+        "password": "Nadia31!1983#",
+        "confidence": "0.0001%",
+        "log_score": -22.843631744384766
+    },
+    {
+        "password": "Nadia31!2023!",
+        "confidence": "0.0001%",
+        "log_score": -22.878339767456055
+    },
+    {
+        "password": "Nadia31! (e123)",
+        "confidence": "0.0001%",
+        "log_score": -22.879627227783203
+    },
+    {
+        "password": "Nadia31!2000//83",
+        "confidence": "0.0001%",
+        "log_score": -22.884300231933594
+    },
+    {
+        "password": "nadia31*1983!",
+        "confidence": "0.0001%",
+        "log_score": -22.93282699584961
+    },
+    {
+        "password": "Nadia31!2023#",
+        "confidence": "0.0001%",
+        "log_score": -23.02363395690918
+    },
+    {
+        "password": "nadia31*1983**",
+        "confidence": "0.0001%",
+        "log_score": -23.024513244628906
+    },
+    {
+        "password": "Nadia31! (2020)",
+        "confidence": "0.0001%",
+        "log_score": -23.02698516845703
+    },
+    {
+        "password": "I don' t' t' t'.",
+        "confidence": "0.0001%",
+        "log_score": -23.037811279296875
+    },
+    {
+        "password": "Nadia31!1983*",
+        "confidence": "0.0001%",
+        "log_score": -23.095901489257812
+    },
+    {
+        "password": "Nadia31!2000@",
+        "confidence": "0.0001%",
+        "log_score": -23.102405548095703
+    },
+    {
+        "password": "I don' t' t' .",
+        "confidence": "0.0001%",
+        "log_score": -23.118389129638672
+    },
+    {
+        "password": "Nadia31!2383!",
+        "confidence": "0.0001%",
+        "log_score": -23.130338668823242
+    },
+    {
+        "password": "Nadia31!2000!83",
+        "confidence": "0.0001%",
+        "log_score": -23.13570213317871
+    },
+    {
+        "password": "Nadia31!2000$",
+        "confidence": "0.0001%",
+        "log_score": -23.160049438476562
+    },
+    {
+        "password": "Nadia31!2000...?",
+        "confidence": "0.0001%",
+        "log_score": -23.161596298217773
+    },
+    {
+        "password": "Nadia31!888883",
+        "confidence": "0.0001%",
+        "log_score": -23.258207321166992
+    },
+    {
+        "password": "Nadia31!2022?",
+        "confidence": "0.0001%",
+        "log_score": -23.26876449584961
+    },
+    {
+        "password": "Nadia31!20011983",
+        "confidence": "0.0001%",
+        "log_score": -23.301679611206055
+    },
+    {
+        "password": "Nadia31!2000-83",
+        "confidence": "0.0001%",
+        "log_score": -23.331531524658203
+    },
+    {
+        "password": "Nadia31!88883333",
+        "confidence": "0.0001%",
+        "log_score": -23.41536521911621
+    },
+    {
+        "password": "I don'it. I won!",
+        "confidence": "0.0001%",
+        "log_score": -23.430789947509766
+    },
+    {
+        "password": "I don' t' t a.",
+        "confidence": "0.0001%",
+        "log_score": -23.483848571777344
+    },
+    {
+        "password": "Nadia31!2000s",
+        "confidence": "0.0001%",
+        "log_score": -23.50708770751953
+    },
+    {
+        "password": "I don' t' t 't.",
+        "confidence": "0.0001%",
+        "log_score": -23.565025329589844
+    },
+    {
+        "password": "Nadia31!20003183",
+        "confidence": "0.0001%",
+        "log_score": -23.589195251464844
+    },
+    {
+        "password": "I don' t' t' d.",
+        "confidence": "0.0001%",
+        "log_score": -23.59445571899414
+    },
+    {
+        "password": "Nadia31! (2021)",
+        "confidence": "0.0001%",
+        "log_score": -23.690940856933594
+    },
+    {
+        "password": "Nadia31!2000s?",
+        "confidence": "0.0001%",
+        "log_score": -23.708232879638672
+    },
+    {
+        "password": "I don' t' t ask.",
+        "confidence": "0.0001%",
+        "log_score": -23.7373046875
+    },
+    {
+        "password": "Nadia31! (2025)",
+        "confidence": "0.0001%",
+        "log_score": -23.756847381591797
+    },
+    {
+        "password": "Nadia31! (2022)",
+        "confidence": "0.0001%",
+        "log_score": -23.77985954284668
+    },
+    {
+        "password": "Nadia31!20000101",
+        "confidence": "0.0001%",
+        "log_score": -23.7832088470459
+    },
+    {
+        "password": "Nadia31!88888883",
+        "confidence": "0.0001%",
+        "log_score": -23.91731834411621
+    },
+    {
+        "password": "I don' t' t' s.",
+        "confidence": "0.0001%",
+        "log_score": -24.017810821533203
+    },
+    {
+        "password": "I don' t' t c.",
+        "confidence": "0.0001%",
+        "log_score": -24.110450744628906
+    },
+    {
+        "password": "nadia31*1983*!",
+        "confidence": "0.0001%",
+        "log_score": -24.110774993896484
+    },
+    {
+        "password": "Nadia31!2000-83?",
+        "confidence": "0.0001%",
+        "log_score": -24.332609176635742
+    },
+    {
+        "password": "I don' t' t' m.",
+        "confidence": "0.0001%",
+        "log_score": -24.370136260986328
+    },
+    {
+        "password": "I don' t' t' a.",
+        "confidence": "0.0001%",
+        "log_score": -24.432945251464844
+    },
+    {
+        "password": "I don' t' t' k.",
+        "confidence": "0.0001%",
+        "log_score": -24.460346221923828
+    },
+    {
+        "password": "Nadia31!2000!83?",
+        "confidence": "0.0001%",
+        "log_score": -24.470924377441406
+    },
+    {
+        "password": "Nadia31! (1983)~",
+        "confidence": "0.0001%",
+        "log_score": -24.522216796875
+    },
+    {
+        "password": "I don' t' t' g.",
+        "confidence": "0.0001%",
+        "log_score": -24.635944366455078
+    },
+    {
+        "password": "I don' t' t' go.",
+        "confidence": "0.0001%",
+        "log_score": -24.711217880249023
+    },
+    {
+        "password": "Nadia31!20000315",
+        "confidence": "0.0001%",
+        "log_score": -24.79985809326172
+    },
+    {
+        "password": "I don' t' t ' t.",
+        "confidence": "0.0001%",
+        "log_score": -24.90054702758789
+    },
+    {
+        "password": "I don' t' t' te.",
+        "confidence": "0.0001%",
+        "log_score": -24.988569259643555
+    },
+    {
+        "password": "Nadia31!23!1983!",
+        "confidence": "0.0001%",
+        "log_score": -25.007354736328125
+    },
+    {
+        "password": "Nadia31!88888831",
+        "confidence": "0.0001%",
+        "log_score": -25.105560302734375
+    },
+    {
+        "password": "Nadia31! (e1234)",
+        "confidence": "0.0001%",
+        "log_score": -25.11335563659668
+    },
+    {
+        "password": "Nadia31!2000 (e)",
+        "confidence": "0.0001%",
+        "log_score": -25.1210994720459
+    },
+    {
+        "password": "Nadia31!20000318",
+        "confidence": "0.0001%",
+        "log_score": -25.200231552124023
+    },
+    {
+        "password": "Nadia31!20000317",
+        "confidence": "0.0001%",
+        "log_score": -25.296178817749023
+    },
+    {
+        "password": "Nadia31!8888831",
+        "confidence": "0.0001%",
+        "log_score": -25.30913543701172
+    },
+    {
+        "password": "Nadia31!888888!",
+        "confidence": "0.0001%",
+        "log_score": -25.312076568603516
+    },
+    {
+        "password": "Nadia31!20000314",
+        "confidence": "0.0001%",
+        "log_score": -25.322345733642578
+    },
+    {
+        "password": "I don' t' t' 't.",
+        "confidence": "0.0001%",
+        "log_score": -25.34838104248047
+    },
+    {
+        "password": "I don' t' t' v.",
+        "confidence": "0.0001%",
+        "log_score": -25.349515914916992
+    },
+    {
+        "password": "Nadia31!20000383",
+        "confidence": "0.0001%",
+        "log_score": -25.358327865600586
+    },
+    {
+        "password": "Nadia31!20000323",
+        "confidence": "0.0001%",
+        "log_score": -25.377620697021484
+    },
+    {
+        "password": "Nadia31! (1983%)",
+        "confidence": "0.0001%",
+        "log_score": -25.377777099609375
+    },
+    {
+        "password": "Nadia31!20000313",
+        "confidence": "0.0001%",
+        "log_score": -25.409542083740234
+    },
+    {
+        "password": "Nadia31!20000312",
+        "confidence": "0.0001%",
+        "log_score": -25.521747589111328
+    },
+    {
+        "password": "Nadia31!20000320",
+        "confidence": "0.0001%",
+        "log_score": -25.553510665893555
+    },
+    {
+        "password": "Nadia31!20000301",
+        "confidence": "0.0001%",
+        "log_score": -25.565773010253906
+    },
+    {
+        "password": "Nadia31!20000316",
+        "confidence": "0.0001%",
+        "log_score": -25.568090438842773
+    },
+    {
+        "password": "Nadia31!8888331",
+        "confidence": "0.0001%",
+        "log_score": -25.572265625
+    },
+    {
+        "password": "Nadia31!200383?",
+        "confidence": "0.0001%",
+        "log_score": -25.58411979675293
+    },
+    {
+        "password": "Nadia31!20000311",
+        "confidence": "0.0001%",
+        "log_score": -25.58514404296875
+    },
+    {
+        "password": "Nadia31!20000310",
+        "confidence": "0.0001%",
+        "log_score": -25.594940185546875
+    },
+    {
+        "password": "Nadia31!88888889",
+        "confidence": "0.0001%",
+        "log_score": -25.665006637573242
+    },
+    {
+        "password": "Nadia31!201983?",
+        "confidence": "0.0001%",
+        "log_score": -25.668903350830078
+    },
+    {
+        "password": "Nadia31!20000321",
+        "confidence": "0.0001%",
+        "log_score": -25.68116569519043
+    },
+    {
+        "password": "Nadia31!200031?",
+        "confidence": "0.0001%",
+        "log_score": -25.700193405151367
+    },
+    {
+        "password": "Nadia31!231983?",
+        "confidence": "0.0001%",
+        "log_score": -25.713546752929688
+    },
+    {
+        "password": "Nadia31!20000303",
+        "confidence": "0.0001%",
+        "log_score": -25.722705841064453
+    },
+    {
+        "password": "Nadia31!200083?",
+        "confidence": "0.0001%",
+        "log_score": -25.75011444091797
+    },
+    {
+        "password": "Nadia31!23!1983?",
+        "confidence": "0.0001%",
+        "log_score": -25.75796890258789
+    },
+    {
+        "password": "Nadia31!20000083",
+        "confidence": "0.0001%",
+        "log_score": -25.76484489440918
+    },
+    {
+        "password": "Nadia31!888888?",
+        "confidence": "0.0001%",
+        "log_score": -25.77259635925293
+    },
+    {
+        "password": "Nadia31!88883331",
+        "confidence": "0.0001%",
+        "log_score": -25.829490661621094
+    },
+    {
+        "password": "Nadia31!20000031",
+        "confidence": "0.0001%",
+        "log_score": -25.831687927246094
+    },
+    {
+        "password": "Nadia31!88888383",
+        "confidence": "0.0001%",
+        "log_score": -25.879568099975586
+    },
+    {
+        "password": "Nadia31!20000322",
+        "confidence": "0.0001%",
+        "log_score": -25.975263595581055
+    },
+    {
+        "password": "nadia31*1983*30",
+        "confidence": "0.0001%",
+        "log_score": -26.07545280456543
+    },
+    {
+        "password": "Nadia31!20000328",
+        "confidence": "0.0001%",
+        "log_score": -26.11310577392578
+    },
+    {
+        "password": "Nadia31!20000324",
+        "confidence": "0.0001%",
+        "log_score": -26.161216735839844
+    },
+    {
+        "password": "Nadia31!20000115",
+        "confidence": "0.0001%",
+        "log_score": -26.185192108154297
+    },
+    {
+        "password": "Nadia31!20000325",
+        "confidence": "0.0001%",
+        "log_score": -26.203670501708984
+    },
+    {
+        "password": "Nadia31!20000327",
+        "confidence": "0.0001%",
+        "log_score": -26.208066940307617
+    },
+    {
+        "password": "nadia3198319831",
+        "confidence": "0.0001%",
+        "log_score": -26.215839385986328
+    },
+    {
+        "password": "nadia31983198331",
+        "confidence": "0.0001%",
+        "log_score": -26.224340438842773
+    },
+    {
+        "password": "Nadia31!88883383",
+        "confidence": "0.0001%",
+        "log_score": -26.251937866210938
+    },
+    {
+        "password": "Nadia31!20000329",
+        "confidence": "0.0001%",
+        "log_score": -26.25551986694336
+    },
+    {
+        "password": "Nadia31!20000305",
+        "confidence": "0.0001%",
+        "log_score": -26.298107147216797
+    },
+    {
+        "password": "Nadia31!88883388",
+        "confidence": "0.0001%",
+        "log_score": -26.354978561401367
+    },
+    {
+        "password": "Nadia31!20000326",
+        "confidence": "0.0001%",
+        "log_score": -26.372051239013672
+    },
+    {
+        "password": "Nadia31!200003?",
+        "confidence": "0.0001%",
+        "log_score": -26.37752914428711
+    },
+    {
+        "password": "Nadia31!231983!",
+        "confidence": "0.0001%",
+        "log_score": -26.382598876953125
+    },
+    {
+        "password": "I don' t' t, 't.",
+        "confidence": "0.0001%",
+        "log_score": -26.384626388549805
+    },
+    {
+        "password": "Nadia31!20000308",
+        "confidence": "0.0001%",
+        "log_score": -26.38562774658203
+    },
+    {
+        "password": "Nadia31!20000123",
+        "confidence": "0.0001%",
+        "log_score": -26.39150619506836
+    },
+    {
+        "password": "nadia31*1983*25",
+        "confidence": "0.0001%",
+        "log_score": -26.41631317138672
+    },
+    {
+        "password": "Nadia31!20000307",
+        "confidence": "0.0001%",
+        "log_score": -26.47515869140625
+    },
+    {
+        "password": "Nadia31!20000304",
+        "confidence": "0.0001%",
+        "log_score": -26.499988555908203
+    },
+    {
+        "password": "I don'f know. -1",
+        "confidence": "0.0001%",
+        "log_score": -26.523433685302734
+    },
+    {
+        "password": "Nadia31!20000110",
+        "confidence": "0.0001%",
+        "log_score": -26.525157928466797
+    },
+    {
+        "password": "nadia31*1983*80",
+        "confidence": "0.0001%",
+        "log_score": -26.535812377929688
+    },
+    {
+        "password": "Nadia31!888888.",
+        "confidence": "0.0001%",
+        "log_score": -26.5372314453125
+    },
+    {
+        "password": "Nadia31!88883311",
+        "confidence": "0.0001%",
+        "log_score": -26.54391098022461
+    },
+    {
+        "password": "Nadia31!20000001",
+        "confidence": "0.0001%",
+        "log_score": -26.547687530517578
+    },
+    {
+        "password": "Nadia31!20000112",
+        "confidence": "0.0001%",
+        "log_score": -26.573339462280273
+    },
+    {
+        "password": "Nadia31!88883322",
+        "confidence": "0.0001%",
+        "log_score": -26.578628540039062
+    },
+    {
+        "password": "Nadia31!8888888!",
+        "confidence": "0.0001%",
+        "log_score": -26.59541130065918
+    },
+    {
+        "password": "Nadia31!20000309",
+        "confidence": "0.0001%",
+        "log_score": -26.611709594726562
+    },
+    {
+        "password": "Nadia31!20000306",
+        "confidence": "0.0001%",
+        "log_score": -26.632444381713867
+    },
+    {
+        "password": "Nadia31!20000302",
+        "confidence": "0.0001%",
+        "log_score": -26.63477325439453
+    },
+    {
+        "password": "Nadia31!23456783",
+        "confidence": "0.0001%",
+        "log_score": -26.722057342529297
+    },
+    {
+        "password": "Nadia31!2000!83#",
+        "confidence": "0.0001%",
+        "log_score": -26.73442840576172
+    },
+    {
+        "password": "Nadia31!88883399",
+        "confidence": "0.0001%",
+        "log_score": -26.746389389038086
+    },
+    {
+        "password": "I don'f know. A.",
+        "confidence": "0.0001%",
+        "log_score": -26.782928466796875
+    },
+    {
+        "password": "Nadia31!20000330",
+        "confidence": "0.0001%",
+        "log_score": -26.792926788330078
+    },
+    {
+        "password": "Nadia31!888888#",
+        "confidence": "0.0001%",
+        "log_score": -26.8005428314209
+    },
+    {
+        "password": "Nadia31!20000114",
+        "confidence": "0.0001%",
+        "log_score": -26.809165954589844
+    },
+    {
+        "password": "Nadia31!20000131",
+        "confidence": "0.0001%",
+        "log_score": -26.817052841186523
+    },
+    {
+        "password": "Nadia31!234567?",
+        "confidence": "0.0001%",
+        "log_score": -26.8214168548584
+    },
+    {
+        "password": "Nadia31!20000331",
+        "confidence": "0.0001%",
+        "log_score": -26.837997436523438
+    },
+    {
+        "password": "Nadia31!201983!",
+        "confidence": "0.0001%",
+        "log_score": -26.843854904174805
+    },
+    {
+        "password": "Nadia31!20000121",
+        "confidence": "0.0001%",
+        "log_score": -26.873886108398438
+    },
+    {
+        "password": "Nadia31!20000111",
+        "confidence": "0.0001%",
+        "log_score": -26.88044548034668
+    },
+    {
+        "password": "Nadia31!20000183",
+        "confidence": "0.0001%",
+        "log_score": -26.892162322998047
+    },
+    {
+        "password": "Nadia31!20000118",
+        "confidence": "0.0001%",
+        "log_score": -26.92190170288086
+    },
+    {
+        "password": "Nadia31!88888823",
+        "confidence": "0.0001%",
+        "log_score": -26.941295623779297
+    },
+    {
+        "password": "Nadia31!20000103",
+        "confidence": "0.0001%",
+        "log_score": -26.985088348388672
+    },
+    {
+        "password": "Nadia31!20000120",
+        "confidence": "0.0001%",
+        "log_score": -26.989126205444336
+    },
+    {
+        "password": "Nadia31!20000116",
+        "confidence": "0.0001%",
+        "log_score": -27.026348114013672
+    },
+    {
+        "password": "Nadia31!20000117",
+        "confidence": "0.0001%",
+        "log_score": -27.030195236206055
+    },
+    {
+        "password": "Nadia31!20000122",
+        "confidence": "0.0001%",
+        "log_score": -27.031749725341797
+    },
+    {
+        "password": "Nadia31!20000113",
+        "confidence": "0.0001%",
+        "log_score": -27.03691864013672
+    },
+    {
+        "password": "Nadia31!20000129",
+        "confidence": "0.0001%",
+        "log_score": -27.06765365600586
+    },
+    {
+        "password": "Nadia31!8888888?",
+        "confidence": "0.0001%",
+        "log_score": -27.097789764404297
+    },
+    {
+        "password": "Nadia31!88888890",
+        "confidence": "0.0001%",
+        "log_score": -27.101295471191406
+    },
+    {
+        "password": "Nadia31!20000128",
+        "confidence": "0.0001%",
+        "log_score": -27.108165740966797
+    },
+    {
+        "password": "Nadia31!88888884",
+        "confidence": "0.0001%",
+        "log_score": -27.123096466064453
+    },
+    {
+        "password": "Nadia31!20000125",
+        "confidence": "0.0001%",
+        "log_score": -27.13654899597168
+    },
+    {
+        "password": "nadia31*1983*100",
+        "confidence": "0.0001%",
+        "log_score": -27.177509307861328
+    },
+    {
+        "password": "Nadia31!20000102",
+        "confidence": "0.0001%",
+        "log_score": -27.227399826049805
+    },
+    {
+        "password": "Nadia31!88883338",
+        "confidence": "0.0001%",
+        "log_score": -27.233184814453125
+    },
+    {
+        "password": "Nadia31!2000-83!",
+        "confidence": "0.0001%",
+        "log_score": -27.25737762451172
+    },
+    {
+        "password": "Nadia31!20000124",
+        "confidence": "0.0001%",
+        "log_score": -27.260452270507812
+    },
+    {
+        "password": "Nadia31!88888885",
+        "confidence": "0.0001%",
+        "log_score": -27.26582908630371
+    },
+    {
+        "password": "Nadia31!20000105",
+        "confidence": "0.0001%",
+        "log_score": -27.283870697021484
+    },
+    {
+        "password": "Nadia31!20000127",
+        "confidence": "0.0001%",
+        "log_score": -27.287002563476562
+    },
+    {
+        "password": "Nadia31!2000!83.",
+        "confidence": "0.0001%",
+        "log_score": -27.289627075195312
+    },
+    {
+        "password": "Nadia31!2345678?",
+        "confidence": "0.0001%",
+        "log_score": -27.322174072265625
+    },
+    {
+        "password": "Nadia31!88888880",
+        "confidence": "0.0001%",
+        "log_score": -27.34100914001465
+    },
+    {
+        "password": "Nadia31!2000-83#",
+        "confidence": "0.0001%",
+        "log_score": -27.34378433227539
+    },
+    {
+        "password": "Nadia31!23!1983.",
+        "confidence": "0.0001%",
+        "log_score": -27.507970809936523
+    },
+    {
+        "password": "Nadia31!23!1983#",
+        "confidence": "0.0001%",
+        "log_score": -27.514205932617188
+    },
+    {
+        "password": "Nadia31!20000126",
+        "confidence": "0.0001%",
+        "log_score": -27.562694549560547
+    },
+    {
+        "password": "Nadia31!20000104",
+        "confidence": "0.0001%",
+        "log_score": -27.574186325073242
+    },
+    {
+        "password": "Nadia31!20000108",
+        "confidence": "0.0001%",
+        "log_score": -27.699844360351562
+    },
+    {
+        "password": "Nadia31!88883332",
+        "confidence": "0.0001%",
+        "log_score": -27.734821319580078
+    },
+    {
+        "password": "Nadia31!20000107",
+        "confidence": "0.0001%",
+        "log_score": -27.78896141052246
+    },
+    {
+        "password": "Nadia31!88888321",
+        "confidence": "0.0001%",
+        "log_score": -27.865779876708984
+    },
+    {
+        "password": "Nadia31!88883339",
+        "confidence": "0.0001%",
+        "log_score": -27.88239288330078
+    },
+    {
+        "password": "Nadia31!20000023",
+        "confidence": "0.0001%",
+        "log_score": -28.127609252929688
+    },
+    {
+        "password": "Nadia31!88883313",
+        "confidence": "0.0001%",
+        "log_score": -28.137235641479492
+    },
+    {
+        "password": "Nadia31!88883334",
+        "confidence": "0.0001%",
+        "log_score": -28.251806259155273
+    },
+    {
+        "password": "Nadia31!88888322",
+        "confidence": "0.0001%",
+        "log_score": -28.386533737182617
+    },
+    {
+        "password": "Nadia31!88888389",
+        "confidence": "0.0001%",
+        "log_score": -28.52703857421875
+    },
+    {
+        "password": "I don' t' t' k'!",
+        "confidence": "0.0001%",
+        "log_score": -28.62570571899414
+    },
+    {
+        "password": "I don' t' t' f'!",
+        "confidence": "0.0001%",
+        "log_score": -28.671676635742188
+    },
+    {
+        "password": "I don' t' t' 't!",
+        "confidence": "0.0001%",
+        "log_score": -28.7198543548584
+    },
+    {
+        "password": "I don' t' t' e'!",
+        "confidence": "0.0001%",
+        "log_score": -29.086896896362305
+    },
+    {
+        "password": "I don'it. I aim.",
+        "confidence": "0.0001%",
+        "log_score": -29.215147018432617
+    },
+    {
+        "password": "I don' t' t, 't!",
+        "confidence": "0.0001%",
+        "log_score": -29.502166748046875
+    }
+]

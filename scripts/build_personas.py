@@ -91,7 +91,10 @@ def render(target: str, fields: dict[str, str], index: int) -> str:
     email = ""
     if fields.get("email") and publishes_email:
         addr = html.escape(fields["email"])
-        email = f'<p class="contact">Reach me at <a itemprop="email" href="mailto:{addr}">{addr}</a>.</p>'
+        # A meta copy and a visible copy. Hosting proxies rewrite the visible one into an
+        # obfuscated link, and the meta value is what survives that rewriting.
+        email = (f'<meta itemprop="email" content="{addr}">\n'
+                 f'  <p class="contact">Reach me at <a href="mailto:{addr}">{addr}</a>.</p>')
 
     bio_bits = [f"{role} working mostly in Python."]
     if tier in ("rich", "moderate"):

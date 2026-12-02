@@ -1,0 +1,2157 @@
+[
+    {
+        "password": "guess: maya1997",
+        "confidence": "0.0892%",
+        "log_score": -7.022548675537109
+    },
+    {
+        "password": "maya1997",
+        "confidence": "0.0715%",
+        "log_score": -7.2438812255859375
+    },
+    {
+        "password": "null",
+        "confidence": "0.0044%",
+        "log_score": -10.041858673095703
+    },
+    {
+        "password": "password: maya97",
+        "confidence": "0.0020%",
+        "log_score": -10.81158447265625
+    },
+    {
+        "password": "guess: maya97",
+        "confidence": "0.0016%",
+        "log_score": -11.019201278686523
+    },
+    {
+        "password": "guess: maya4097",
+        "confidence": "0.0008%",
+        "log_score": -11.683610916137695
+    },
+    {
+        "password": "I don'7t know.",
+        "confidence": "0.0004%",
+        "log_score": -12.505599975585938
+    },
+    {
+        "password": "root",
+        "confidence": "0.0003%",
+        "log_score": -12.702215194702148
+    },
+    {
+        "password": "maya199740",
+        "confidence": "0.0002%",
+        "log_score": -12.993886947631836
+    },
+    {
+        "password": "locked",
+        "confidence": "0.0002%",
+        "log_score": -13.029746055603027
+    },
+    {
+        "password": "I don'1t know.",
+        "confidence": "0.0002%",
+        "log_score": -13.050373077392578
+    },
+    {
+        "password": "NULL",
+        "confidence": "0.0001%",
+        "log_score": -13.66207504272461
+    },
+    {
+        "password": "guess: maya1997!",
+        "confidence": "0.0001%",
+        "log_score": -16.27558135986328
+    },
+    {
+        "password": "I don' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -16.52391242980957
+    },
+    {
+        "password": "maya1997!",
+        "confidence": "0.0001%",
+        "log_score": -16.744361877441406
+    },
+    {
+        "password": "guess: maya9740",
+        "confidence": "0.0001%",
+        "log_score": -16.769222259521484
+    },
+    {
+        "password": "guess: maya40!",
+        "confidence": "0.0001%",
+        "log_score": -16.77235221862793
+    },
+    {
+        "password": "maya1997password",
+        "confidence": "0.0001%",
+        "log_score": -16.912063598632812
+    },
+    {
+        "password": "guess: maya1997*",
+        "confidence": "0.0001%",
+        "log_score": -17.46487045288086
+    },
+    {
+        "password": "guess: maya1997a",
+        "confidence": "0.0001%",
+        "log_score": -17.478069305419922
+    },
+    {
+        "password": "maya1997a",
+        "confidence": "0.0001%",
+        "log_score": -17.496049880981445
+    },
+    {
+        "password": "guess: maya1997s",
+        "confidence": "0.0001%",
+        "log_score": -17.497562408447266
+    },
+    {
+        "password": "guess: maya1997?",
+        "confidence": "0.0001%",
+        "log_score": -17.63075065612793
+    },
+    {
+        "password": "maya19971997",
+        "confidence": "0.0001%",
+        "log_score": -17.846689224243164
+    },
+    {
+        "password": "I donno, I don.",
+        "confidence": "0.0001%",
+        "log_score": -17.965850830078125
+    },
+    {
+        "password": "maya1997senha",
+        "confidence": "0.0001%",
+        "log_score": -18.13051986694336
+    },
+    {
+        "password": "maya1997s",
+        "confidence": "0.0001%",
+        "log_score": -18.168901443481445
+    },
+    {
+        "password": "maya1997?",
+        "confidence": "0.0001%",
+        "log_score": -18.204097747802734
+    },
+    {
+        "password": "maya1997or40",
+        "confidence": "0.0001%",
+        "log_score": -18.23519515991211
+    },
+    {
+        "password": "guess: maya4000",
+        "confidence": "0.0001%",
+        "log_score": -18.24816131591797
+    },
+    {
+        "password": "maya1997.",
+        "confidence": "0.0001%",
+        "log_score": -18.342884063720703
+    },
+    {
+        "password": "guess: maya4047",
+        "confidence": "0.0001%",
+        "log_score": -18.355674743652344
+    },
+    {
+        "password": "maya1997*",
+        "confidence": "0.0001%",
+        "log_score": -18.401386260986328
+    },
+    {
+        "password": "maya199797",
+        "confidence": "0.0001%",
+        "log_score": -18.4958438873291
+    },
+    {
+        "password": "maya1997.40",
+        "confidence": "0.0001%",
+        "log_score": -18.59343719482422
+    },
+    {
+        "password": "maya1997040",
+        "confidence": "0.0001%",
+        "log_score": -18.604589462280273
+    },
+    {
+        "password": "guess: maya1997#",
+        "confidence": "0.0001%",
+        "log_score": -18.84334945678711
+    },
+    {
+        "password": "guess: maya1997$",
+        "confidence": "0.0001%",
+        "log_score": -18.866863250732422
+    },
+    {
+        "password": "guess: maya1997%",
+        "confidence": "0.0001%",
+        "log_score": -19.05362319946289
+    },
+    {
+        "password": "I donno, I donu.",
+        "confidence": "0.0001%",
+        "log_score": -19.106992721557617
+    },
+    {
+        "password": "maya1997senha40",
+        "confidence": "0.0001%",
+        "log_score": -19.13058853149414
+    },
+    {
+        "password": "guess: maya4007",
+        "confidence": "0.0001%",
+        "log_score": -19.17751693725586
+    },
+    {
+        "password": "I donno, I dona.",
+        "confidence": "0.0001%",
+        "log_score": -19.273868560791016
+    },
+    {
+        "password": "I don' t' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -19.75438117980957
+    },
+    {
+        "password": "maya19979740",
+        "confidence": "0.0001%",
+        "log_score": -19.829280853271484
+    },
+    {
+        "password": "I donno, I can'!",
+        "confidence": "0.0001%",
+        "log_score": -19.858470916748047
+    },
+    {
+        "password": "I donno, I dons.",
+        "confidence": "0.0001%",
+        "log_score": -20.077733993530273
+    },
+    {
+        "password": "maya1997or4097",
+        "confidence": "0.0001%",
+        "log_score": -20.151945114135742
+    },
+    {
+        "password": "I donno, I wona.",
+        "confidence": "0.0001%",
+        "log_score": -20.264076232910156
+    },
+    {
+        "password": "maya1997*40",
+        "confidence": "0.0001%",
+        "log_score": -20.401996612548828
+    },
+    {
+        "password": "I donno, I don'!",
+        "confidence": "0.0001%",
+        "log_score": -20.5134334564209
+    },
+    {
+        "password": "maya1997s40",
+        "confidence": "0.0001%",
+        "log_score": -20.5900821685791
+    },
+    {
+        "password": "I donno, I wonu.",
+        "confidence": "0.0001%",
+        "log_score": -20.609880447387695
+    },
+    {
+        "password": "I don' t' t' t'.",
+        "confidence": "0.0001%",
+        "log_score": -20.65640640258789
+    },
+    {
+        "password": "I donno, I doni.",
+        "confidence": "0.0001%",
+        "log_score": -20.67708396911621
+    },
+    {
+        "password": "maya1997199740",
+        "confidence": "0.0001%",
+        "log_score": -20.68033218383789
+    },
+    {
+        "password": "maya199701",
+        "confidence": "0.0001%",
+        "log_score": -20.73138427734375
+    },
+    {
+        "password": "maya19970101",
+        "confidence": "0.0001%",
+        "log_score": -20.73349380493164
+    },
+    {
+        "password": "I don' t' t a.",
+        "confidence": "0.0001%",
+        "log_score": -20.78960609436035
+    },
+    {
+        "password": "I donno, I donk.",
+        "confidence": "0.0001%",
+        "log_score": -20.81826400756836
+    },
+    {
+        "password": "I don' t' t 't.",
+        "confidence": "0.0001%",
+        "log_score": -20.85385513305664
+    },
+    {
+        "password": "I don' t' t ask.",
+        "confidence": "0.0001%",
+        "log_score": -20.93480682373047
+    },
+    {
+        "password": "I don' t' t' .",
+        "confidence": "0.0001%",
+        "log_score": -20.97179412841797
+    },
+    {
+        "password": "guess: maya40097",
+        "confidence": "0.0001%",
+        "log_score": -21.018524169921875
+    },
+    {
+        "password": "guess: maya4097!",
+        "confidence": "0.0001%",
+        "log_score": -21.267040252685547
+    },
+    {
+        "password": "I donno, I donr.",
+        "confidence": "0.0001%",
+        "log_score": -21.40267562866211
+    },
+    {
+        "password": "maya19974040",
+        "confidence": "0.0001%",
+        "log_score": -21.417585372924805
+    },
+    {
+        "password": "I donno, I dona!",
+        "confidence": "0.0001%",
+        "log_score": -21.439010620117188
+    },
+    {
+        "password": "I don' t' t' d.",
+        "confidence": "0.0001%",
+        "log_score": -21.471065521240234
+    },
+    {
+        "password": "I donno, I wonn.",
+        "confidence": "0.0001%",
+        "log_score": -21.609455108642578
+    },
+    {
+        "password": "I donno, I donu!",
+        "confidence": "0.0001%",
+        "log_score": -21.60982894897461
+    },
+    {
+        "password": "I donno, I donn.",
+        "confidence": "0.0001%",
+        "log_score": -21.645923614501953
+    },
+    {
+        "password": "I don' t' t' m.",
+        "confidence": "0.0001%",
+        "log_score": -21.670581817626953
+    },
+    {
+        "password": "I donno, I wona!",
+        "confidence": "0.0001%",
+        "log_score": -21.707355499267578
+    },
+    {
+        "password": "I donno, I won'!",
+        "confidence": "0.0001%",
+        "log_score": -21.858154296875
+    },
+    {
+        "password": "I donno, I wonk!",
+        "confidence": "0.0001%",
+        "log_score": -22.053646087646484
+    },
+    {
+        "password": "maya1997or199740",
+        "confidence": "0.0001%",
+        "log_score": -22.12374496459961
+    },
+    {
+        "password": "maya19970404",
+        "confidence": "0.0001%",
+        "log_score": -22.274181365966797
+    },
+    {
+        "password": "I donno. I can'!",
+        "confidence": "0.0001%",
+        "log_score": -22.41488265991211
+    },
+    {
+        "password": "I donno, I wonu!",
+        "confidence": "0.0001%",
+        "log_score": -22.48044204711914
+    },
+    {
+        "password": "I don' t' t' 't.",
+        "confidence": "0.0001%",
+        "log_score": -22.749074935913086
+    },
+    {
+        "password": "maya19970401",
+        "confidence": "0.0001%",
+        "log_score": -23.438976287841797
+    },
+    {
+        "password": "maya1997or401997",
+        "confidence": "0.0001%",
+        "log_score": -24.31885528564453
+    },
+    {
+        "password": "maya19970400",
+        "confidence": "0.0001%",
+        "log_score": -24.361572265625
+    },
+    {
+        "password": "maya19970405",
+        "confidence": "0.0001%",
+        "log_score": -24.77176284790039
+    },
+    {
+        "password": "maya1997or40497",
+        "confidence": "0.0001%",
+        "log_score": -24.842872619628906
+    },
+    {
+        "password": "maya199719971997",
+        "confidence": "0.0001%",
+        "log_score": -24.880468368530273
+    },
+    {
+        "password": "maya1997or404",
+        "confidence": "0.0001%",
+        "log_score": -24.901609420776367
+    },
+    {
+        "password": "maya19970409",
+        "confidence": "0.0001%",
+        "log_score": -25.022357940673828
+    },
+    {
+        "password": "maya19970403",
+        "confidence": "0.0001%",
+        "log_score": -25.107391357421875
+    },
+    {
+        "password": "maya19970402",
+        "confidence": "0.0001%",
+        "log_score": -25.107818603515625
+    },
+    {
+        "password": "maya19970407",
+        "confidence": "0.0001%",
+        "log_score": -25.188499450683594
+    },
+    {
+        "password": "maya19971994",
+        "confidence": "0.0001%",
+        "log_score": -25.212528228759766
+    },
+    {
+        "password": "maya1997or40!",
+        "confidence": "0.0001%",
+        "log_score": -25.318586349487305
+    },
+    {
+        "password": "maya19970104",
+        "confidence": "0.0001%",
+        "log_score": -25.400907516479492
+    },
+    {
+        "password": "maya19970406",
+        "confidence": "0.0001%",
+        "log_score": -25.439376831054688
+    },
+    {
+        "password": "maya1997senha404",
+        "confidence": "0.0001%",
+        "log_score": -25.55583953857422
+    },
+    {
+        "password": "maya19970105",
+        "confidence": "0.0001%",
+        "log_score": -25.65026092529297
+    },
+    {
+        "password": "I don' t' t' a'!",
+        "confidence": "0.0001%",
+        "log_score": -25.686010360717773
+    },
+    {
+        "password": "maya19971999",
+        "confidence": "0.0001%",
+        "log_score": -25.719032287597656
+    },
+    {
+        "password": "maya1997974040",
+        "confidence": "0.0001%",
+        "log_score": -25.750431060791016
+    },
+    {
+        "password": "maya19970408",
+        "confidence": "0.0001%",
+        "log_score": -25.77252769470215
+    },
+    {
+        "password": "maya19970102",
+        "confidence": "0.0001%",
+        "log_score": -25.81917381286621
+    },
+    {
+        "password": "maya199719974040",
+        "confidence": "0.0001%",
+        "log_score": -25.850177764892578
+    },
+    {
+        "password": "maya19971997040",
+        "confidence": "0.0001%",
+        "log_score": -25.865978240966797
+    },
+    {
+        "password": "maya1997199797",
+        "confidence": "0.0001%",
+        "log_score": -25.93498992919922
+    },
+    {
+        "password": "maya1997or404997",
+        "confidence": "0.0001%",
+        "log_score": -26.009483337402344
+    },
+    {
+        "password": "maya19971997!",
+        "confidence": "0.0001%",
+        "log_score": -26.097488403320312
+    },
+    {
+        "password": "maya1997or1997!",
+        "confidence": "0.0001%",
+        "log_score": -26.293737411499023
+    },
+    {
+        "password": "I don'f know. A.",
+        "confidence": "0.0001%",
+        "log_score": -26.305206298828125
+    },
+    {
+        "password": "maya1997or1997a",
+        "confidence": "0.0001%",
+        "log_score": -26.35774803161621
+    },
+    {
+        "password": "maya19971997maya",
+        "confidence": "0.0001%",
+        "log_score": -26.451942443847656
+    },
+    {
+        "password": "maya1997040440",
+        "confidence": "0.0001%",
+        "log_score": -26.459583282470703
+    },
+    {
+        "password": "maya19971997a",
+        "confidence": "0.0001%",
+        "log_score": -26.689138412475586
+    },
+    {
+        "password": "maya1997or4040",
+        "confidence": "0.0001%",
+        "log_score": -26.691104888916016
+    },
+    {
+        "password": "maya1997or1994",
+        "confidence": "0.0001%",
+        "log_score": -26.715599060058594
+    },
+    {
+        "password": "maya199719977",
+        "confidence": "0.0001%",
+        "log_score": -26.7459774017334
+    },
+    {
+        "password": "maya199719979740",
+        "confidence": "0.0001%",
+        "log_score": -26.771942138671875
+    },
+    {
+        "password": "maya1997404040",
+        "confidence": "0.0001%",
+        "log_score": -27.03005027770996
+    },
+    {
+        "password": "maya199719972024",
+        "confidence": "0.0001%",
+        "log_score": -27.116300582885742
+    },
+    {
+        "password": "maya199704041997",
+        "confidence": "0.0001%",
+        "log_score": -27.133941650390625
+    },
+    {
+        "password": "maya1997or1997me",
+        "confidence": "0.0001%",
+        "log_score": -27.201702117919922
+    },
+    {
+        "password": "maya1997010140",
+        "confidence": "0.0001%",
+        "log_score": -27.23511505126953
+    },
+    {
+        "password": "maya19971997?",
+        "confidence": "0.0001%",
+        "log_score": -27.431907653808594
+    },
+    {
+        "password": "maya19971997or40",
+        "confidence": "0.0001%",
+        "log_score": -27.476957321166992
+    },
+    {
+        "password": "maya1997199777",
+        "confidence": "0.0001%",
+        "log_score": -27.561115264892578
+    },
+    {
+        "password": "maya199704040",
+        "confidence": "0.0001%",
+        "log_score": -27.56545066833496
+    },
+    {
+        "password": "maya1997or409740",
+        "confidence": "0.0001%",
+        "log_score": -27.61157989501953
+    },
+    {
+        "password": "maya19971997666",
+        "confidence": "0.0001%",
+        "log_score": -27.61739730834961
+    },
+    {
+        "password": "maya1997or199797",
+        "confidence": "0.0001%",
+        "log_score": -27.626636505126953
+    },
+    {
+        "password": "maya1997199940",
+        "confidence": "0.0001%",
+        "log_score": -27.63724136352539
+    },
+    {
+        "password": "maya19971997.",
+        "confidence": "0.0001%",
+        "log_score": -27.665882110595703
+    },
+    {
+        "password": "maya199719940",
+        "confidence": "0.0001%",
+        "log_score": -27.71338653564453
+    },
+    {
+        "password": "maya1997or199701",
+        "confidence": "0.0001%",
+        "log_score": -27.73291778564453
+    },
+    {
+        "password": "maya1997or404097",
+        "confidence": "0.0001%",
+        "log_score": -27.774948120117188
+    },
+    {
+        "password": "maya1997199730",
+        "confidence": "0.0001%",
+        "log_score": -27.914031982421875
+    },
+    {
+        "password": "maya1997or4047",
+        "confidence": "0.0001%",
+        "log_score": -27.92074966430664
+    },
+    {
+        "password": "maya199701011997",
+        "confidence": "0.0001%",
+        "log_score": -27.955440521240234
+    },
+    {
+        "password": "maya1997199440",
+        "confidence": "0.0001%",
+        "log_score": -27.964801788330078
+    },
+    {
+        "password": "maya1997199701",
+        "confidence": "0.0001%",
+        "log_score": -28.053558349609375
+    },
+    {
+        "password": "maya19971997740",
+        "confidence": "0.0001%",
+        "log_score": -28.073734283447266
+    },
+    {
+        "password": "maya1997199750",
+        "confidence": "0.0001%",
+        "log_score": -28.10723876953125
+    },
+    {
+        "password": "maya19971997777",
+        "confidence": "0.0001%",
+        "log_score": -28.110166549682617
+    },
+    {
+        "password": "maya1997or1997#",
+        "confidence": "0.0001%",
+        "log_score": -28.110408782958984
+    },
+    {
+        "password": "maya199719944",
+        "confidence": "0.0001%",
+        "log_score": -28.125577926635742
+    },
+    {
+        "password": "maya19971997*",
+        "confidence": "0.0001%",
+        "log_score": -28.151601791381836
+    },
+    {
+        "password": "maya199704004",
+        "confidence": "0.0001%",
+        "log_score": -28.1939754486084
+    },
+    {
+        "password": "maya1997or19940",
+        "confidence": "0.0001%",
+        "log_score": -28.217681884765625
+    },
+    {
+        "password": "maya19971997s",
+        "confidence": "0.0001%",
+        "log_score": -28.236061096191406
+    },
+    {
+        "password": "maya19971997.40",
+        "confidence": "0.0001%",
+        "log_score": -28.25356101989746
+    },
+    {
+        "password": "maya1997199788",
+        "confidence": "0.0001%",
+        "log_score": -28.258995056152344
+    },
+    {
+        "password": "maya1997199700",
+        "confidence": "0.0001%",
+        "log_score": -28.275062561035156
+    },
+    {
+        "password": "maya199719972023",
+        "confidence": "0.0001%",
+        "log_score": -28.289531707763672
+    },
+    {
+        "password": "maya19971997#",
+        "confidence": "0.0001%",
+        "log_score": -28.356468200683594
+    },
+    {
+        "password": "maya1997040040",
+        "confidence": "0.0001%",
+        "log_score": -28.376928329467773
+    },
+    {
+        "password": "maya1997199755",
+        "confidence": "0.0001%",
+        "log_score": -28.414199829101562
+    },
+    {
+        "password": "maya1997404097",
+        "confidence": "0.0001%",
+        "log_score": -28.42141342163086
+    },
+    {
+        "password": "maya1997or1997?",
+        "confidence": "0.0001%",
+        "log_score": -28.459102630615234
+    },
+    {
+        "password": "maya199719970040",
+        "confidence": "0.0001%",
+        "log_score": -28.471858978271484
+    },
+    {
+        "password": "maya199719977740",
+        "confidence": "0.0001%",
+        "log_score": -28.488828659057617
+    },
+    {
+        "password": "maya1997010101",
+        "confidence": "0.0001%",
+        "log_score": -28.499786376953125
+    },
+    {
+        "password": "maya199719976666",
+        "confidence": "0.0001%",
+        "log_score": -28.545520782470703
+    },
+    {
+        "password": "maya1997or19977",
+        "confidence": "0.0001%",
+        "log_score": -28.554044723510742
+    },
+    {
+        "password": "maya19971997**",
+        "confidence": "0.0001%",
+        "log_score": -28.597034454345703
+    },
+    {
+        "password": "maya19971997p",
+        "confidence": "0.0001%",
+        "log_score": -28.61174774169922
+    },
+    {
+        "password": "maya1997or1998",
+        "confidence": "0.0001%",
+        "log_score": -28.623708724975586
+    },
+    {
+        "password": "maya1997or199730",
+        "confidence": "0.0001%",
+        "log_score": -28.70406150817871
+    },
+    {
+        "password": "maya19971997x",
+        "confidence": "0.0001%",
+        "log_score": -28.720623016357422
+    },
+    {
+        "password": "maya199719977777",
+        "confidence": "0.0001%",
+        "log_score": -28.743682861328125
+    },
+    {
+        "password": "maya199719970101",
+        "confidence": "0.0001%",
+        "log_score": -28.75459861755371
+    },
+    {
+        "password": "maya19971997555",
+        "confidence": "0.0001%",
+        "log_score": -28.76673698425293
+    },
+    {
+        "password": "maya199704041234",
+        "confidence": "0.0001%",
+        "log_score": -28.782394409179688
+    },
+    {
+        "password": "maya199704044040",
+        "confidence": "0.0001%",
+        "log_score": -28.783611297607422
+    },
+    {
+        "password": "maya1997199754",
+        "confidence": "0.0001%",
+        "log_score": -28.818344116210938
+    },
+    {
+        "password": "maya199704001",
+        "confidence": "0.0001%",
+        "log_score": -28.85097885131836
+    },
+    {
+        "password": "maya19971997//40",
+        "confidence": "0.0001%",
+        "log_score": -28.863136291503906
+    },
+    {
+        "password": "maya199704042024",
+        "confidence": "0.0001%",
+        "log_score": -28.86884117126465
+    },
+    {
+        "password": "maya19971997c",
+        "confidence": "0.0001%",
+        "log_score": -28.888648986816406
+    },
+    {
+        "password": "maya1997or199440",
+        "confidence": "0.0001%",
+        "log_score": -28.89284896850586
+    },
+    {
+        "password": "maya19971997...",
+        "confidence": "0.0001%",
+        "log_score": -28.898601531982422
+    },
+    {
+        "password": "maya1997199784",
+        "confidence": "0.0001%",
+        "log_score": -28.902456283569336
+    },
+    {
+        "password": "maya1997or409797",
+        "confidence": "0.0001%",
+        "log_score": -28.919578552246094
+    },
+    {
+        "password": "maya1997or19975",
+        "confidence": "0.0001%",
+        "log_score": -28.948772430419922
+    },
+    {
+        "password": "maya19971997n40",
+        "confidence": "0.0001%",
+        "log_score": -28.95067596435547
+    },
+    {
+        "password": "maya1997199997",
+        "confidence": "0.0001%",
+        "log_score": -28.95270347595215
+    },
+    {
+        "password": "maya1997199752",
+        "confidence": "0.0001%",
+        "log_score": -28.963619232177734
+    },
+    {
+        "password": "maya1997199780",
+        "confidence": "0.0001%",
+        "log_score": -28.99651336669922
+    },
+    {
+        "password": "maya1997or199700",
+        "confidence": "0.0001%",
+        "log_score": -28.997257232666016
+    },
+    {
+        "password": "maya1997040140",
+        "confidence": "0.0001%",
+        "log_score": -29.016645431518555
+    },
+    {
+        "password": "maya1997or1999",
+        "confidence": "0.0001%",
+        "log_score": -29.018085479736328
+    },
+    {
+        "password": "maya199719975678",
+        "confidence": "0.0001%",
+        "log_score": -29.020587921142578
+    },
+    {
+        "password": "maya199704044444",
+        "confidence": "0.0001%",
+        "log_score": -29.051166534423828
+    },
+    {
+        "password": "maya1997199756",
+        "confidence": "0.0001%",
+        "log_score": -29.071807861328125
+    },
+    {
+        "password": "maya1997or1997v4",
+        "confidence": "0.0001%",
+        "log_score": -29.081693649291992
+    },
+    {
+        "password": "maya19971997840",
+        "confidence": "0.0001%",
+        "log_score": -29.086545944213867
+    },
+    {
+        "password": "maya1997199789",
+        "confidence": "0.0001%",
+        "log_score": -29.094993591308594
+    },
+    {
+        "password": "maya1997or1997v1",
+        "confidence": "0.0001%",
+        "log_score": -29.097881317138672
+    },
+    {
+        "password": "maya1997or1997v2",
+        "confidence": "0.0001%",
+        "log_score": -29.10743522644043
+    },
+    {
+        "password": "maya199704011997",
+        "confidence": "0.0001%",
+        "log_score": -29.112579345703125
+    },
+    {
+        "password": "maya199719975040",
+        "confidence": "0.0001%",
+        "log_score": -29.120725631713867
+    },
+    {
+        "password": "maya19971997v",
+        "confidence": "0.0001%",
+        "log_score": -29.133316040039062
+    },
+    {
+        "password": "maya1997199444",
+        "confidence": "0.0001%",
+        "log_score": -29.13495635986328
+    },
+    {
+        "password": "maya1997199760",
+        "confidence": "0.0001%",
+        "log_score": -29.150859832763672
+    },
+    {
+        "password": "maya1997199757",
+        "confidence": "0.0001%",
+        "log_score": -29.15262222290039
+    },
+    {
+        "password": "maya199704000",
+        "confidence": "0.0001%",
+        "log_score": -29.156044006347656
+    },
+    {
+        "password": "maya1997or199754",
+        "confidence": "0.0001%",
+        "log_score": -29.23999786376953
+    },
+    {
+        "password": "maya19971997540",
+        "confidence": "0.0001%",
+        "log_score": -29.254058837890625
+    },
+    {
+        "password": "maya199719970404",
+        "confidence": "0.0001%",
+        "log_score": -29.28352165222168
+    },
+    {
+        "password": "maya1997or1997**",
+        "confidence": "0.0001%",
+        "log_score": -29.2998104095459
+    },
+    {
+        "password": "maya1997199769",
+        "confidence": "0.0001%",
+        "log_score": -29.314374923706055
+    },
+    {
+        "password": "maya1997or1997u",
+        "confidence": "0.0001%",
+        "log_score": -29.321056365966797
+    },
+    {
+        "password": "maya1997199759",
+        "confidence": "0.0001%",
+        "log_score": -29.322193145751953
+    },
+    {
+        "password": "maya199719975540",
+        "confidence": "0.0001%",
+        "log_score": -29.346874237060547
+    },
+    {
+        "password": "maya19971997140",
+        "confidence": "0.0001%",
+        "log_score": -29.386653900146484
+    },
+    {
+        "password": "maya199704045678",
+        "confidence": "0.0001%",
+        "log_score": -29.386741638183594
+    },
+    {
+        "password": "maya199719975555",
+        "confidence": "0.0001%",
+        "log_score": -29.395946502685547
+    },
+    {
+        "password": "maya1997or1997a1",
+        "confidence": "0.0001%",
+        "log_score": -29.398603439331055
+    },
+    {
+        "password": "maya1997040000",
+        "confidence": "0.0001%",
+        "log_score": -29.40017318725586
+    },
+    {
+        "password": "maya19971997*40",
+        "confidence": "0.0001%",
+        "log_score": -29.40571403503418
+    },
+    {
+        "password": "maya1997or199734",
+        "confidence": "0.0001%",
+        "log_score": -29.434104919433594
+    },
+    {
+        "password": "maya199719978840",
+        "confidence": "0.0001%",
+        "log_score": -29.443134307861328
+    },
+    {
+        "password": "maya1997199751",
+        "confidence": "0.0001%",
+        "log_score": -29.451820373535156
+    },
+    {
+        "password": "maya1997199707",
+        "confidence": "0.0001%",
+        "log_score": -29.46103286743164
+    },
+    {
+        "password": "maya199719973040",
+        "confidence": "0.0001%",
+        "log_score": -29.463430404663086
+    },
+    {
+        "password": "maya199719975940",
+        "confidence": "0.0001%",
+        "log_score": -29.489280700683594
+    },
+    {
+        "password": "maya199719972037",
+        "confidence": "0.0001%",
+        "log_score": -29.51294708251953
+    },
+    {
+        "password": "maya199701012024",
+        "confidence": "0.0001%",
+        "log_score": -29.531173706054688
+    },
+    {
+        "password": "maya199740404040",
+        "confidence": "0.0001%",
+        "log_score": -29.53315544128418
+    },
+    {
+        "password": "maya199701011234",
+        "confidence": "0.0001%",
+        "log_score": -29.600072860717773
+    },
+    {
+        "password": "maya1997199767",
+        "confidence": "0.0001%",
+        "log_score": -29.609188079833984
+    },
+    {
+        "password": "maya19971997a40",
+        "confidence": "0.0001%",
+        "log_score": -29.619651794433594
+    },
+    {
+        "password": "maya1997199787",
+        "confidence": "0.0001%",
+        "log_score": -29.626548767089844
+    },
+    {
+        "password": "maya19971997k40",
+        "confidence": "0.0001%",
+        "log_score": -29.62702178955078
+    },
+    {
+        "password": "maya199719970940",
+        "confidence": "0.0001%",
+        "log_score": -29.656005859375
+    },
+    {
+        "password": "maya199719971234",
+        "confidence": "0.0001%",
+        "log_score": -29.66610336303711
+    },
+    {
+        "password": "maya1997040123",
+        "confidence": "0.0001%",
+        "log_score": -29.703895568847656
+    },
+    {
+        "password": "maya199719970440",
+        "confidence": "0.0001%",
+        "log_score": -29.71773338317871
+    },
+    {
+        "password": "maya19971997340",
+        "confidence": "0.0001%",
+        "log_score": -29.727277755737305
+    },
+    {
+        "password": "maya19971997400",
+        "confidence": "0.0001%",
+        "log_score": -29.729398727416992
+    },
+    {
+        "password": "maya199719970140",
+        "confidence": "0.0001%",
+        "log_score": -29.73016929626465
+    },
+    {
+        "password": "maya1997or4097?",
+        "confidence": "0.0001%",
+        "log_score": -29.735332489013672
+    },
+    {
+        "password": "maya199719974097",
+        "confidence": "0.0001%",
+        "log_score": -29.791175842285156
+    },
+    {
+        "password": "maya1997040404",
+        "confidence": "0.0001%",
+        "log_score": -29.801273345947266
+    },
+    {
+        "password": "maya1997199753",
+        "confidence": "0.0001%",
+        "log_score": -29.81728172302246
+    },
+    {
+        "password": "maya199704012345",
+        "confidence": "0.0001%",
+        "log_score": -29.82202911376953
+    },
+    {
+        "password": "maya1997199781",
+        "confidence": "0.0001%",
+        "log_score": -29.840681076049805
+    },
+    {
+        "password": "maya199719975544",
+        "confidence": "0.0001%",
+        "log_score": -29.84228515625
+    },
+    {
+        "password": "maya1997199770",
+        "confidence": "0.0001%",
+        "log_score": -29.850309371948242
+    },
+    {
+        "password": "maya199719971940",
+        "confidence": "0.0001%",
+        "log_score": -29.8612117767334
+    },
+    {
+        "password": "maya19971997997",
+        "confidence": "0.0001%",
+        "log_score": -29.876815795898438
+    },
+    {
+        "password": "maya1997199731",
+        "confidence": "0.0001%",
+        "log_score": -29.87816619873047
+    },
+    {
+        "password": "maya1997or4097!",
+        "confidence": "0.0001%",
+        "log_score": -29.901960372924805
+    },
+    {
+        "password": "maya1997or4097s",
+        "confidence": "0.0001%",
+        "log_score": -29.914745330810547
+    },
+    {
+        "password": "maya19971997kay",
+        "confidence": "0.0001%",
+        "log_score": -29.92516326904297
+    },
+    {
+        "password": "maya199704044567",
+        "confidence": "0.0001%",
+        "log_score": -29.93683624267578
+    },
+    {
+        "password": "maya1997or199750",
+        "confidence": "0.0001%",
+        "log_score": -29.940711975097656
+    },
+    {
+        "password": "maya199719978940",
+        "confidence": "0.0001%",
+        "log_score": -29.942699432373047
+    },
+    {
+        "password": "maya19971997p40",
+        "confidence": "0.0001%",
+        "log_score": -29.945966720581055
+    },
+    {
+        "password": "maya1997199703",
+        "confidence": "0.0001%",
+        "log_score": -29.947219848632812
+    },
+    {
+        "password": "maya199719970997",
+        "confidence": "0.0001%",
+        "log_score": -29.96626091003418
+    },
+    {
+        "password": "maya1997040447",
+        "confidence": "0.0001%",
+        "log_score": -29.966602325439453
+    },
+    {
+        "password": "maya1997199758",
+        "confidence": "0.0001%",
+        "log_score": -29.980161666870117
+    },
+    {
+        "password": "maya19971997640",
+        "confidence": "0.0001%",
+        "log_score": -29.985897064208984
+    },
+    {
+        "password": "maya1997or199940",
+        "confidence": "0.0001%",
+        "log_score": -30.019498825073242
+    },
+    {
+        "password": "maya19971997654",
+        "confidence": "0.0001%",
+        "log_score": -30.02165985107422
+    },
+    {
+        "password": "maya199719970000",
+        "confidence": "0.0001%",
+        "log_score": -30.02685546875
+    },
+    {
+        "password": "maya1997199734",
+        "confidence": "0.0001%",
+        "log_score": -30.044986724853516
+    },
+    {
+        "password": "maya199719976940",
+        "confidence": "0.0001%",
+        "log_score": -30.046384811401367
+    },
+    {
+        "password": "maya1997040423",
+        "confidence": "0.0001%",
+        "log_score": -30.08307647705078
+    },
+    {
+        "password": "maya199719978888",
+        "confidence": "0.0001%",
+        "log_score": -30.087629318237305
+    },
+    {
+        "password": "maya1997or199497",
+        "confidence": "0.0001%",
+        "log_score": -30.093671798706055
+    },
+    {
+        "password": "maya1997199739",
+        "confidence": "0.0001%",
+        "log_score": -30.099668502807617
+    },
+    {
+        "password": "maya199719972040",
+        "confidence": "0.0001%",
+        "log_score": -30.10143280029297
+    },
+    {
+        "password": "maya1997or199780",
+        "confidence": "0.0001%",
+        "log_score": -30.125181198120117
+    },
+    {
+        "password": "maya199719999740",
+        "confidence": "0.0001%",
+        "log_score": -30.125415802001953
+    },
+    {
+        "password": "maya1997199722",
+        "confidence": "0.0001%",
+        "log_score": -30.1304988861084
+    },
+    {
+        "password": "maya1997or1997%",
+        "confidence": "0.0001%",
+        "log_score": -30.131607055664062
+    },
+    {
+        "password": "maya19971997888",
+        "confidence": "0.0001%",
+        "log_score": -30.137420654296875
+    },
+    {
+        "password": "maya1997or199714",
+        "confidence": "0.0001%",
+        "log_score": -30.14557647705078
+    },
+    {
+        "password": "maya199701012345",
+        "confidence": "0.0001%",
+        "log_score": -30.145713806152344
+    },
+    {
+        "password": "maya19971997,40",
+        "confidence": "0.0001%",
+        "log_score": -30.155750274658203
+    },
+    {
+        "password": "maya1997or199737",
+        "confidence": "0.0001%",
+        "log_score": -30.155811309814453
+    },
+    {
+        "password": "maya1997040401",
+        "confidence": "0.0001%",
+        "log_score": -30.169578552246094
+    },
+    {
+        "password": "maya1997199771",
+        "confidence": "0.0001%",
+        "log_score": -30.171981811523438
+    },
+    {
+        "password": "maya1997or1997a0",
+        "confidence": "0.0001%",
+        "log_score": -30.185531616210938
+    },
+    {
+        "password": "maya19971994444",
+        "confidence": "0.0001%",
+        "log_score": -30.186492919921875
+    },
+    {
+        "password": "maya1997199721",
+        "confidence": "0.0001%",
+        "log_score": -30.18671226501465
+    },
+    {
+        "password": "maya1997or199755",
+        "confidence": "0.0001%",
+        "log_score": -30.187923431396484
+    },
+    {
+        "password": "maya19971997524",
+        "confidence": "0.0001%",
+        "log_score": -30.194250106811523
+    },
+    {
+        "password": "maya1997199764",
+        "confidence": "0.0001%",
+        "log_score": -30.208995819091797
+    },
+    {
+        "password": "maya199701010101",
+        "confidence": "0.0001%",
+        "log_score": -30.217002868652344
+    },
+    {
+        "password": "maya1997040442",
+        "confidence": "0.0001%",
+        "log_score": -30.229787826538086
+    },
+    {
+        "password": "maya1997199732",
+        "confidence": "0.0001%",
+        "log_score": -30.24207878112793
+    },
+    {
+        "password": "maya199719978040",
+        "confidence": "0.0001%",
+        "log_score": -30.244001388549805
+    },
+    {
+        "password": "maya199704011234",
+        "confidence": "0.0001%",
+        "log_score": -30.248226165771484
+    },
+    {
+        "password": "maya19971997v4",
+        "confidence": "0.0001%",
+        "log_score": -30.26092529296875
+    },
+    {
+        "password": "maya1997040400",
+        "confidence": "0.0001%",
+        "log_score": -30.26856803894043
+    },
+    {
+        "password": "maya199704012024",
+        "confidence": "0.0001%",
+        "log_score": -30.277080535888672
+    },
+    {
+        "password": "maya19970404555",
+        "confidence": "0.0001%",
+        "log_score": -30.29524803161621
+    },
+    {
+        "password": "maya1997040421",
+        "confidence": "0.0001%",
+        "log_score": -30.302867889404297
+    },
+    {
+        "password": "maya19971997521",
+        "confidence": "0.0001%",
+        "log_score": -30.334259033203125
+    },
+    {
+        "password": "maya19970404040",
+        "confidence": "0.0001%",
+        "log_score": -30.367942810058594
+    },
+    {
+        "password": "maya199704042023",
+        "confidence": "0.0001%",
+        "log_score": -30.371280670166016
+    },
+    {
+        "password": "maya199704040404",
+        "confidence": "0.0001%",
+        "log_score": -30.3851318359375
+    },
+    {
+        "password": "maya199719975740",
+        "confidence": "0.0001%",
+        "log_score": -30.405231475830078
+    },
+    {
+        "password": "maya199704045555",
+        "confidence": "0.0001%",
+        "log_score": -30.40776824951172
+    },
+    {
+        "password": "maya199719972000",
+        "confidence": "0.0001%",
+        "log_score": -30.42420768737793
+    },
+    {
+        "password": "maya19971997n1",
+        "confidence": "0.0001%",
+        "log_score": -30.44367027282715
+    },
+    {
+        "password": "maya19971997or97",
+        "confidence": "0.0001%",
+        "log_score": -30.461029052734375
+    },
+    {
+        "password": "maya1997199786",
+        "confidence": "0.0001%",
+        "log_score": -30.503307342529297
+    },
+    {
+        "password": "maya199719975340",
+        "confidence": "0.0001%",
+        "log_score": -30.503334045410156
+    },
+    {
+        "password": "maya199719970707",
+        "confidence": "0.0001%",
+        "log_score": -30.519817352294922
+    },
+    {
+        "password": "maya1997199782",
+        "confidence": "0.0001%",
+        "log_score": -30.52751922607422
+    },
+    {
+        "password": "maya199719975566",
+        "confidence": "0.0001%",
+        "log_score": -30.52814483642578
+    },
+    {
+        "password": "maya199701012025",
+        "confidence": "0.0001%",
+        "log_score": -30.52922821044922
+    },
+    {
+        "password": "maya199701012023",
+        "confidence": "0.0001%",
+        "log_score": -30.533321380615234
+    },
+    {
+        "password": "maya199719975640",
+        "confidence": "0.0001%",
+        "log_score": -30.537189483642578
+    },
+    {
+        "password": "maya199719944444",
+        "confidence": "0.0001%",
+        "log_score": -30.542455673217773
+    },
+    {
+        "password": "maya1997or1997a5",
+        "confidence": "0.0001%",
+        "log_score": -30.543052673339844
+    },
+    {
+        "password": "maya199719972017",
+        "confidence": "0.0001%",
+        "log_score": -30.545616149902344
+    },
+    {
+        "password": "maya1997040422",
+        "confidence": "0.0001%",
+        "log_score": -30.54669952392578
+    },
+    {
+        "password": "maya19971997523",
+        "confidence": "0.0001%",
+        "log_score": -30.54928970336914
+    },
+    {
+        "password": "maya1997199763",
+        "confidence": "0.0001%",
+        "log_score": -30.55414581298828
+    },
+    {
+        "password": "maya199719970120",
+        "confidence": "0.0001%",
+        "log_score": -30.615707397460938
+    },
+    {
+        "password": "maya1997040441",
+        "confidence": "0.0001%",
+        "log_score": -30.61598014831543
+    },
+    {
+        "password": "maya199719975234",
+        "confidence": "0.0001%",
+        "log_score": -30.62684440612793
+    },
+    {
+        "password": "maya1997199733",
+        "confidence": "0.0001%",
+        "log_score": -30.66353416442871
+    },
+    {
+        "password": "maya199719970123",
+        "confidence": "0.0001%",
+        "log_score": -30.667495727539062
+    },
+    {
+        "password": "maya199719970701",
+        "confidence": "0.0001%",
+        "log_score": -30.678991317749023
+    },
+    {
+        "password": "maya199704042025",
+        "confidence": "0.0001%",
+        "log_score": -30.702322006225586
+    },
+    {
+        "password": "maya1997199775",
+        "confidence": "0.0001%",
+        "log_score": -30.71692657470703
+    },
+    {
+        "password": "maya1997199783",
+        "confidence": "0.0001%",
+        "log_score": -30.723655700683594
+    },
+    {
+        "password": "maya199719975252",
+        "confidence": "0.0001%",
+        "log_score": -30.734594345092773
+    },
+    {
+        "password": "maya199719975140",
+        "confidence": "0.0001%",
+        "log_score": -30.77339744567871
+    },
+    {
+        "password": "maya199704012023",
+        "confidence": "0.0001%",
+        "log_score": -30.777395248413086
+    },
+    {
+        "password": "maya199719970505",
+        "confidence": "0.0001%",
+        "log_score": -30.83131217956543
+    },
+    {
+        "password": "maya1997199776",
+        "confidence": "0.0001%",
+        "log_score": -30.850791931152344
+    },
+    {
+        "password": "maya199719970523",
+        "confidence": "0.0001%",
+        "log_score": -30.89008331298828
+    },
+    {
+        "password": "maya199719970904",
+        "confidence": "0.0001%",
+        "log_score": -30.909439086914062
+    },
+    {
+        "password": "maya199719970111",
+        "confidence": "0.0001%",
+        "log_score": -30.92855453491211
+    },
+    {
+        "password": "maya199719970909",
+        "confidence": "0.0001%",
+        "log_score": -30.940763473510742
+    },
+    {
+        "password": "maya199704040000",
+        "confidence": "0.0001%",
+        "log_score": -30.945114135742188
+    },
+    {
+        "password": "maya199719972025",
+        "confidence": "0.0001%",
+        "log_score": -30.95447540283203
+    },
+    {
+        "password": "maya199719970520",
+        "confidence": "0.0001%",
+        "log_score": -30.971435546875
+    },
+    {
+        "password": "maya199719975240",
+        "confidence": "0.0001%",
+        "log_score": -30.976844787597656
+    },
+    {
+        "password": "maya199719975123",
+        "confidence": "0.0001%",
+        "log_score": -31.024084091186523
+    },
+    {
+        "password": "maya199719970401",
+        "confidence": "0.0001%",
+        "log_score": -31.03528594970703
+    },
+    {
+        "password": "maya199719970901",
+        "confidence": "0.0001%",
+        "log_score": -31.05623435974121
+    },
+    {
+        "password": "maya199719970121",
+        "confidence": "0.0001%",
+        "log_score": -31.07442283630371
+    },
+    {
+        "password": "maya199719972004",
+        "confidence": "0.0001%",
+        "log_score": -31.082815170288086
+    },
+    {
+        "password": "maya199719970704",
+        "confidence": "0.0001%",
+        "log_score": -31.096067428588867
+    },
+    {
+        "password": "maya199719970115",
+        "confidence": "0.0001%",
+        "log_score": -31.134864807128906
+    },
+    {
+        "password": "maya199719971994",
+        "confidence": "0.0001%",
+        "log_score": -31.13979148864746
+    },
+    {
+        "password": "maya199719970125",
+        "confidence": "0.0001%",
+        "log_score": -31.145774841308594
+    },
+    {
+        "password": "maya199719970110",
+        "confidence": "0.0001%",
+        "log_score": -31.15045738220215
+    },
+    {
+        "password": "maya199719970122",
+        "confidence": "0.0001%",
+        "log_score": -31.157155990600586
+    },
+    {
+        "password": "maya199719974000",
+        "confidence": "0.0001%",
+        "log_score": -31.1837215423584
+    },
+    {
+        "password": "maya199701010001",
+        "confidence": "0.0001%",
+        "log_score": -31.187267303466797
+    },
+    {
+        "password": "maya199719978844",
+        "confidence": "0.0001%",
+        "log_score": -31.195236206054688
+    },
+    {
+        "password": "maya199719972007",
+        "confidence": "0.0001%",
+        "log_score": -31.241947174072266
+    },
+    {
+        "password": "maya199719975674",
+        "confidence": "0.0001%",
+        "log_score": -31.245847702026367
+    },
+    {
+        "password": "maya199719970504",
+        "confidence": "0.0001%",
+        "log_score": -31.245933532714844
+    },
+    {
+        "password": "maya199719970112",
+        "confidence": "0.0001%",
+        "log_score": -31.247854232788086
+    },
+    {
+        "password": "maya199719970004",
+        "confidence": "0.0001%",
+        "log_score": -31.25552749633789
+    },
+    {
+        "password": "maya199719970522",
+        "confidence": "0.0001%",
+        "log_score": -31.302120208740234
+    },
+    {
+        "password": "maya199719970400",
+        "confidence": "0.0001%",
+        "log_score": -31.346553802490234
+    },
+    {
+        "password": "maya199719970001",
+        "confidence": "0.0001%",
+        "log_score": -31.38683319091797
+    },
+    {
+        "password": "maya199719970119",
+        "confidence": "0.0001%",
+        "log_score": -31.43966293334961
+    },
+    {
+        "password": "maya199719975244",
+        "confidence": "0.0001%",
+        "log_score": -31.45703887939453
+    },
+    {
+        "password": "maya199704044044",
+        "confidence": "0.0001%",
+        "log_score": -31.460872650146484
+    },
+    {
+        "password": "maya199719972020",
+        "confidence": "0.0001%",
+        "log_score": -31.483253479003906
+    },
+    {
+        "password": "maya199719970501",
+        "confidence": "0.0001%",
+        "log_score": -31.499570846557617
+    },
+    {
+        "password": "maya199719974004",
+        "confidence": "0.0001%",
+        "log_score": -31.531003952026367
+    },
+    {
+        "password": "maya199719975243",
+        "confidence": "0.0001%",
+        "log_score": -31.535797119140625
+    },
+    {
+        "password": "maya199719970525",
+        "confidence": "0.0001%",
+        "log_score": -31.552288055419922
+    },
+    {
+        "password": "maya199719970521",
+        "confidence": "0.0001%",
+        "log_score": -31.554075241088867
+    },
+    {
+        "password": "maya199719970503",
+        "confidence": "0.0001%",
+        "log_score": -31.584869384765625
+    },
+    {
+        "password": "maya199701010100",
+        "confidence": "0.0001%",
+        "log_score": -31.58943748474121
+    },
+    {
+        "password": "maya199719970104",
+        "confidence": "0.0001%",
+        "log_score": -31.603620529174805
+    },
+    {
+        "password": "maya199719972019",
+        "confidence": "0.0001%",
+        "log_score": -31.627254486083984
+    },
+    {
+        "password": "maya199719975210",
+        "confidence": "0.0001%",
+        "log_score": -31.666950225830078
+    },
+    {
+        "password": "maya199719970705",
+        "confidence": "0.0001%",
+        "log_score": -31.679136276245117
+    },
+    {
+        "password": "maya199719970703",
+        "confidence": "0.0001%",
+        "log_score": -31.684646606445312
+    },
+    {
+        "password": "maya199719975214",
+        "confidence": "0.0001%",
+        "log_score": -31.709163665771484
+    },
+    {
+        "password": "maya199719970907",
+        "confidence": "0.0001%",
+        "log_score": -31.719541549682617
+    },
+    {
+        "password": "maya199719970524",
+        "confidence": "0.0001%",
+        "log_score": -31.720800399780273
+    },
+    {
+        "password": "maya199719971231",
+        "confidence": "0.0001%",
+        "log_score": -31.796463012695312
+    },
+    {
+        "password": "maya199719975124",
+        "confidence": "0.0001%",
+        "log_score": -31.797391891479492
+    },
+    {
+        "password": "maya199704040001",
+        "confidence": "0.0001%",
+        "log_score": -31.800922393798828
+    },
+    {
+        "password": "maya199719970528",
+        "confidence": "0.0001%",
+        "log_score": -31.80230712890625
+    },
+    {
+        "password": "maya199719970128",
+        "confidence": "0.0001%",
+        "log_score": -31.81216049194336
+    },
+    {
+        "password": "maya199719970129",
+        "confidence": "0.0001%",
+        "log_score": -31.81385040283203
+    },
+    {
+        "password": "maya199719975241",
+        "confidence": "0.0001%",
+        "log_score": -31.82222557067871
+    },
+    {
+        "password": "maya199719976661",
+        "confidence": "0.0001%",
+        "log_score": -31.858314514160156
+    },
+    {
+        "password": "maya199719976660",
+        "confidence": "0.0001%",
+        "log_score": -31.859661102294922
+    },
+    {
+        "password": "maya199719971230",
+        "confidence": "0.0001%",
+        "log_score": -31.88211441040039
+    },
+    {
+        "password": "maya199719972022",
+        "confidence": "0.0001%",
+        "log_score": -31.889976501464844
+    },
+    {
+        "password": "maya199719970117",
+        "confidence": "0.0001%",
+        "log_score": -31.895248413085938
+    },
+    {
+        "password": "maya199719970127",
+        "confidence": "0.0001%",
+        "log_score": -31.89778709411621
+    },
+    {
+        "password": "maya199719975144",
+        "confidence": "0.0001%",
+        "log_score": -31.897991180419922
+    },
+    {
+        "password": "maya199719970114",
+        "confidence": "0.0001%",
+        "log_score": -31.90572738647461
+    },
+    {
+        "password": "maya199719970506",
+        "confidence": "0.0001%",
+        "log_score": -31.917593002319336
+    },
+    {
+        "password": "maya199719970708",
+        "confidence": "0.0001%",
+        "log_score": -31.93410301208496
+    },
+    {
+        "password": "maya199719975213",
+        "confidence": "0.0001%",
+        "log_score": -31.950130462646484
+    },
+    {
+        "password": "maya199701012020",
+        "confidence": "0.0001%",
+        "log_score": -31.963354110717773
+    },
+    {
+        "password": "maya199719975231",
+        "confidence": "0.0001%",
+        "log_score": -31.965347290039062
+    },
+    {
+        "password": "maya199719970527",
+        "confidence": "0.0001%",
+        "log_score": -31.969289779663086
+    },
+    {
+        "password": "maya199719975550",
+        "confidence": "0.0001%",
+        "log_score": -31.9730224609375
+    },
+    {
+        "password": "maya199704000001",
+        "confidence": "0.0001%",
+        "log_score": -31.982587814331055
+    },
+    {
+        "password": "maya199719975211",
+        "confidence": "0.0001%",
+        "log_score": -32.00904083251953
+    },
+    {
+        "password": "maya199704040400",
+        "confidence": "0.0001%",
+        "log_score": -32.0175666809082
+    },
+    {
+        "password": "maya199719975247",
+        "confidence": "0.0001%",
+        "log_score": -32.02101135253906
+    },
+    {
+        "password": "maya199719975672",
+        "confidence": "0.0001%",
+        "log_score": -32.04643249511719
+    },
+    {
+        "password": "maya199719975212",
+        "confidence": "0.0001%",
+        "log_score": -32.103492736816406
+    },
+    {
+        "password": "maya199719975742",
+        "confidence": "0.0001%",
+        "log_score": -32.137516021728516
+    },
+    {
+        "password": "maya199719975246",
+        "confidence": "0.0001%",
+        "log_score": -32.15465545654297
+    },
+    {
+        "password": "maya199719975551",
+        "confidence": "0.0001%",
+        "log_score": -32.17760467529297
+    },
+    {
+        "password": "maya199719970409",
+        "confidence": "0.0001%",
+        "log_score": -32.180076599121094
+    },
+    {
+        "password": "maya199719975643",
+        "confidence": "0.0001%",
+        "log_score": -32.18760681152344
+    },
+    {
+        "password": "maya199719975044",
+        "confidence": "0.0001%",
+        "log_score": -32.192596435546875
+    },
+    {
+        "password": "maya199719975236",
+        "confidence": "0.0001%",
+        "log_score": -32.2004508972168
+    },
+    {
+        "password": "maya199719975242",
+        "confidence": "0.0001%",
+        "log_score": -32.23812484741211
+    },
+    {
+        "password": "maya199719975121",
+        "confidence": "0.0001%",
+        "log_score": -32.336219787597656
+    },
+    {
+        "password": "maya199719975254",
+        "confidence": "0.0001%",
+        "log_score": -32.342529296875
+    },
+    {
+        "password": "maya199719975245",
+        "confidence": "0.0001%",
+        "log_score": -32.35792922973633
+    },
+    {
+        "password": "maya199719975141",
+        "confidence": "0.0001%",
+        "log_score": -32.37077713012695
+    },
+    {
+        "password": "maya199719971404",
+        "confidence": "0.0001%",
+        "log_score": -32.40220260620117
+    },
+    {
+        "password": "maya199719977771",
+        "confidence": "0.0001%",
+        "log_score": -32.50495529174805
+    },
+    {
+        "password": "maya199719978404",
+        "confidence": "0.0001%",
+        "log_score": -32.52354431152344
+    },
+    {
+        "password": "maya199719976662",
+        "confidence": "0.0001%",
+        "log_score": -32.52445983886719
+    },
+    {
+        "password": "maya199719975255",
+        "confidence": "0.0001%",
+        "log_score": -32.5473518371582
+    }
+]

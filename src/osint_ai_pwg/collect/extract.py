@@ -151,6 +151,9 @@ class HeuristicExtractor:
 # the value to be, not something we inferred from a sentence.
 _STRUCTURED_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("birthdate", re.compile(r'itemprop=["\']bday["\'][^>]*content=["\']([^"\']+)["\']', re.I)),
+    # content= first: Cloudflare rewrites visible addresses and mailto targets into
+    # /cdn-cgi/l/email-protection, and a meta value is the only copy that survives.
+    ("email", re.compile(r'itemprop=["\']email["\'][^>]*content=["\']([^"\'<>\s]+@[^"\'<>\s]+)["\']', re.I)),
     ("email", re.compile(r'itemprop=["\']email["\'][^>]*>(?:\s*<[^>]+>)*\s*([^<>\s]+@[^<>\s]+)', re.I)),
     ("city", re.compile(r'itemprop=["\']homeLocation["\'][^>]*>(?:\s*<[^>]+>)*\s*([^<>]{2,60})<', re.I)),
     ("name", re.compile(r'itemprop=["\']name["\'][^>]*>(?:\s*<[^>]+>)*\s*([^<>]{2,80})<', re.I)),

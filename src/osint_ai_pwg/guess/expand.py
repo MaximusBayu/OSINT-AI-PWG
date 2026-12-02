@@ -37,8 +37,27 @@ _SEPARATORS = ["", ".", "_", "-"]
 _LEET = str.maketrans({"a": "@", "e": "3", "i": "1", "o": "0", "s": "$"})
 
 
+# Conditions that send no PII to the engine. The expansion layer must agree with the
+# prompt builder, or C0 quietly gets personalised candidates and stops being a baseline.
+_NO_PII = frozenset({Condition.C0, Condition.C1})
+
+# Trawling baseline: what an attacker tries with no knowledge of the target. Small on
+# purpose, it is a floor, not a dictionary attack.
+TRAWLING: tuple[str, ...] = (
+    "123456", "password", "12345678", "qwerty", "123456789", "12345", "1234", "111111",
+    "1234567", "dragon", "123123", "baseball", "abc123", "football", "monkey", "letmein",
+    "shadow", "master", "666666", "qwertyuiop", "123321", "mustang", "1234567890",
+    "michael", "654321", "superman", "1qaz2wsx", "7777777", "121212", "000000",
+    "qazwsx", "123qwe", "killer", "trustno1", "jordan", "jennifer", "zxcvbnm",
+    "asdfgh", "hunter", "buster", "soccer", "harley", "batman", "andrew", "tigger",
+    "sunshine", "iloveyou", "welcome", "admin", "password1",
+)
+
+
 def _fields(profile: NormalizedProfile, condition: Condition) -> dict[str, str]:
     """Return the profile fields that survive the condition's ablation."""
+    if condition in _NO_PII:
+        return {}
     ablated = _ABLATED.get(condition, set())
     out: dict[str, str] = {}
     for name, pf in profile.fields.items():
@@ -85,7 +104,7 @@ def expand_candidates(
     are not silently unreachable.
     """
     f = _fields(profile, condition)
-    bases: list[str] = []
+    bases: list[str] = list(TRAWLING) if not f else []
 
     username = f.get("username")
     if username:

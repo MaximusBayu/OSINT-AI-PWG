@@ -1,0 +1,4017 @@
+[
+    {
+        "password": "tom3381",
+        "confidence": "13.4847%",
+        "log_score": -2.0036110877990723
+    },
+    {
+        "password": "tom3381portland",
+        "confidence": "8.8894%",
+        "log_score": -2.420313835144043
+    },
+    {
+        "password": "tom33portland81",
+        "confidence": "3.9590%",
+        "log_score": -3.229187488555908
+    },
+    {
+        "password": "tom33!81portland",
+        "confidence": "3.5056%",
+        "log_score": -3.350813627243042
+    },
+    {
+        "password": "tom33!portland81",
+        "confidence": "1.8240%",
+        "log_score": -4.004133224487305
+    },
+    {
+        "password": "tom3381!",
+        "confidence": "1.2028%",
+        "log_score": -4.420516014099121
+    },
+    {
+        "password": "\"tom33\"",
+        "confidence": "0.6549%",
+        "log_score": -5.0284504890441895
+    },
+    {
+        "password": "tom33@portland",
+        "confidence": "0.4396%",
+        "log_score": -5.427159786224365
+    },
+    {
+        "password": "tom33!81pdx",
+        "confidence": "0.4138%",
+        "log_score": -5.487527370452881
+    },
+    {
+        "password": "tom33!1981",
+        "confidence": "0.3937%",
+        "log_score": -5.5373053550720215
+    },
+    {
+        "password": "tom3381PORTLAND",
+        "confidence": "0.2917%",
+        "log_score": -5.837136268615723
+    },
+    {
+        "password": "root",
+        "confidence": "0.2729%",
+        "log_score": -5.903738021850586
+    },
+    {
+        "password": "guess: tom1981",
+        "confidence": "0.2524%",
+        "log_score": -5.981887340545654
+    },
+    {
+        "password": "tom3381@portland",
+        "confidence": "0.1920%",
+        "log_score": -6.255570888519287
+    },
+    {
+        "password": "tom1981portland",
+        "confidence": "0.1673%",
+        "log_score": -6.392919540405273
+    },
+    {
+        "password": "guess: tom81!",
+        "confidence": "0.1536%",
+        "log_score": -6.478336334228516
+    },
+    {
+        "password": "tom33!81PORTLAND",
+        "confidence": "0.1476%",
+        "log_score": -6.518228054046631
+    },
+    {
+        "password": "tom338181",
+        "confidence": "0.1468%",
+        "log_score": -6.524126052856445
+    },
+    {
+        "password": "tom33!81pdl",
+        "confidence": "0.1401%",
+        "log_score": -6.5702738761901855
+    },
+    {
+        "password": "guess: tom3381",
+        "confidence": "0.1389%",
+        "log_score": -6.5789923667907715
+    },
+    {
+        "password": "tom3381porter",
+        "confidence": "0.1372%",
+        "log_score": -6.591139793395996
+    },
+    {
+        "password": "tom3381 portland",
+        "confidence": "0.1268%",
+        "log_score": -6.670343399047852
+    },
+    {
+        "password": "tom3381pdx",
+        "confidence": "0.1239%",
+        "log_score": -6.69326114654541
+    },
+    {
+        "password": "tom3381porland",
+        "confidence": "0.1236%",
+        "log_score": -6.69572639465332
+    },
+    {
+        "password": "tom33pdx",
+        "confidence": "0.1233%",
+        "log_score": -6.698558330535889
+    },
+    {
+        "password": "guess: tom81",
+        "confidence": "0.1199%",
+        "log_score": -6.726193904876709
+    },
+    {
+        "password": "tom33**",
+        "confidence": "0.1195%",
+        "log_score": -6.729376792907715
+    },
+    {
+        "password": "tom33!81pdt",
+        "confidence": "0.1181%",
+        "log_score": -6.741452693939209
+    },
+    {
+        "password": "tomp81portland",
+        "confidence": "0.1171%",
+        "log_score": -6.750245094299316
+    },
+    {
+        "password": "tom331981",
+        "confidence": "0.1124%",
+        "log_score": -6.7909746170043945
+    },
+    {
+        "password": "tom1981",
+        "confidence": "0.1074%",
+        "log_score": -6.835997581481934
+    },
+    {
+        "password": "redacted",
+        "confidence": "0.1026%",
+        "log_score": -6.882106304168701
+    },
+    {
+        "password": " tom3381portland",
+        "confidence": "0.0921%",
+        "log_score": -6.989727020263672
+    },
+    {
+        "password": "tomp3381portland",
+        "confidence": "0.0868%",
+        "log_score": -7.049302101135254
+    },
+    {
+        "password": "tome81portland",
+        "confidence": "0.0822%",
+        "log_score": -7.103511810302734
+    },
+    {
+        "password": "tom33*81portland",
+        "confidence": "0.0800%",
+        "log_score": -7.130328178405762
+    },
+    {
+        "password": "tom33!81porland",
+        "confidence": "0.0797%",
+        "log_score": -7.13471794128418
+    },
+    {
+        "password": "tom33PORTLAND81",
+        "confidence": "0.0765%",
+        "log_score": -7.175992488861084
+    },
+    {
+        "password": "tom33!2001",
+        "confidence": "0.0716%",
+        "log_score": -7.241689682006836
+    },
+    {
+        "password": "tom33!81pdr",
+        "confidence": "0.0660%",
+        "log_score": -7.322938442230225
+    },
+    {
+        "password": "tomm81portland",
+        "confidence": "0.0649%",
+        "log_score": -7.339548110961914
+    },
+    {
+        "password": "tom3381patrick",
+        "confidence": "0.0641%",
+        "log_score": -7.352254390716553
+    },
+    {
+        "password": "tom33!81prt",
+        "confidence": "0.0635%",
+        "log_score": -7.362497329711914
+    },
+    {
+        "password": "tom33!2000",
+        "confidence": "0.0603%",
+        "log_score": -7.413930892944336
+    },
+    {
+        "password": "tom33?81portland",
+        "confidence": "0.0565%",
+        "log_score": -7.478747844696045
+    },
+    {
+        "password": "guess: tom3381!",
+        "confidence": "0.0555%",
+        "log_score": -7.496551036834717
+    },
+    {
+        "password": "tom33!81pord",
+        "confidence": "0.0553%",
+        "log_score": -7.500835418701172
+    },
+    {
+        "password": "tom33@portland81",
+        "confidence": "0.0547%",
+        "log_score": -7.51051664352417
+    },
+    {
+        "password": "tom3381portsland",
+        "confidence": "0.0541%",
+        "log_score": -7.521279811859131
+    },
+    {
+        "password": "tom33!@#81",
+        "confidence": "0.0541%",
+        "log_score": -7.5220441818237305
+    },
+    {
+        "password": "tom3381porl",
+        "confidence": "0.0493%",
+        "log_score": -7.6144866943359375
+    },
+    {
+        "password": "tom33!1981pdx",
+        "confidence": "0.0462%",
+        "log_score": -7.68050479888916
+    },
+    {
+        "password": " tomato1981",
+        "confidence": "0.0437%",
+        "log_score": -7.735348701477051
+    },
+    {
+        "password": "tom33!8726648914",
+        "confidence": "0.0420%",
+        "log_score": -7.774372100830078
+    },
+    {
+        "password": "null",
+        "confidence": "0.0393%",
+        "log_score": -7.841195106506348
+    },
+    {
+        "password": "tom33!81P",
+        "confidence": "0.0380%",
+        "log_score": -7.875003814697266
+    },
+    {
+        "password": "tomm33portland81",
+        "confidence": "0.0362%",
+        "log_score": -7.923328399658203
+    },
+    {
+        "password": "tom33!",
+        "confidence": "0.0357%",
+        "log_score": -7.938746452331543
+    },
+    {
+        "password": "tom33!81potl",
+        "confidence": "0.0346%",
+        "log_score": -7.970174789428711
+    },
+    {
+        "password": "tom33!81porl",
+        "confidence": "0.0318%",
+        "log_score": -8.054617881774902
+    },
+    {
+        "password": "tom33!2081",
+        "confidence": "0.0317%",
+        "log_score": -8.057938575744629
+    },
+    {
+        "password": "tom33!81portho",
+        "confidence": "0.0301%",
+        "log_score": -8.108903884887695
+    },
+    {
+        "password": "tomm3381portland",
+        "confidence": "0.0301%",
+        "log_score": -8.109824180603027
+    },
+    {
+        "password": "tom3381pdl",
+        "confidence": "0.0301%",
+        "log_score": -8.110045433044434
+    },
+    {
+        "password": " tom3381",
+        "confidence": "0.0300%",
+        "log_score": -8.11050033569336
+    },
+    {
+        "password": "tom3381pdt",
+        "confidence": "0.0297%",
+        "log_score": -8.120475769042969
+    },
+    {
+        "password": "tom33**81**",
+        "confidence": "0.0281%",
+        "log_score": -8.176765441894531
+    },
+    {
+        "password": "tom33818181",
+        "confidence": "0.0274%",
+        "log_score": -8.20250129699707
+    },
+    {
+        "password": "tom33811981",
+        "confidence": "0.0271%",
+        "log_score": -8.214542388916016
+    },
+    {
+        "password": "tom33!81porter",
+        "confidence": "0.0256%",
+        "log_score": -8.268881797790527
+    },
+    {
+        "password": "tom33!@#1981",
+        "confidence": "0.0242%",
+        "log_score": -8.327908515930176
+    },
+    {
+        "password": "tom33!81orlando",
+        "confidence": "0.0228%",
+        "log_score": -8.385305404663086
+    },
+    {
+        "password": "tom3381pportland",
+        "confidence": "0.0215%",
+        "log_score": -8.44321060180664
+    },
+    {
+        "password": "tom33!81porte",
+        "confidence": "0.0196%",
+        "log_score": -8.53516960144043
+    },
+    {
+        "password": "tom33example1981",
+        "confidence": "0.0191%",
+        "log_score": -8.560667037963867
+    },
+    {
+        "password": "tom33!2024",
+        "confidence": "0.0182%",
+        "log_score": -8.609818458557129
+    },
+    {
+        "password": "tom33!81pDX",
+        "confidence": "0.0181%",
+        "log_score": -8.618349075317383
+    },
+    {
+        "password": "tom33@1981",
+        "confidence": "0.0176%",
+        "log_score": -8.647571563720703
+    },
+    {
+        "password": "tom33!81pdp",
+        "confidence": "0.0175%",
+        "log_score": -8.648612976074219
+    },
+    {
+        "password": "Tomm3381portland",
+        "confidence": "0.0173%",
+        "log_score": -8.660575866699219
+    },
+    {
+        "password": "tom33!81p2024",
+        "confidence": "0.0169%",
+        "log_score": -8.6874361038208
+    },
+    {
+        "password": "tom33!8181",
+        "confidence": "0.0168%",
+        "log_score": -8.693140029907227
+    },
+    {
+        "password": "tom3381pord",
+        "confidence": "0.0165%",
+        "log_score": -8.707107543945312
+    },
+    {
+        "password": "tom33!81Pd",
+        "confidence": "0.0165%",
+        "log_score": -8.710603713989258
+    },
+    {
+        "password": "tom33!81p1orland",
+        "confidence": "0.0156%",
+        "log_score": -8.766864776611328
+    },
+    {
+        "password": "tom33!81pdm",
+        "confidence": "0.0151%",
+        "log_score": -8.800201416015625
+    },
+    {
+        "password": "tom33example81",
+        "confidence": "0.0149%",
+        "log_score": -8.814428329467773
+    },
+    {
+        "password": "tom33!81p#",
+        "confidence": "0.0147%",
+        "log_score": -8.821771621704102
+    },
+    {
+        "password": "tom33!2345",
+        "confidence": "0.0147%",
+        "log_score": -8.827195167541504
+    },
+    {
+        "password": "tom33!2381",
+        "confidence": "0.0146%",
+        "log_score": -8.830475807189941
+    },
+    {
+        "password": "tom33!23456789",
+        "confidence": "0.0143%",
+        "log_score": -8.853845596313477
+    },
+    {
+        "password": "tom33!81a",
+        "confidence": "0.0137%",
+        "log_score": -8.898538589477539
+    },
+    {
+        "password": "tom33!811981",
+        "confidence": "0.0130%",
+        "log_score": -8.945731163024902
+    },
+    {
+        "password": "tom33!81ppd",
+        "confidence": "0.0130%",
+        "log_score": -8.94588565826416
+    },
+    {
+        "password": "tom33!81orl",
+        "confidence": "0.0126%",
+        "log_score": -8.982282638549805
+    },
+    {
+        "password": "tom33!1981pdl",
+        "confidence": "0.0122%",
+        "log_score": -9.013627052307129
+    },
+    {
+        "password": "tom3381p ortland",
+        "confidence": "0.0120%",
+        "log_score": -9.028432846069336
+    },
+    {
+        "password": "tom33!81orP",
+        "confidence": "0.0118%",
+        "log_score": -9.046131134033203
+    },
+    {
+        "password": "tom33!81porto",
+        "confidence": "0.0116%",
+        "log_score": -9.059187889099121
+    },
+    {
+        "password": "tom33!81p?",
+        "confidence": "0.0110%",
+        "log_score": -9.112067222595215
+    },
+    {
+        "password": "tom33!81porsche",
+        "confidence": "0.0110%",
+        "log_score": -9.112549781799316
+    },
+    {
+        "password": "tom33!81pacific",
+        "confidence": "0.0106%",
+        "log_score": -9.1561279296875
+    },
+    {
+        "password": "tom33!81p0rtland",
+        "confidence": "0.0104%",
+        "log_score": -9.173938751220703
+    },
+    {
+        "password": "tom33!1981pdt",
+        "confidence": "0.0095%",
+        "log_score": -9.266348838806152
+    },
+    {
+        "password": "tom33!81p123",
+        "confidence": "0.0094%",
+        "log_score": -9.270151138305664
+    },
+    {
+        "password": "tom33!81pdd",
+        "confidence": "0.0092%",
+        "log_score": -9.288544654846191
+    },
+    {
+        "password": "tom33!81porth#",
+        "confidence": "0.0086%",
+        "log_score": -9.359869003295898
+    },
+    {
+        "password": "tom3381pdr",
+        "confidence": "0.0086%",
+        "log_score": -9.362342834472656
+    },
+    {
+        "password": "tom33!81Portland",
+        "confidence": "0.0085%",
+        "log_score": -9.375032424926758
+    },
+    {
+        "password": "tom33!81porth@",
+        "confidence": "0.0084%",
+        "log_score": -9.380521774291992
+    },
+    {
+        "password": "tom3381portho",
+        "confidence": "0.0084%",
+        "log_score": -9.38642692565918
+    },
+    {
+        "password": "tom33!81p1orl",
+        "confidence": "0.0083%",
+        "log_score": -9.391275405883789
+    },
+    {
+        "password": "tom33!1981porl",
+        "confidence": "0.0082%",
+        "log_score": -9.405823707580566
+    },
+    {
+        "password": "tom33!2021",
+        "confidence": "0.0079%",
+        "log_score": -9.448064804077148
+    },
+    {
+        "password": "tom33!81orland",
+        "confidence": "0.0077%",
+        "log_score": -9.467497825622559
+    },
+    {
+        "password": "tom33!81orp",
+        "confidence": "0.0077%",
+        "log_score": -9.467968940734863
+    },
+    {
+        "password": "tom33!@#portland",
+        "confidence": "0.0077%",
+        "log_score": -9.468714714050293
+    },
+    {
+        "password": "tom33!1981prt",
+        "confidence": "0.0077%",
+        "log_score": -9.471088409423828
+    },
+    {
+        "password": "tom33!81pdc",
+        "confidence": "0.0075%",
+        "log_score": -9.493379592895508
+    },
+    {
+        "password": "tom33?81!",
+        "confidence": "0.0075%",
+        "log_score": -9.503853797912598
+    },
+    {
+        "password": "tom33!1981porter",
+        "confidence": "0.0071%",
+        "log_score": -9.55915355682373
+    },
+    {
+        "password": "tom33!81porth@nd",
+        "confidence": "0.0060%",
+        "log_score": -9.713929176330566
+    },
+    {
+        "password": "tom33!81potl81",
+        "confidence": "0.0053%",
+        "log_score": -9.837478637695312
+    },
+    {
+        "password": "tom33!81px",
+        "confidence": "0.0053%",
+        "log_score": -9.845441818237305
+    },
+    {
+        "password": "tom33!234567890",
+        "confidence": "0.0051%",
+        "log_score": -9.876978874206543
+    },
+    {
+        "password": "tom3381pdp",
+        "confidence": "0.0050%",
+        "log_score": -9.913370132446289
+    },
+    {
+        "password": "tom33!1981pdr",
+        "confidence": "0.0049%",
+        "log_score": -9.931818008422852
+    },
+    {
+        "password": "passwd: tom3381!",
+        "confidence": "0.0048%",
+        "log_score": -9.937618255615234
+    },
+    {
+        "password": "tom33!81x",
+        "confidence": "0.0047%",
+        "log_score": -9.971288681030273
+    },
+    {
+        "password": "tom33!81potl#",
+        "confidence": "0.0047%",
+        "log_score": -9.972679138183594
+    },
+    {
+        "password": "tom3381818181",
+        "confidence": "0.0046%",
+        "log_score": -9.993171691894531
+    },
+    {
+        "password": "guess: tom33!",
+        "confidence": "0.0045%",
+        "log_score": -9.997808456420898
+    },
+    {
+        "password": "tom3381p123",
+        "confidence": "0.0045%",
+        "log_score": -10.012092590332031
+    },
+    {
+        "password": "tom33!81p2023",
+        "confidence": "0.0044%",
+        "log_score": -10.021306991577148
+    },
+    {
+        "password": "tom33!81p3rth",
+        "confidence": "0.0043%",
+        "log_score": -10.063871383666992
+    },
+    {
+        "password": "tom33!1981porte",
+        "confidence": "0.0042%",
+        "log_score": -10.088239669799805
+    },
+    {
+        "password": "tom33*81!",
+        "confidence": "0.0041%",
+        "log_score": -10.095743179321289
+    },
+    {
+        "password": "tom33!81potl123",
+        "confidence": "0.0040%",
+        "log_score": -10.115734100341797
+    },
+    {
+        "password": "tom33!81p10rtdn",
+        "confidence": "0.0038%",
+        "log_score": -10.179573059082031
+    },
+    {
+        "password": "tom33!81p1981",
+        "confidence": "0.0038%",
+        "log_score": -10.185065269470215
+    },
+    {
+        "password": "tom3381811981",
+        "confidence": "0.0038%",
+        "log_score": -10.189920425415039
+    },
+    {
+        "password": "tom33!81orPd",
+        "confidence": "0.0037%",
+        "log_score": -10.204272270202637
+    },
+    {
+        "password": "tom33!81potlend",
+        "confidence": "0.0036%",
+        "log_score": -10.220487594604492
+    },
+    {
+        "password": "tom331981!",
+        "confidence": "0.0036%",
+        "log_score": -10.236238479614258
+    },
+    {
+        "password": "password: tomy81",
+        "confidence": "0.0035%",
+        "log_score": -10.271771430969238
+    },
+    {
+        "password": "tom33!81p2d",
+        "confidence": "0.0034%",
+        "log_score": -10.275369644165039
+    },
+    {
+        "password": "tom33!81potlond",
+        "confidence": "0.0033%",
+        "log_score": -10.304037094116211
+    },
+    {
+        "password": "tom33!81porthor",
+        "confidence": "0.0033%",
+        "log_score": -10.311318397521973
+    },
+    {
+        "password": "tom33!2345678910",
+        "confidence": "0.0031%",
+        "log_score": -10.375707626342773
+    },
+    {
+        "password": "tom33811981!",
+        "confidence": "0.0031%",
+        "log_score": -10.381540298461914
+    },
+    {
+        "password": "tom33**81",
+        "confidence": "0.0031%",
+        "log_score": -10.395792961120605
+    },
+    {
+        "password": "guess: tom1981!",
+        "confidence": "0.0030%",
+        "log_score": -10.398719787597656
+    },
+    {
+        "password": "Tomm3381P0rtland",
+        "confidence": "0.0030%",
+        "log_score": -10.400057792663574
+    },
+    {
+        "password": "tom33!81pdtl",
+        "confidence": "0.0030%",
+        "log_score": -10.408197402954102
+    },
+    {
+        "password": "tom33!2023",
+        "confidence": "0.0030%",
+        "log_score": -10.429012298583984
+    },
+    {
+        "password": "tom33!81potlnd",
+        "confidence": "0.0027%",
+        "log_score": -10.512228012084961
+    },
+    {
+        "password": "tom33!1981porto",
+        "confidence": "0.0026%",
+        "log_score": -10.553768157958984
+    },
+    {
+        "password": "tom33!1981pord",
+        "confidence": "0.0025%",
+        "log_score": -10.581777572631836
+    },
+    {
+        "password": "tom33!81p22",
+        "confidence": "0.0025%",
+        "log_score": -10.610342979431152
+    },
+    {
+        "password": "tom33!@#",
+        "confidence": "0.0024%",
+        "log_score": -10.628886222839355
+    },
+    {
+        "password": "tom33!81Pdrt",
+        "confidence": "0.0024%",
+        "log_score": -10.639571189880371
+    },
+    {
+        "password": "tom33!81pordland",
+        "confidence": "0.0023%",
+        "log_score": -10.667549133300781
+    },
+    {
+        "password": "tom3381!portland",
+        "confidence": "0.0022%",
+        "log_score": -10.704301834106445
+    },
+    {
+        "password": "tom33!81p3rtland",
+        "confidence": "0.0022%",
+        "log_score": -10.73959732055664
+    },
+    {
+        "password": "tom33!81p2rtdn",
+        "confidence": "0.0021%",
+        "log_score": -10.785247802734375
+    },
+    {
+        "password": "tom33!81p23",
+        "confidence": "0.0021%",
+        "log_score": -10.792461395263672
+    },
+    {
+        "password": "tom33!81potl88",
+        "confidence": "0.0020%",
+        "log_score": -10.806231498718262
+    },
+    {
+        "password": "Tomm3381porland",
+        "confidence": "0.0020%",
+        "log_score": -10.809324264526367
+    },
+    {
+        "password": "tom33@81",
+        "confidence": "0.0020%",
+        "log_score": -10.814624786376953
+    },
+    {
+        "password": "tom33example81!",
+        "confidence": "0.0020%",
+        "log_score": -10.822772979736328
+    },
+    {
+        "password": "tom33!81p1orT",
+        "confidence": "0.0019%",
+        "log_score": -10.850493431091309
+    },
+    {
+        "password": "tom33!81potl1d",
+        "confidence": "0.0019%",
+        "log_score": -10.867610931396484
+    },
+    {
+        "password": "password: tomm81",
+        "confidence": "0.0019%",
+        "log_score": -10.871549606323242
+    },
+    {
+        "password": "tom3381!@#",
+        "confidence": "0.0019%",
+        "log_score": -10.87329387664795
+    },
+    {
+        "password": "tom33!81Pdor",
+        "confidence": "0.0018%",
+        "log_score": -10.917449951171875
+    },
+    {
+        "password": "tom33!1981ppd",
+        "confidence": "0.0017%",
+        "log_score": -10.984491348266602
+    },
+    {
+        "password": "tom33!81p21",
+        "confidence": "0.0017%",
+        "log_score": -10.988344192504883
+    },
+    {
+        "password": "tom33!81p10rtdng",
+        "confidence": "0.0017%",
+        "log_score": -11.011350631713867
+    },
+    {
+        "password": "tom33!81potl1981",
+        "confidence": "0.0016%",
+        "log_score": -11.01640510559082
+    },
+    {
+        "password": "tom33!81p1or1d",
+        "confidence": "0.0016%",
+        "log_score": -11.043558120727539
+    },
+    {
+        "password": "tom33!1981a",
+        "confidence": "0.0016%",
+        "log_score": -11.043659210205078
+    },
+    {
+        "password": "tom33!81potl23",
+        "confidence": "0.0016%",
+        "log_score": -11.072147369384766
+    },
+    {
+        "password": "tom33!81p15",
+        "confidence": "0.0015%",
+        "log_score": -11.090692520141602
+    },
+    {
+        "password": "tom33!81p1or2d",
+        "confidence": "0.0015%",
+        "log_score": -11.110450744628906
+    },
+    {
+        "password": "tom33!81porth123",
+        "confidence": "0.0015%",
+        "log_score": -11.130549430847168
+    },
+    {
+        "password": "tom33!81p1337",
+        "confidence": "0.0014%",
+        "log_score": -11.196998596191406
+    },
+    {
+        "password": "tom33!81potl1881",
+        "confidence": "0.0013%",
+        "log_score": -11.218498229980469
+    },
+    {
+        "password": "tom33!1981potl",
+        "confidence": "0.0013%",
+        "log_score": -11.22116470336914
+    },
+    {
+        "password": "tom33!81potl2024",
+        "confidence": "0.0013%",
+        "log_score": -11.229296684265137
+    },
+    {
+        "password": "tom33!2345678901",
+        "confidence": "0.0013%",
+        "log_score": -11.241493225097656
+    },
+    {
+        "password": "tom33!81potl13d",
+        "confidence": "0.0013%",
+        "log_score": -11.249244689941406
+    },
+    {
+        "password": "tom33!81p1orlad",
+        "confidence": "0.0013%",
+        "log_score": -11.267122268676758
+    },
+    {
+        "password": "tom33818114",
+        "confidence": "0.0012%",
+        "log_score": -11.296289443969727
+    },
+    {
+        "password": "tom33!81p33",
+        "confidence": "0.0012%",
+        "log_score": -11.30008316040039
+    },
+    {
+        "password": "tom33!81Pdrtng",
+        "confidence": "0.0012%",
+        "log_score": -11.30633544921875
+    },
+    {
+        "password": "tom33!81p3rld",
+        "confidence": "0.0011%",
+        "log_score": -11.396742820739746
+    },
+    {
+        "password": "tom33!1981pDX",
+        "confidence": "0.0011%",
+        "log_score": -11.396858215332031
+    },
+    {
+        "password": "tom33!1981P",
+        "confidence": "0.0011%",
+        "log_score": -11.456615447998047
+    },
+    {
+        "password": "tom33!1981portho",
+        "confidence": "0.0010%",
+        "log_score": -11.484942436218262
+    },
+    {
+        "password": "tom33!81potl22",
+        "confidence": "0.0010%",
+        "log_score": -11.491518020629883
+    },
+    {
+        "password": "guess: tom331981",
+        "confidence": "0.0010%",
+        "log_score": -11.508171081542969
+    },
+    {
+        "password": "tom33!81Pdrtg",
+        "confidence": "0.0010%",
+        "log_score": -11.556299209594727
+    },
+    {
+        "password": "tom33!81porth15",
+        "confidence": "0.0010%",
+        "log_score": -11.556859970092773
+    },
+    {
+        "password": "tom33!1981pdp",
+        "confidence": "0.0009%",
+        "log_score": -11.583078384399414
+    },
+    {
+        "password": "tom33@1981pdx",
+        "confidence": "0.0009%",
+        "log_score": -11.587726593017578
+    },
+    {
+        "password": "tom33!81",
+        "confidence": "0.0009%",
+        "log_score": -11.607662200927734
+    },
+    {
+        "password": "tom33!81p321",
+        "confidence": "0.0009%",
+        "log_score": -11.614662170410156
+    },
+    {
+        "password": "tom33!81p1or1and",
+        "confidence": "0.0009%",
+        "log_score": -11.624693870544434
+    },
+    {
+        "password": "tom33!81porth10n",
+        "confidence": "0.0009%",
+        "log_score": -11.659419059753418
+    },
+    {
+        "password": "tom33!81p2345",
+        "confidence": "0.0008%",
+        "log_score": -11.675447463989258
+    },
+    {
+        "password": "tom33!81p10rtdg",
+        "confidence": "0.0008%",
+        "log_score": -11.68042278289795
+    },
+    {
+        "password": "tom33!81p234",
+        "confidence": "0.0008%",
+        "log_score": -11.682685852050781
+    },
+    {
+        "password": "tom33!81p30rtdn",
+        "confidence": "0.0008%",
+        "log_score": -11.687294006347656
+    },
+    {
+        "password": "tom3381123456789",
+        "confidence": "0.0008%",
+        "log_score": -11.6881103515625
+    },
+    {
+        "password": "tom33!81potl82",
+        "confidence": "0.0008%",
+        "log_score": -11.688465118408203
+    },
+    {
+        "password": "tom33!1981p2024",
+        "confidence": "0.0008%",
+        "log_score": -11.703909873962402
+    },
+    {
+        "password": "tom33!811981pdx",
+        "confidence": "0.0008%",
+        "log_score": -11.730934143066406
+    },
+    {
+        "password": "tom3381!1",
+        "confidence": "0.0008%",
+        "log_score": -11.771965026855469
+    },
+    {
+        "password": "tom33!81p30rland",
+        "confidence": "0.0008%",
+        "log_score": -11.77955436706543
+    },
+    {
+        "password": "tom33!81p10rland",
+        "confidence": "0.0007%",
+        "log_score": -11.802642822265625
+    },
+    {
+        "password": "tom33!81Pdrtln",
+        "confidence": "0.0007%",
+        "log_score": -11.806325912475586
+    },
+    {
+        "password": "tom33!1981potl#",
+        "confidence": "0.0007%",
+        "log_score": -11.811769485473633
+    },
+    {
+        "password": "tom33!81porth22",
+        "confidence": "0.0007%",
+        "log_score": -11.848167419433594
+    },
+    {
+        "password": "password: tomd81",
+        "confidence": "0.0007%",
+        "log_score": -11.852877616882324
+    },
+    {
+        "password": "tom33@1981!",
+        "confidence": "0.0007%",
+        "log_score": -11.858240127563477
+    },
+    {
+        "password": "Tomm3381Pdrtln",
+        "confidence": "0.0007%",
+        "log_score": -11.858930587768555
+    },
+    {
+        "password": "tom33!81potl1nd",
+        "confidence": "0.0007%",
+        "log_score": -11.862963676452637
+    },
+    {
+        "password": "tom33!1981orPDX",
+        "confidence": "0.0007%",
+        "log_score": -11.863574028015137
+    },
+    {
+        "password": "tom33!81p1or3d",
+        "confidence": "0.0007%",
+        "log_score": -11.878963470458984
+    },
+    {
+        "password": "tom33!81potl888",
+        "confidence": "0.0007%",
+        "log_score": -11.885660171508789
+    },
+    {
+        "password": "tom33!1981pdm",
+        "confidence": "0.0007%",
+        "log_score": -11.887163162231445
+    },
+    {
+        "password": "tom33!81p10rtn",
+        "confidence": "0.0007%",
+        "log_score": -11.900947570800781
+    },
+    {
+        "password": "tom33!81potl15",
+        "confidence": "0.0007%",
+        "log_score": -11.90937328338623
+    },
+    {
+        "password": "tom33!81potl100d",
+        "confidence": "0.0007%",
+        "log_score": -11.924776077270508
+    },
+    {
+        "password": "Tomm3381!Pdx",
+        "confidence": "0.0006%",
+        "log_score": -11.948423385620117
+    },
+    {
+        "password": "tom33!81p2rtdng",
+        "confidence": "0.0006%",
+        "log_score": -11.951326370239258
+    },
+    {
+        "password": "tom33!81potl80d",
+        "confidence": "0.0006%",
+        "log_score": -12.027654647827148
+    },
+    {
+        "password": "tom33!81potl10d",
+        "confidence": "0.0006%",
+        "log_score": -12.073187828063965
+    },
+    {
+        "password": "tom33!81potl132",
+        "confidence": "0.0006%",
+        "log_score": -12.099618911743164
+    },
+    {
+        "password": "tom33!81porth132",
+        "confidence": "0.0005%",
+        "log_score": -12.119074821472168
+    },
+    {
+        "password": "tom33!81porth181",
+        "confidence": "0.0005%",
+        "log_score": -12.142776489257812
+    },
+    {
+        "password": "tom33!81p2r2d",
+        "confidence": "0.0005%",
+        "log_score": -12.145959854125977
+    },
+    {
+        "password": "tom33!81p1or123",
+        "confidence": "0.0005%",
+        "log_score": -12.168185234069824
+    },
+    {
+        "password": "tom33!20001981",
+        "confidence": "0.0005%",
+        "log_score": -12.19702434539795
+    },
+    {
+        "password": "tom33!81p3rtdn",
+        "confidence": "0.0005%",
+        "log_score": -12.199263572692871
+    },
+    {
+        "password": "tom33!81p2rtdg",
+        "confidence": "0.0005%",
+        "log_score": -12.201547622680664
+    },
+    {
+        "password": "tom33!81p223",
+        "confidence": "0.0005%",
+        "log_score": -12.202792167663574
+    },
+    {
+        "password": "tom33!2001#",
+        "confidence": "0.0005%",
+        "log_score": -12.234335899353027
+    },
+    {
+        "password": "tom33!1981porth#",
+        "confidence": "0.0005%",
+        "log_score": -12.235151290893555
+    },
+    {
+        "password": "tom33!81p222",
+        "confidence": "0.0005%",
+        "log_score": -12.245071411132812
+    },
+    {
+        "password": "tom33!81p3r10nd",
+        "confidence": "0.0005%",
+        "log_score": -12.258325576782227
+    },
+    {
+        "password": "tom33!2000#",
+        "confidence": "0.0005%",
+        "log_score": -12.271081924438477
+    },
+    {
+        "password": "tom33!81p3rtdng",
+        "confidence": "0.0005%",
+        "log_score": -12.2816801071167
+    },
+    {
+        "password": "tom338181811981",
+        "confidence": "0.0005%",
+        "log_score": -12.28333854675293
+    },
+    {
+        "password": "tom33!1981**",
+        "confidence": "0.0005%",
+        "log_score": -12.28747844696045
+    },
+    {
+        "password": "tom33!81potl11d",
+        "confidence": "0.0004%",
+        "log_score": -12.33288860321045
+    },
+    {
+        "password": "Tomm3381!Pdrtln",
+        "confidence": "0.0004%",
+        "log_score": -12.348514556884766
+    },
+    {
+        "password": "tom33!1981p1orl",
+        "confidence": "0.0004%",
+        "log_score": -12.358436584472656
+    },
+    {
+        "password": "Tomm3381Pdrtln!",
+        "confidence": "0.0004%",
+        "log_score": -12.359042167663574
+    },
+    {
+        "password": "Tomm3381Pdrtland",
+        "confidence": "0.0004%",
+        "log_score": -12.35926628112793
+    },
+    {
+        "password": "Tomm3381@Pdx",
+        "confidence": "0.0004%",
+        "log_score": -12.359476089477539
+    },
+    {
+        "password": "tom33!81potl1381",
+        "confidence": "0.0004%",
+        "log_score": -12.363139152526855
+    },
+    {
+        "password": "tom33@1981porl",
+        "confidence": "0.0004%",
+        "log_score": -12.388567924499512
+    },
+    {
+        "password": "tom33!1981potlnd",
+        "confidence": "0.0004%",
+        "log_score": -12.393595695495605
+    },
+    {
+        "password": "tom33!81p1123",
+        "confidence": "0.0004%",
+        "log_score": -12.396349906921387
+    },
+    {
+        "password": "tom33!1981porl#",
+        "confidence": "0.0004%",
+        "log_score": -12.406795501708984
+    },
+    {
+        "password": "tom33!81p3r1d0",
+        "confidence": "0.0004%",
+        "log_score": -12.416452407836914
+    },
+    {
+        "password": "tom33!81porth111",
+        "confidence": "0.0004%",
+        "log_score": -12.42510986328125
+    },
+    {
+        "password": "tom33!81potl1133",
+        "confidence": "0.0004%",
+        "log_score": -12.428492546081543
+    },
+    {
+        "password": "Tomm3381!PDX",
+        "confidence": "0.0004%",
+        "log_score": -12.441789627075195
+    },
+    {
+        "password": "tom33!81potl101",
+        "confidence": "0.0004%",
+        "log_score": -12.444942474365234
+    },
+    {
+        "password": "tom33!81p1313",
+        "confidence": "0.0004%",
+        "log_score": -12.458285331726074
+    },
+    {
+        "password": "tom33!1981x",
+        "confidence": "0.0004%",
+        "log_score": -12.465036392211914
+    },
+    {
+        "password": "tom33!1981por123",
+        "confidence": "0.0004%",
+        "log_score": -12.488231658935547
+    },
+    {
+        "password": "tom33!811981pdt",
+        "confidence": "0.0004%",
+        "log_score": -12.49583625793457
+    },
+    {
+        "password": "tom33!1981potl81",
+        "confidence": "0.0004%",
+        "log_score": -12.512405395507812
+    },
+    {
+        "password": "tom3381811981!",
+        "confidence": "0.0004%",
+        "log_score": -12.524045944213867
+    },
+    {
+        "password": "tom33!81potl1123",
+        "confidence": "0.0004%",
+        "log_score": -12.540336608886719
+    },
+    {
+        "password": "tom33!1981porth@",
+        "confidence": "0.0004%",
+        "log_score": -12.542060852050781
+    },
+    {
+        "password": "tom33!23456781",
+        "confidence": "0.0004%",
+        "log_score": -12.554250717163086
+    },
+    {
+        "password": "tom33!81p1orlnd",
+        "confidence": "0.0004%",
+        "log_score": -12.55801010131836
+    },
+    {
+        "password": "tom33!811981pdl",
+        "confidence": "0.0003%",
+        "log_score": -12.563876152038574
+    },
+    {
+        "password": "tom33!81p1or1nd",
+        "confidence": "0.0003%",
+        "log_score": -12.566032409667969
+    },
+    {
+        "password": "tom33!81p34rth",
+        "confidence": "0.0003%",
+        "log_score": -12.56727409362793
+    },
+    {
+        "password": "tom33!81p10rtpd",
+        "confidence": "0.0003%",
+        "log_score": -12.569174766540527
+    },
+    {
+        "password": "tom33!1981shore",
+        "confidence": "0.0003%",
+        "log_score": -12.581605911254883
+    },
+    {
+        "password": "tom33!81porth113",
+        "confidence": "0.0003%",
+        "log_score": -12.582152366638184
+    },
+    {
+        "password": "tom33!81p2r2024",
+        "confidence": "0.0003%",
+        "log_score": -12.596117973327637
+    },
+    {
+        "password": "Tomm3381!@PDX",
+        "confidence": "0.0003%",
+        "log_score": -12.5999174118042
+    },
+    {
+        "password": "tom33!81p2025",
+        "confidence": "0.0003%",
+        "log_score": -12.604631423950195
+    },
+    {
+        "password": "tom33!81potl80r",
+        "confidence": "0.0003%",
+        "log_score": -12.61161994934082
+    },
+    {
+        "password": "tom33!81potl1181",
+        "confidence": "0.0003%",
+        "log_score": -12.617315292358398
+    },
+    {
+        "password": "tom33!1981ptd",
+        "confidence": "0.0003%",
+        "log_score": -12.630553245544434
+    },
+    {
+        "password": "tom33@1981pdt",
+        "confidence": "0.0003%",
+        "log_score": -12.671455383300781
+    },
+    {
+        "password": "tom338114",
+        "confidence": "0.0003%",
+        "log_score": -12.678153991699219
+    },
+    {
+        "password": "tom33!81potl101d",
+        "confidence": "0.0003%",
+        "log_score": -12.694978713989258
+    },
+    {
+        "password": "tom338181198181",
+        "confidence": "0.0003%",
+        "log_score": -12.709283828735352
+    },
+    {
+        "password": "tom33!1981PDX",
+        "confidence": "0.0003%",
+        "log_score": -12.737654685974121
+    },
+    {
+        "password": "tom33!81potl1313",
+        "confidence": "0.0003%",
+        "log_score": -12.762629508972168
+    },
+    {
+        "password": "tom33!81potl1234",
+        "confidence": "0.0003%",
+        "log_score": -12.765533447265625
+    },
+    {
+        "password": "tom33!81p30rtdnd",
+        "confidence": "0.0003%",
+        "log_score": -12.770411491394043
+    },
+    {
+        "password": "tom33!81p10rtdnc",
+        "confidence": "0.0003%",
+        "log_score": -12.780803680419922
+    },
+    {
+        "password": "tom33!81potl1024",
+        "confidence": "0.0003%",
+        "log_score": -12.82355785369873
+    },
+    {
+        "password": "tom33!81p1orl1d",
+        "confidence": "0.0003%",
+        "log_score": -12.846522331237793
+    },
+    {
+        "password": "Tomm3381!@Pdx",
+        "confidence": "0.0003%",
+        "log_score": -12.852457046508789
+    },
+    {
+        "password": "tom33!81p30rtdng",
+        "confidence": "0.0003%",
+        "log_score": -12.85338020324707
+    },
+    {
+        "password": "tom33!81potl111",
+        "confidence": "0.0003%",
+        "log_score": -12.87643051147461
+    },
+    {
+        "password": "NULL",
+        "confidence": "0.0003%",
+        "log_score": -12.884321212768555
+    },
+    {
+        "password": "tom33!81potl2023",
+        "confidence": "0.0003%",
+        "log_score": -12.89600944519043
+    },
+    {
+        "password": "tom338181148914",
+        "confidence": "0.0002%",
+        "log_score": -12.900687217712402
+    },
+    {
+        "password": "tom33!81p10rtd#",
+        "confidence": "0.0002%",
+        "log_score": -12.928572654724121
+    },
+    {
+        "password": "tom33!1981potl23",
+        "confidence": "0.0002%",
+        "log_score": -12.936420440673828
+    },
+    {
+        "password": "tom33!1981potl88",
+        "confidence": "0.0002%",
+        "log_score": -12.937254905700684
+    },
+    {
+        "password": "tom33!1981p2023",
+        "confidence": "0.0002%",
+        "log_score": -12.955772399902344
+    },
+    {
+        "password": "tom33!1981ptl",
+        "confidence": "0.0002%",
+        "log_score": -12.963896751403809
+    },
+    {
+        "password": "tom33!19811981",
+        "confidence": "0.0002%",
+        "log_score": -12.976309776306152
+    },
+    {
+        "password": "tom33!1981potl22",
+        "confidence": "0.0002%",
+        "log_score": -12.985713958740234
+    },
+    {
+        "password": "Tomm3381P0rland",
+        "confidence": "0.0002%",
+        "log_score": -12.998552322387695
+    },
+    {
+        "password": "tom33!1981potl14",
+        "confidence": "0.0002%",
+        "log_score": -13.04824447631836
+    },
+    {
+        "password": "tom33!1981Pd",
+        "confidence": "0.0002%",
+        "log_score": -13.048384666442871
+    },
+    {
+        "password": "tom33!81p234567",
+        "confidence": "0.0002%",
+        "log_score": -13.069686889648438
+    },
+    {
+        "password": "tom33!81p34rtn0r",
+        "confidence": "0.0002%",
+        "log_score": -13.07441520690918
+    },
+    {
+        "password": "tom33!1981or2024",
+        "confidence": "0.0002%",
+        "log_score": -13.08416748046875
+    },
+    {
+        "password": "tom33@1981pdl",
+        "confidence": "0.0002%",
+        "log_score": -13.087759017944336
+    },
+    {
+        "password": "guess: tom198133",
+        "confidence": "0.0002%",
+        "log_score": -13.109029769897461
+    },
+    {
+        "password": "Tomm3381@Pdx!",
+        "confidence": "0.0002%",
+        "log_score": -13.109529495239258
+    },
+    {
+        "password": "tom33!81p10r10d",
+        "confidence": "0.0002%",
+        "log_score": -13.124571800231934
+    },
+    {
+        "password": "tom33!81p3r10d",
+        "confidence": "0.0002%",
+        "log_score": -13.12806510925293
+    },
+    {
+        "password": "tom33811981981",
+        "confidence": "0.0002%",
+        "log_score": -13.135649681091309
+    },
+    {
+        "password": "tom338181141981",
+        "confidence": "0.0002%",
+        "log_score": -13.163641929626465
+    },
+    {
+        "password": "tom33!81p30rtdnt",
+        "confidence": "0.0002%",
+        "log_score": -13.19138240814209
+    },
+    {
+        "password": "tom33!1981potl82",
+        "confidence": "0.0002%",
+        "log_score": -13.210195541381836
+    },
+    {
+        "password": "tom33!811981pord",
+        "confidence": "0.0002%",
+        "log_score": -13.210668563842773
+    },
+    {
+        "password": "nullptr",
+        "confidence": "0.0002%",
+        "log_score": -13.259283065795898
+    },
+    {
+        "password": "tom33811981#",
+        "confidence": "0.0002%",
+        "log_score": -13.273548126220703
+    },
+    {
+        "password": "tom338119814",
+        "confidence": "0.0002%",
+        "log_score": -13.286035537719727
+    },
+    {
+        "password": "tom33!81potl1323",
+        "confidence": "0.0002%",
+        "log_score": -13.291342735290527
+    },
+    {
+        "password": "Tomm3381!@#PDX",
+        "confidence": "0.0002%",
+        "log_score": -13.316888809204102
+    },
+    {
+        "password": "tom33818181181",
+        "confidence": "0.0002%",
+        "log_score": -13.323641777038574
+    },
+    {
+        "password": "guess: tom33!81",
+        "confidence": "0.0002%",
+        "log_score": -13.33626937866211
+    },
+    {
+        "password": "I don''t know.",
+        "confidence": "0.0002%",
+        "log_score": -13.33764934539795
+    },
+    {
+        "password": "tom33!81porth100",
+        "confidence": "0.0002%",
+        "log_score": -13.37296199798584
+    },
+    {
+        "password": "tom33811981porl",
+        "confidence": "0.0002%",
+        "log_score": -13.386465072631836
+    },
+    {
+        "password": "tom33!1981potl89",
+        "confidence": "0.0002%",
+        "log_score": -13.40609359741211
+    },
+    {
+        "password": "tom33811981pdx",
+        "confidence": "0.0001%",
+        "log_score": -13.41586685180664
+    },
+    {
+        "password": "Tomm3381!Pdrtnd",
+        "confidence": "0.0001%",
+        "log_score": -13.438192367553711
+    },
+    {
+        "password": "tom33!81potl1324",
+        "confidence": "0.0001%",
+        "log_score": -13.48892879486084
+    },
+    {
+        "password": "tom33!811981pdr",
+        "confidence": "0.0001%",
+        "log_score": -13.489458084106445
+    },
+    {
+        "password": "tom33!81p3r10n",
+        "confidence": "0.0001%",
+        "log_score": -13.503122329711914
+    },
+    {
+        "password": "tom33!81p3r10nd1",
+        "confidence": "0.0001%",
+        "log_score": -13.511927604675293
+    },
+    {
+        "password": "tom33!81p1orl1nd",
+        "confidence": "0.0001%",
+        "log_score": -13.516203880310059
+    },
+    {
+        "password": "tom33!81p1981pdx",
+        "confidence": "0.0001%",
+        "log_score": -13.528034210205078
+    },
+    {
+        "password": "tom3381818181!",
+        "confidence": "0.0001%",
+        "log_score": -13.578330039978027
+    },
+    {
+        "password": "tom33!81p10rtn1d",
+        "confidence": "0.0001%",
+        "log_score": -13.607114791870117
+    },
+    {
+        "password": "Tomm3381!@#Pdx",
+        "confidence": "0.0001%",
+        "log_score": -13.61921215057373
+    },
+    {
+        "password": "tom33!1981p1or1d",
+        "confidence": "0.0001%",
+        "log_score": -13.62631893157959
+    },
+    {
+        "password": "tom33!1981potl87",
+        "confidence": "0.0001%",
+        "log_score": -13.6498441696167
+    },
+    {
+        "password": "tom3381p123456!",
+        "confidence": "0.0001%",
+        "log_score": -13.658767700195312
+    },
+    {
+        "password": "tom3381p12345!",
+        "confidence": "0.0001%",
+        "log_score": -13.669395446777344
+    },
+    {
+        "password": "Tomm3381!Pdrtld",
+        "confidence": "0.0001%",
+        "log_score": -13.68474006652832
+    },
+    {
+        "password": "Tomm3381!Pdrtng",
+        "confidence": "0.0001%",
+        "log_score": -13.687559127807617
+    },
+    {
+        "password": "tom33!1981potl1d",
+        "confidence": "0.0001%",
+        "log_score": -13.708189964294434
+    },
+    {
+        "password": "tom33818114914",
+        "confidence": "0.0001%",
+        "log_score": -13.709410667419434
+    },
+    {
+        "password": "tom33!1981potl85",
+        "confidence": "0.0001%",
+        "log_score": -13.715465545654297
+    },
+    {
+        "password": "Tomm3381@P0rland",
+        "confidence": "0.0001%",
+        "log_score": -13.732473373413086
+    },
+    {
+        "password": "tom33!81p10rtdnt",
+        "confidence": "0.0001%",
+        "log_score": -13.782554626464844
+    },
+    {
+        "password": "tom33!23456789a",
+        "confidence": "0.0001%",
+        "log_score": -13.789977073669434
+    },
+    {
+        "password": "tom33!81potl111d",
+        "confidence": "0.0001%",
+        "log_score": -13.7933349609375
+    },
+    {
+        "password": "tom33!81potl8888",
+        "confidence": "0.0001%",
+        "log_score": -13.80007553100586
+    },
+    {
+        "password": "tom33!1981p1or2d",
+        "confidence": "0.0001%",
+        "log_score": -13.812562942504883
+    },
+    {
+        "password": "tom33!1981potl86",
+        "confidence": "0.0001%",
+        "log_score": -13.819193840026855
+    },
+    {
+        "password": "tom3381818181981",
+        "confidence": "0.0001%",
+        "log_score": -13.834007263183594
+    },
+    {
+        "password": "tom33!81p2r2023",
+        "confidence": "0.0001%",
+        "log_score": -13.846551895141602
+    },
+    {
+        "password": "tom33!1981or2001",
+        "confidence": "0.0001%",
+        "log_score": -13.874663352966309
+    },
+    {
+        "password": "tom33!81p10r123",
+        "confidence": "0.0001%",
+        "log_score": -13.886988639831543
+    },
+    {
+        "password": "tom33!81potl1023",
+        "confidence": "0.0001%",
+        "log_score": -13.887460708618164
+    },
+    {
+        "password": "password: T0m@81",
+        "confidence": "0.0001%",
+        "log_score": -13.903459548950195
+    },
+    {
+        "password": "tom33!81p10r10nd",
+        "confidence": "0.0001%",
+        "log_score": -13.9065580368042
+    },
+    {
+        "password": "tom33!81p3r1d0r",
+        "confidence": "0.0001%",
+        "log_score": -13.916488647460938
+    },
+    {
+        "password": "tom338181818181",
+        "confidence": "0.0001%",
+        "log_score": -13.917657852172852
+    },
+    {
+        "password": "tom33!81p10rtd81",
+        "confidence": "0.0001%",
+        "log_score": -13.919757843017578
+    },
+    {
+        "password": "tom33!81potl1132",
+        "confidence": "0.0001%",
+        "log_score": -13.929377555847168
+    },
+    {
+        "password": "tom33!81p34rtn2d",
+        "confidence": "0.0001%",
+        "log_score": -13.944350242614746
+    },
+    {
+        "password": "tom33!1981potl83",
+        "confidence": "0.0001%",
+        "log_score": -13.957987785339355
+    },
+    {
+        "password": "tom33!81p1orl123",
+        "confidence": "0.0001%",
+        "log_score": -13.96988582611084
+    },
+    {
+        "password": "tom33!81p10rtd33",
+        "confidence": "0.0001%",
+        "log_score": -13.994392395019531
+    },
+    {
+        "password": "tom33!1981Pdrt",
+        "confidence": "0.0001%",
+        "log_score": -14.007238388061523
+    },
+    {
+        "password": "tom33!1981p1orT",
+        "confidence": "0.0001%",
+        "log_score": -14.021166801452637
+    },
+    {
+        "password": "Tomm3381Pdrt2024",
+        "confidence": "0.0001%",
+        "log_score": -14.021342277526855
+    },
+    {
+        "password": "tom33!1981or981",
+        "confidence": "0.0001%",
+        "log_score": -14.052093505859375
+    },
+    {
+        "password": "tom33!81p34rtn81",
+        "confidence": "0.0001%",
+        "log_score": -14.06117057800293
+    },
+    {
+        "password": "tom33!81p34rtn5d",
+        "confidence": "0.0001%",
+        "log_score": -14.06380844116211
+    },
+    {
+        "password": "tom33!81p34rtno",
+        "confidence": "0.0001%",
+        "log_score": -14.086775779724121
+    },
+    {
+        "password": "tom33!81potl1001",
+        "confidence": "0.0001%",
+        "log_score": -14.087265014648438
+    },
+    {
+        "password": "tom338181198133",
+        "confidence": "0.0001%",
+        "log_score": -14.142756462097168
+    },
+    {
+        "password": "tom33!1981potl84",
+        "confidence": "0.0001%",
+        "log_score": -14.147193908691406
+    },
+    {
+        "password": "tom338119811981",
+        "confidence": "0.0001%",
+        "log_score": -14.148885726928711
+    },
+    {
+        "password": "tom33!81p1981pdt",
+        "confidence": "0.0001%",
+        "log_score": -14.150064468383789
+    },
+    {
+        "password": "tom33!1981potl8d",
+        "confidence": "0.0001%",
+        "log_score": -14.167978286743164
+    },
+    {
+        "password": "tom33811981pdl",
+        "confidence": "0.0001%",
+        "log_score": -14.168445587158203
+    },
+    {
+        "password": "tom33!81p10rtd**",
+        "confidence": "0.0001%",
+        "log_score": -14.178482055664062
+    },
+    {
+        "password": "tom3381811981pdx",
+        "confidence": "0.0001%",
+        "log_score": -14.18148422241211
+    },
+    {
+        "password": "tom33!1981potl32",
+        "confidence": "0.0001%",
+        "log_score": -14.188947677612305
+    },
+    {
+        "password": "tom33!81p34rtn3d",
+        "confidence": "0.0001%",
+        "log_score": -14.190040588378906
+    },
+    {
+        "password": "tom33!81or1981?",
+        "confidence": "0.0001%",
+        "log_score": -14.191499710083008
+    },
+    {
+        "password": "tom33!81potl1029",
+        "confidence": "0.0001%",
+        "log_score": -14.211549758911133
+    },
+    {
+        "password": "tom33!81p34rtnr",
+        "confidence": "0.0001%",
+        "log_score": -14.22142219543457
+    },
+    {
+        "password": "tom33!23456789#",
+        "confidence": "0.0001%",
+        "log_score": -14.224214553833008
+    },
+    {
+        "password": "tom33!81p10rtnrd",
+        "confidence": "0.0001%",
+        "log_score": -14.234365463256836
+    },
+    {
+        "password": "Tomm3381Pdrt1234",
+        "confidence": "0.0001%",
+        "log_score": -14.238584518432617
+    },
+    {
+        "password": "tom33!81p1981p33",
+        "confidence": "0.0001%",
+        "log_score": -14.248248100280762
+    },
+    {
+        "password": "tom33!81p131337",
+        "confidence": "0.0001%",
+        "log_score": -14.256636619567871
+    },
+    {
+        "password": "tom33!2345678981",
+        "confidence": "0.0001%",
+        "log_score": -14.257509231567383
+    },
+    {
+        "password": "guess: tom338181",
+        "confidence": "0.0001%",
+        "log_score": -14.26272964477539
+    },
+    {
+        "password": "tom3381818181181",
+        "confidence": "0.0001%",
+        "log_score": -14.27634048461914
+    },
+    {
+        "password": "tom33!1981p123",
+        "confidence": "0.0001%",
+        "log_score": -14.295234680175781
+    },
+    {
+        "password": "tom33!81potl1000",
+        "confidence": "0.0001%",
+        "log_score": -14.298800468444824
+    },
+    {
+        "password": "tom33!23456789?",
+        "confidence": "0.0001%",
+        "log_score": -14.300294876098633
+    },
+    {
+        "password": "tom33!81p34rtnon",
+        "confidence": "0.0001%",
+        "log_score": -14.302326202392578
+    },
+    {
+        "password": "tom33!@#1981pdx",
+        "confidence": "0.0001%",
+        "log_score": -14.31274700164795
+    },
+    {
+        "password": "tom33!1981.81pdx",
+        "confidence": "0.0001%",
+        "log_score": -14.316679000854492
+    },
+    {
+        "password": "tom33!81p11235",
+        "confidence": "0.0001%",
+        "log_score": -14.317057609558105
+    },
+    {
+        "password": "tom33!81p34rtnn",
+        "confidence": "0.0001%",
+        "log_score": -14.319589614868164
+    },
+    {
+        "password": "tom33!1981Pdrtng",
+        "confidence": "0.0001%",
+        "log_score": -14.340846061706543
+    },
+    {
+        "password": "tom33!81p3r10nd3",
+        "confidence": "0.0001%",
+        "log_score": -14.344772338867188
+    },
+    {
+        "password": "tom33!811981p#",
+        "confidence": "0.0001%",
+        "log_score": -14.357601165771484
+    },
+    {
+        "password": "Tomm3381Pdrt14!",
+        "confidence": "0.0001%",
+        "log_score": -14.365607261657715
+    },
+    {
+        "password": "guess: tom33!981",
+        "confidence": "0.0001%",
+        "log_score": -14.373259544372559
+    },
+    {
+        "password": "tom33!81p10r11d",
+        "confidence": "0.0001%",
+        "log_score": -14.379633903503418
+    },
+    {
+        "password": "tom33!81potl1011",
+        "confidence": "0.0001%",
+        "log_score": -14.381351470947266
+    },
+    {
+        "password": "tom33!1981potl24",
+        "confidence": "0.0001%",
+        "log_score": -14.383581161499023
+    },
+    {
+        "password": "tom33!81potl1013",
+        "confidence": "0.0001%",
+        "log_score": -14.397918701171875
+    },
+    {
+        "password": "tom338181811181",
+        "confidence": "0.0001%",
+        "log_score": -14.401362419128418
+    },
+    {
+        "password": "tom33!1981.81pdt",
+        "confidence": "0.0001%",
+        "log_score": -14.422046661376953
+    },
+    {
+        "password": "tom33!81p30rtn81",
+        "confidence": "0.0001%",
+        "log_score": -14.430328369140625
+    },
+    {
+        "password": "tom33!1981potl21",
+        "confidence": "0.0001%",
+        "log_score": -14.434436798095703
+    },
+    {
+        "password": "tom33!1981p1orl#",
+        "confidence": "0.0001%",
+        "log_score": -14.443656921386719
+    },
+    {
+        "password": "tom33!81p30rtn2d",
+        "confidence": "0.0001%",
+        "log_score": -14.469038963317871
+    },
+    {
+        "password": "tom33!81potl1122",
+        "confidence": "0.0001%",
+        "log_score": -14.472721099853516
+    },
+    {
+        "password": "tom33!81p30rtn3d",
+        "confidence": "0.0001%",
+        "log_score": -14.486917495727539
+    },
+    {
+        "password": "tom3381811981?",
+        "confidence": "0.0001%",
+        "log_score": -14.489934921264648
+    },
+    {
+        "password": "tom33!81p10rtn81",
+        "confidence": "0.0001%",
+        "log_score": -14.497443199157715
+    },
+    {
+        "password": "tom33!81p3r10nd5",
+        "confidence": "0.0001%",
+        "log_score": -14.509485244750977
+    },
+    {
+        "password": "tom33!81p30rtdnc",
+        "confidence": "0.0001%",
+        "log_score": -14.51970100402832
+    },
+    {
+        "password": "tom33!1981potl15",
+        "confidence": "0.0001%",
+        "log_score": -14.537513732910156
+    },
+    {
+        "password": "tom33!81p30rtn5d",
+        "confidence": "0.0001%",
+        "log_score": -14.539369583129883
+    },
+    {
+        "password": "tom33!1981Pdrtg",
+        "confidence": "0.0001%",
+        "log_score": -14.590627670288086
+    },
+    {
+        "password": "tom33!81p10rtn2d",
+        "confidence": "0.0001%",
+        "log_score": -14.593090057373047
+    },
+    {
+        "password": "tom33!81potl1131",
+        "confidence": "0.0001%",
+        "log_score": -14.600394248962402
+    },
+    {
+        "password": "tom33!81potl1322",
+        "confidence": "0.0001%",
+        "log_score": -14.629522323608398
+    },
+    {
+        "password": "tom3381811981981",
+        "confidence": "0.0001%",
+        "log_score": -14.633237838745117
+    },
+    {
+        "password": "tom33!81potl1321",
+        "confidence": "0.0001%",
+        "log_score": -14.65262508392334
+    },
+    {
+        "password": "tom33!81p1981pdl",
+        "confidence": "0.0001%",
+        "log_score": -14.65277099609375
+    },
+    {
+        "password": "tom33!811981pdp",
+        "confidence": "0.0001%",
+        "log_score": -14.656164169311523
+    },
+    {
+        "password": "guess: tom338114",
+        "confidence": "0.0001%",
+        "log_score": -14.682487487792969
+    },
+    {
+        "password": "tom33!81p3r10n1",
+        "confidence": "0.0001%",
+        "log_score": -14.722589492797852
+    },
+    {
+        "password": "tom33!81p10rtn33",
+        "confidence": "0.0001%",
+        "log_score": -14.747983932495117
+    },
+    {
+        "password": "tom33!81p30rtn1d",
+        "confidence": "0.0001%",
+        "log_score": -14.752099990844727
+    },
+    {
+        "password": "tom33!1981.8181",
+        "confidence": "0.0001%",
+        "log_score": -14.764395713806152
+    },
+    {
+        "password": "tom33!81p3r1d01",
+        "confidence": "0.0001%",
+        "log_score": -14.770941734313965
+    },
+    {
+        "password": "tom338181818181!",
+        "confidence": "0.0001%",
+        "log_score": -14.783920288085938
+    },
+    {
+        "password": "tom33!81p10rtd22",
+        "confidence": "0.0001%",
+        "log_score": -14.7842435836792
+    },
+    {
+        "password": "tom33!81p1981#",
+        "confidence": "0.0001%",
+        "log_score": -14.786903381347656
+    },
+    {
+        "password": "tom33!81p1or1234",
+        "confidence": "0.0001%",
+        "log_score": -14.81872844696045
+    },
+    {
+        "password": "tom33!@#1981porl",
+        "confidence": "0.0001%",
+        "log_score": -14.823053359985352
+    },
+    {
+        "password": "tom33!81p10rtd99",
+        "confidence": "0.0001%",
+        "log_score": -14.824047088623047
+    },
+    {
+        "password": "tom33!2345678911",
+        "confidence": "0.0001%",
+        "log_score": -14.826387405395508
+    },
+    {
+        "password": "tom33!81p1orl11d",
+        "confidence": "0.0001%",
+        "log_score": -14.845483779907227
+    },
+    {
+        "password": "tom3381818111",
+        "confidence": "0.0001%",
+        "log_score": -14.848231315612793
+    },
+    {
+        "password": "tom33!81p3r1d1ng",
+        "confidence": "0.0001%",
+        "log_score": -14.852907180786133
+    },
+    {
+        "password": "tom3381811981pdl",
+        "confidence": "0.0001%",
+        "log_score": -14.85555648803711
+    },
+    {
+        "password": "tom33!81p3r10nd2",
+        "confidence": "0.0001%",
+        "log_score": -14.865531921386719
+    },
+    {
+        "password": "tom33!1981or2023",
+        "confidence": "0.0001%",
+        "log_score": -14.900213241577148
+    },
+    {
+        "password": "tom33!81p10rtd0n",
+        "confidence": "0.0001%",
+        "log_score": -14.90631103515625
+    },
+    {
+        "password": "tom33!81p3r1d0l",
+        "confidence": "0.0001%",
+        "log_score": -14.916925430297852
+    },
+    {
+        "password": "tom33!81p10rtd55",
+        "confidence": "0.0001%",
+        "log_score": -14.924985885620117
+    },
+    {
+        "password": "tom33!81p1981pdr",
+        "confidence": "0.0001%",
+        "log_score": -14.925119400024414
+    },
+    {
+        "password": "tom33!81p10rtd01",
+        "confidence": "0.0001%",
+        "log_score": -14.933074951171875
+    },
+    {
+        "password": "tom33!811981pdpd",
+        "confidence": "0.0001%",
+        "log_score": -14.935195922851562
+    },
+    {
+        "password": "tom33!81or1981Pd",
+        "confidence": "0.0001%",
+        "log_score": -14.956674575805664
+    },
+    {
+        "password": "tom33!2345678900",
+        "confidence": "0.0001%",
+        "log_score": -14.963640213012695
+    },
+    {
+        "password": "tom33!1981potl3d",
+        "confidence": "0.0001%",
+        "log_score": -14.972833633422852
+    },
+    {
+        "password": "tom33!2345678987",
+        "confidence": "0.0001%",
+        "log_score": -14.98758316040039
+    },
+    {
+        "password": "tom33!2345678990",
+        "confidence": "0.0001%",
+        "log_score": -15.004125595092773
+    },
+    {
+        "password": "tom33!81p34rtn13",
+        "confidence": "0.0001%",
+        "log_score": -15.006434440612793
+    },
+    {
+        "password": "tom33!81p3r10nd@",
+        "confidence": "0.0001%",
+        "log_score": -15.00986385345459
+    },
+    {
+        "password": "tom33!81p10rtd23",
+        "confidence": "0.0001%",
+        "log_score": -15.014154434204102
+    },
+    {
+        "password": "tom33!1981potl31",
+        "confidence": "0.0001%",
+        "log_score": -15.029546737670898
+    },
+    {
+        "password": "guess: tom81!33",
+        "confidence": "0.0001%",
+        "log_score": -15.054641723632812
+    },
+    {
+        "password": "tom33!81p3r1d0ng",
+        "confidence": "0.0001%",
+        "log_score": -15.0831298828125
+    },
+    {
+        "password": "Tomm3381!Pdrt123",
+        "confidence": "0.0001%",
+        "log_score": -15.107765197753906
+    },
+    {
+        "password": "tom33!234567890#",
+        "confidence": "0.0001%",
+        "log_score": -15.114246368408203
+    },
+    {
+        "password": "tom33811981981!",
+        "confidence": "0.0001%",
+        "log_score": -15.136672019958496
+    },
+    {
+        "password": "tom33!81p34rtn15",
+        "confidence": "0.0001%",
+        "log_score": -15.13821792602539
+    },
+    {
+        "password": "tom3381p123456?",
+        "confidence": "0.0001%",
+        "log_score": -15.158217430114746
+    },
+    {
+        "password": "Tomm3381@P0rta1d",
+        "confidence": "0.0001%",
+        "log_score": -15.173449516296387
+    },
+    {
+        "password": "tom33!81or1981p?",
+        "confidence": "0.0001%",
+        "log_score": -15.189361572265625
+    },
+    {
+        "password": "tom33!81p30rtn0n",
+        "confidence": "0.0001%",
+        "log_score": -15.195077896118164
+    },
+    {
+        "password": "tom33!81p10rtn23",
+        "confidence": "0.0001%",
+        "log_score": -15.201333999633789
+    },
+    {
+        "password": "tom338181811981!",
+        "confidence": "0.0001%",
+        "log_score": -15.20285701751709
+    },
+    {
+        "password": "tom33example8181",
+        "confidence": "0.0001%",
+        "log_score": -15.2098388671875
+    },
+    {
+        "password": "tom33!81p112359",
+        "confidence": "0.0001%",
+        "log_score": -15.222556114196777
+    },
+    {
+        "password": "tom33!81p10rtn22",
+        "confidence": "0.0001%",
+        "log_score": -15.24070930480957
+    },
+    {
+        "password": "tom33!81p34rtn23",
+        "confidence": "0.0001%",
+        "log_score": -15.256949424743652
+    },
+    {
+        "password": "tom33!1981Pdrtnd",
+        "confidence": "0.0001%",
+        "log_score": -15.257467269897461
+    },
+    {
+        "password": "tom33!1981-81pdx",
+        "confidence": "0.0001%",
+        "log_score": -15.261061668395996
+    },
+    {
+        "password": "tom33!@#1981pdt",
+        "confidence": "0.0001%",
+        "log_score": -15.312983512878418
+    },
+    {
+        "password": "tom33!1981.81pdl",
+        "confidence": "0.0001%",
+        "log_score": -15.31740951538086
+    },
+    {
+        "password": "tom33!23456789*",
+        "confidence": "0.0001%",
+        "log_score": -15.343088150024414
+    },
+    {
+        "password": "tom33!811981p123",
+        "confidence": "0.0001%",
+        "log_score": -15.351595878601074
+    },
+    {
+        "password": "tom33!81p34rtn22",
+        "confidence": "0.0001%",
+        "log_score": -15.35468864440918
+    },
+    {
+        "password": "tom338181198114",
+        "confidence": "0.0001%",
+        "log_score": -15.383172988891602
+    },
+    {
+        "password": "tom33!81p1123567",
+        "confidence": "0.0001%",
+        "log_score": -15.389219284057617
+    },
+    {
+        "password": "tom33!81p3r10nd4",
+        "confidence": "0.0001%",
+        "log_score": -15.392507553100586
+    },
+    {
+        "password": "tom33example81?",
+        "confidence": "0.0001%",
+        "log_score": -15.397819519042969
+    },
+    {
+        "password": "tom33!234567890?",
+        "confidence": "0.0001%",
+        "log_score": -15.401449203491211
+    },
+    {
+        "password": "tom33!1981.81pdr",
+        "confidence": "0.0001%",
+        "log_score": -15.403270721435547
+    },
+    {
+        "password": "tom33!81or1981p#",
+        "confidence": "0.0001%",
+        "log_score": -15.412216186523438
+    },
+    {
+        "password": "tom33!81p34rtn16",
+        "confidence": "0.0001%",
+        "log_score": -15.422887802124023
+    },
+    {
+        "password": "tom33!81p30rtn15",
+        "confidence": "0.0001%",
+        "log_score": -15.44095230102539
+    },
+    {
+        "password": "Tomm3381Pdrtln81",
+        "confidence": "0.0001%",
+        "log_score": -15.454977035522461
+    },
+    {
+        "password": "tom338181198181!",
+        "confidence": "0.0001%",
+        "log_score": -15.462794303894043
+    },
+    {
+        "password": "tom33!@#1981pdl",
+        "confidence": "0.0001%",
+        "log_score": -15.479427337646484
+    },
+    {
+        "password": "tom33!8726648915",
+        "confidence": "0.0001%",
+        "log_score": -15.48731517791748
+    },
+    {
+        "password": "tom33!81p1orl111",
+        "confidence": "0.0001%",
+        "log_score": -15.537759780883789
+    },
+    {
+        "password": "tom33!81p112333",
+        "confidence": "0.0001%",
+        "log_score": -15.551460266113281
+    },
+    {
+        "password": "tom33!81p34rtn66",
+        "confidence": "0.0001%",
+        "log_score": -15.581277847290039
+    },
+    {
+        "password": "tom33!81p10rtd13",
+        "confidence": "0.0001%",
+        "log_score": -15.588153839111328
+    },
+    {
+        "password": "tom338181818181#",
+        "confidence": "0.0001%",
+        "log_score": -15.598711013793945
+    },
+    {
+        "password": "tom338181141233",
+        "confidence": "0.0001%",
+        "log_score": -15.614562034606934
+    },
+    {
+        "password": "Tomm3381!Pdrt14",
+        "confidence": "0.0001%",
+        "log_score": -15.641085624694824
+    },
+    {
+        "password": "tom33!81p123456?",
+        "confidence": "0.0001%",
+        "log_score": -15.65830135345459
+    },
+    {
+        "password": "tom3381811411981",
+        "confidence": "0.0001%",
+        "log_score": -15.688093185424805
+    },
+    {
+        "password": "tom33!81p123456#",
+        "confidence": "0.0001%",
+        "log_score": -15.693920135498047
+    },
+    {
+        "password": "tom33!81p34rtn17",
+        "confidence": "0.0001%",
+        "log_score": -15.698302268981934
+    },
+    {
+        "password": "Tomm3381Pdrt114!",
+        "confidence": "0.0001%",
+        "log_score": -15.718887329101562
+    },
+    {
+        "password": "tom33!234567890a",
+        "confidence": "0.0001%",
+        "log_score": -15.735864639282227
+    },
+    {
+        "password": "tom33!81p131321",
+        "confidence": "0.0001%",
+        "log_score": -15.73653793334961
+    },
+    {
+        "password": "tom33!81p112324",
+        "confidence": "0.0001%",
+        "log_score": -15.753236770629883
+    },
+    {
+        "password": "tom33!1981-8181",
+        "confidence": "0.0001%",
+        "log_score": -15.76839828491211
+    },
+    {
+        "password": "tom33!1981or2081",
+        "confidence": "0.0001%",
+        "log_score": -15.773252487182617
+    },
+    {
+        "password": "tom33!23456789x",
+        "confidence": "0.0001%",
+        "log_score": -15.784841537475586
+    },
+    {
+        "password": "tom33!81p10rtn0r",
+        "confidence": "0.0001%",
+        "log_score": -15.804105758666992
+    },
+    {
+        "password": "tom33!1981.12.31",
+        "confidence": "0.0001%",
+        "log_score": -15.80813980102539
+    },
+    {
+        "password": "tom33!23456789\"",
+        "confidence": "0.0001%",
+        "log_score": -15.819911003112793
+    },
+    {
+        "password": "tom33!23456789**",
+        "confidence": "0.0001%",
+        "log_score": -15.863829612731934
+    },
+    {
+        "password": "tom338181818181?",
+        "confidence": "0.0001%",
+        "log_score": -15.86890983581543
+    },
+    {
+        "password": "tom3381p1234567!",
+        "confidence": "0.0001%",
+        "log_score": -15.914466857910156
+    },
+    {
+        "password": "tom33!2345678190",
+        "confidence": "0.0001%",
+        "log_score": -15.952421188354492
+    },
+    {
+        "password": "tom33!23456789A",
+        "confidence": "0.0001%",
+        "log_score": -15.965490341186523
+    },
+    {
+        "password": "tom338119811433",
+        "confidence": "0.0001%",
+        "log_score": -15.987826347351074
+    },
+    {
+        "password": "tom33!1981or981!",
+        "confidence": "0.0001%",
+        "log_score": -16.00676918029785
+    },
+    {
+        "password": "tom33!1981Pdrtn",
+        "confidence": "0.0001%",
+        "log_score": -16.007293701171875
+    },
+    {
+        "password": "tom33!23456789b",
+        "confidence": "0.0001%",
+        "log_score": -16.00756072998047
+    },
+    {
+        "password": "tom33**81!",
+        "confidence": "0.0001%",
+        "log_score": -16.063032150268555
+    },
+    {
+        "password": "tom33!234567890*",
+        "confidence": "0.0001%",
+        "log_score": -16.106487274169922
+    },
+    {
+        "password": "tom33!1981potl17",
+        "confidence": "0.0001%",
+        "log_score": -16.186187744140625
+    },
+    {
+        "password": "tom338181149114",
+        "confidence": "0.0001%",
+        "log_score": -16.2025146484375
+    },
+    {
+        "password": "tom33!1981.81.81",
+        "confidence": "0.0001%",
+        "log_score": -16.223968505859375
+    },
+    {
+        "password": "tom33!1981or8181",
+        "confidence": "0.0001%",
+        "log_score": -16.263126373291016
+    },
+    {
+        "password": "tom33!1981potl25",
+        "confidence": "0.0001%",
+        "log_score": -16.278108596801758
+    },
+    {
+        "password": "tom338181141981!",
+        "confidence": "0.0001%",
+        "log_score": -16.331418991088867
+    },
+    {
+        "password": "tom33818119814",
+        "confidence": "0.0001%",
+        "log_score": -16.359189987182617
+    },
+    {
+        "password": "tom338110",
+        "confidence": "0.0001%",
+        "log_score": -16.38710594177246
+    },
+    {
+        "password": "tom33@1981?",
+        "confidence": "0.0001%",
+        "log_score": -16.39786720275879
+    },
+    {
+        "password": "tom338119811981!",
+        "confidence": "0.0001%",
+        "log_score": -16.399673461914062
+    },
+    {
+        "password": "tom33!81p234567#",
+        "confidence": "0.0001%",
+        "log_score": -16.41652488708496
+    },
+    {
+        "password": "tom33!2345678921",
+        "confidence": "0.0001%",
+        "log_score": -16.424875259399414
+    },
+    {
+        "password": "tom33!81p1981p21",
+        "confidence": "0.0001%",
+        "log_score": -16.470359802246094
+    },
+    {
+        "password": "tom338111",
+        "confidence": "0.0001%",
+        "log_score": -16.4771728515625
+    },
+    {
+        "password": "tom33!234567896",
+        "confidence": "0.0001%",
+        "log_score": -16.497928619384766
+    },
+    {
+        "password": "tom33!23456780",
+        "confidence": "0.0001%",
+        "log_score": -16.499460220336914
+    },
+    {
+        "password": "tom33!1981or982",
+        "confidence": "0.0001%",
+        "log_score": -16.519084930419922
+    },
+    {
+        "password": "Tomm3381!@#%$?",
+        "confidence": "0.0001%",
+        "log_score": -16.556926727294922
+    },
+    {
+        "password": "tom33!81p123456!",
+        "confidence": "0.0001%",
+        "log_score": -16.570228576660156
+    },
+    {
+        "password": "Tomm3381!Pdrt22",
+        "confidence": "0.0001%",
+        "log_score": -16.60319709777832
+    },
+    {
+        "password": "tom338181141181",
+        "confidence": "0.0001%",
+        "log_score": -16.631755828857422
+    },
+    {
+        "password": "tom33!@#87654321",
+        "confidence": "0.0001%",
+        "log_score": -16.661136627197266
+    },
+    {
+        "password": "tom33!1981#",
+        "confidence": "0.0001%",
+        "log_score": -16.691104888916016
+    },
+    {
+        "password": "tom33!81p10r1234",
+        "confidence": "0.0001%",
+        "log_score": -16.757339477539062
+    },
+    {
+        "password": "tom33!2345678989",
+        "confidence": "0.0001%",
+        "log_score": -16.7944278717041
+    },
+    {
+        "password": "tom33!8726648913",
+        "confidence": "0.0001%",
+        "log_score": -16.847400665283203
+    },
+    {
+        "password": "tom338181811981#",
+        "confidence": "0.0001%",
+        "log_score": -16.963287353515625
+    },
+    {
+        "password": "tom33!871",
+        "confidence": "0.0001%",
+        "log_score": -16.99285316467285
+    },
+    {
+        "password": "tom33!1981?",
+        "confidence": "0.0001%",
+        "log_score": -17.023273468017578
+    },
+    {
+        "password": "I don' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -17.587434768676758
+    },
+    {
+        "password": "tom33!1981*",
+        "confidence": "0.0001%",
+        "log_score": -17.615554809570312
+    },
+    {
+        "password": "tom33@1981#",
+        "confidence": "0.0001%",
+        "log_score": -17.651540756225586
+    },
+    {
+        "password": "tom33@1981or81",
+        "confidence": "0.0001%",
+        "log_score": -17.728839874267578
+    },
+    {
+        "password": "tom33!1981.",
+        "confidence": "0.0001%",
+        "log_score": -17.885147094726562
+    },
+    {
+        "password": "tom33@1981or1981",
+        "confidence": "0.0001%",
+        "log_score": -17.993375778198242
+    },
+    {
+        "password": "tom33@198114",
+        "confidence": "0.0001%",
+        "log_score": -18.013399124145508
+    },
+    {
+        "password": "tom33!872648914",
+        "confidence": "0.0001%",
+        "log_score": -18.0251407623291
+    },
+    {
+        "password": "tom33@1981*",
+        "confidence": "0.0001%",
+        "log_score": -18.067535400390625
+    },
+    {
+        "password": "tom33@1981**",
+        "confidence": "0.0001%",
+        "log_score": -18.230979919433594
+    },
+    {
+        "password": "tom33@1981.",
+        "confidence": "0.0001%",
+        "log_score": -18.37941551208496
+    },
+    {
+        "password": "tom33!@#871981",
+        "confidence": "0.0001%",
+        "log_score": -18.526704788208008
+    },
+    {
+        "password": "tom3381198114",
+        "confidence": "0.0001%",
+        "log_score": -18.53257942199707
+    },
+    {
+        "password": "tom33!1981//",
+        "confidence": "0.0001%",
+        "log_score": -18.68396759033203
+    },
+    {
+        "password": "tom33!1981!",
+        "confidence": "0.0001%",
+        "log_score": -18.775230407714844
+    },
+    {
+        "password": "tom33!1981@exa",
+        "confidence": "0.0001%",
+        "log_score": -18.86932945251465
+    },
+    {
+        "password": "tom33!198114",
+        "confidence": "0.0001%",
+        "log_score": -18.974210739135742
+    },
+    {
+        "password": "tom33@1981.81",
+        "confidence": "0.0001%",
+        "log_score": -19.0550479888916
+    },
+    {
+        "password": "tom33@1981a",
+        "confidence": "0.0001%",
+        "log_score": -19.064958572387695
+    },
+    {
+        "password": "tom33!1981.81",
+        "confidence": "0.0001%",
+        "log_score": -19.136409759521484
+    },
+    {
+        "password": "tom33!8726#",
+        "confidence": "0.0001%",
+        "log_score": -19.172019958496094
+    },
+    {
+        "password": "tom33@19811981",
+        "confidence": "0.0001%",
+        "log_score": -19.181617736816406
+    },
+    {
+        "password": "tom33!1981%",
+        "confidence": "0.0001%",
+        "log_score": -19.19736099243164
+    },
+    {
+        "password": "I can see you'v.",
+        "confidence": "0.0001%",
+        "log_score": -19.21756362915039
+    },
+    {
+        "password": "tom33811981?",
+        "confidence": "0.0001%",
+        "log_score": -19.26176643371582
+    },
+    {
+        "password": "tom33!1981or1981",
+        "confidence": "0.0001%",
+        "log_score": -19.268150329589844
+    },
+    {
+        "password": "tom33@1981s",
+        "confidence": "0.0001%",
+        "log_score": -19.27309799194336
+    },
+    {
+        "password": "tom33!872681",
+        "confidence": "0.0001%",
+        "log_score": -19.301193237304688
+    },
+    {
+        "password": "tom33!@#87914",
+        "confidence": "0.0001%",
+        "log_score": -19.303173065185547
+    },
+    {
+        "password": "tom33!1981$",
+        "confidence": "0.0001%",
+        "log_score": -19.315021514892578
+    },
+    {
+        "password": "tom33!1981...",
+        "confidence": "0.0001%",
+        "log_score": -19.32769012451172
+    },
+    {
+        "password": "tom33!1981981",
+        "confidence": "0.0001%",
+        "log_score": -19.328266143798828
+    },
+    {
+        "password": "tom33@1981...",
+        "confidence": "0.0001%",
+        "log_score": -19.366992950439453
+    },
+    {
+        "password": "tom33!87268914",
+        "confidence": "0.0001%",
+        "log_score": -19.36963653564453
+    },
+    {
+        "password": "tom33!@#8781",
+        "confidence": "0.0001%",
+        "log_score": -19.404857635498047
+    },
+    {
+        "password": "tom33!@#8741",
+        "confidence": "0.0001%",
+        "log_score": -19.43669319152832
+    },
+    {
+        "password": "tom33!1981`",
+        "confidence": "0.0001%",
+        "log_score": -19.522430419921875
+    },
+    {
+        "password": "tom33!@#878914",
+        "confidence": "0.0001%",
+        "log_score": -19.576692581176758
+    },
+    {
+        "password": "tom33!@#8789",
+        "confidence": "0.0001%",
+        "log_score": -19.659385681152344
+    },
+    {
+        "password": "tom33!872671981",
+        "confidence": "0.0001%",
+        "log_score": -19.693683624267578
+    },
+    {
+        "password": "tom33@1981-1981",
+        "confidence": "0.0001%",
+        "log_score": -19.716808319091797
+    },
+    {
+        "password": "tom33!8726548914",
+        "confidence": "0.0001%",
+        "log_score": -19.73931121826172
+    },
+    {
+        "password": "tom33!@#8711",
+        "confidence": "0.0001%",
+        "log_score": -19.773595809936523
+    },
+    {
+        "password": "guess: tom338115",
+        "confidence": "0.0001%",
+        "log_score": -19.85258674621582
+    },
+    {
+        "password": "tom33!@#8721",
+        "confidence": "0.0001%",
+        "log_score": -20.09270477294922
+    },
+    {
+        "password": "tom33!@#8714",
+        "confidence": "0.0001%",
+        "log_score": -20.099117279052734
+    },
+    {
+        "password": "tom33!@#8710",
+        "confidence": "0.0001%",
+        "log_score": -20.136249542236328
+    },
+    {
+        "password": "tom33!1981@phone",
+        "confidence": "0.0001%",
+        "log_score": -20.14495086669922
+    },
+    {
+        "password": "tom33@1981-81",
+        "confidence": "0.0001%",
+        "log_score": -20.15659523010254
+    },
+    {
+        "password": "tom33!@#87314",
+        "confidence": "0.0001%",
+        "log_score": -20.193635940551758
+    },
+    {
+        "password": "tom33!872664914",
+        "confidence": "0.0001%",
+        "log_score": -20.22266387939453
+    },
+    {
+        "password": "tom33!@#872914",
+        "confidence": "0.0001%",
+        "log_score": -20.2294979095459
+    },
+    {
+        "password": "tom33!8726748914",
+        "confidence": "0.0001%",
+        "log_score": -20.23494529724121
+    },
+    {
+        "password": "tom33!8726648921",
+        "confidence": "0.0001%",
+        "log_score": -20.268266677856445
+    },
+    {
+        "password": "tom33!19811234",
+        "confidence": "0.0001%",
+        "log_score": -20.295303344726562
+    },
+    {
+        "password": "tom33!1981@#",
+        "confidence": "0.0001%",
+        "log_score": -20.311416625976562
+    },
+    {
+        "password": "tom33!8726658914",
+        "confidence": "0.0001%",
+        "log_score": -20.314071655273438
+    },
+    {
+        "password": "tom33!@#87321",
+        "confidence": "0.0001%",
+        "log_score": -20.315114974975586
+    },
+    {
+        "password": "tom33!1981@e",
+        "confidence": "0.0001%",
+        "log_score": -20.333988189697266
+    },
+    {
+        "password": "tom33!872668914",
+        "confidence": "0.0001%",
+        "log_score": -20.362102508544922
+    },
+    {
+        "password": "tom33!8726648901",
+        "confidence": "0.0001%",
+        "log_score": -20.3668155670166
+    },
+    {
+        "password": "tom33!@#8771",
+        "confidence": "0.0001%",
+        "log_score": -20.37647247314453
+    },
+    {
+        "password": "tom33!@#8748914",
+        "confidence": "0.0001%",
+        "log_score": -20.413732528686523
+    },
+    {
+        "password": "tom33811981*",
+        "confidence": "0.0001%",
+        "log_score": -20.43262481689453
+    },
+    {
+        "password": "tom33!@#87491",
+        "confidence": "0.0001%",
+        "log_score": -20.437191009521484
+    },
+    {
+        "password": "tom33!1981@1981",
+        "confidence": "0.0001%",
+        "log_score": -20.534915924072266
+    },
+    {
+        "password": "tom33@1981.1",
+        "confidence": "0.0001%",
+        "log_score": -20.551416397094727
+    },
+    {
+        "password": "tom33!@#8776",
+        "confidence": "0.0001%",
+        "log_score": -20.588443756103516
+    },
+    {
+        "password": "tom33!8726651981",
+        "confidence": "0.0001%",
+        "log_score": -20.604736328125
+    },
+    {
+        "password": "tom33!@#87268914",
+        "confidence": "0.0001%",
+        "log_score": -20.63714599609375
+    },
+    {
+        "password": "tom33@19811234",
+        "confidence": "0.0001%",
+        "log_score": -20.645742416381836
+    },
+    {
+        "password": "tom33!1981@2024",
+        "confidence": "0.0001%",
+        "log_score": -20.657228469848633
+    },
+    {
+        "password": "tom33!@#871294",
+        "confidence": "0.0001%",
+        "log_score": -20.679607391357422
+    },
+    {
+        "password": "I don' t' t' t.",
+        "confidence": "0.0001%",
+        "log_score": -20.723064422607422
+    },
+    {
+        "password": "tom33!8726648916",
+        "confidence": "0.0001%",
+        "log_score": -20.783658981323242
+    },
+    {
+        "password": "tom33!@#87261981",
+        "confidence": "0.0001%",
+        "log_score": -20.804304122924805
+    },
+    {
+        "password": "tom33!@#877654",
+        "confidence": "0.0001%",
+        "log_score": -20.806880950927734
+    },
+    {
+        "password": "tom33!1981-81",
+        "confidence": "0.0001%",
+        "log_score": -20.82269287109375
+    },
+    {
+        "password": "tom33!@#87456",
+        "confidence": "0.0001%",
+        "log_score": -20.84276008605957
+    },
+    {
+        "password": "tom33811981@exa",
+        "confidence": "0.0001%",
+        "log_score": -20.85916519165039
+    },
+    {
+        "password": "tom33!@#8711981",
+        "confidence": "0.0001%",
+        "log_score": -20.861543655395508
+    },
+    {
+        "password": "tom33!@#8721989",
+        "confidence": "0.0001%",
+        "log_score": -20.867643356323242
+    },
+    {
+        "password": "tom33!@#1981?",
+        "confidence": "0.0001%",
+        "log_score": -20.87926483154297
+    },
+    {
+        "password": "tom338119811234",
+        "confidence": "0.0001%",
+        "log_score": -21.11066436767578
+    },
+    {
+        "password": "tom33!87266481",
+        "confidence": "0.0001%",
+        "log_score": -21.1158447265625
+    },
+    {
+        "password": "tom33!8726648910",
+        "confidence": "0.0001%",
+        "log_score": -21.135408401489258
+    },
+    {
+        "password": "tom33!@#874914",
+        "confidence": "0.0001%",
+        "log_score": -21.273160934448242
+    },
+    {
+        "password": "tom33!8726648912",
+        "confidence": "0.0001%",
+        "log_score": -21.27956771850586
+    },
+    {
+        "password": "tom33!872664881",
+        "confidence": "0.0001%",
+        "log_score": -21.42971420288086
+    },
+    {
+        "password": "tom33!8726648917",
+        "confidence": "0.0001%",
+        "log_score": -21.478858947753906
+    },
+    {
+        "password": "I don' t' t' .",
+        "confidence": "0.0001%",
+        "log_score": -21.513713836669922
+    },
+    {
+        "password": "I don' t' t' t'.",
+        "confidence": "0.0001%",
+        "log_score": -21.551000595092773
+    },
+    {
+        "password": "tom33!872664801",
+        "confidence": "0.0001%",
+        "log_score": -21.601966857910156
+    },
+    {
+        "password": "tom33!1981@2023",
+        "confidence": "0.0001%",
+        "log_score": -21.65729522705078
+    },
+    {
+        "password": "tom33!8726648911",
+        "confidence": "0.0001%",
+        "log_score": -21.704381942749023
+    },
+    {
+        "password": "tom33!@#87266914",
+        "confidence": "0.0001%",
+        "log_score": -21.757747650146484
+    },
+    {
+        "password": "tom33!8726648931",
+        "confidence": "0.0001%",
+        "log_score": -21.82196807861328
+    },
+    {
+        "password": "I don' t' t a.",
+        "confidence": "0.0001%",
+        "log_score": -21.858978271484375
+    },
+    {
+        "password": "tom33@1981or81?",
+        "confidence": "0.0001%",
+        "log_score": -21.89570426940918
+    },
+    {
+        "password": "tom3381198198914",
+        "confidence": "0.0001%",
+        "log_score": -21.913471221923828
+    },
+    {
+        "password": "tom33!8726648981",
+        "confidence": "0.0001%",
+        "log_score": -21.927940368652344
+    },
+    {
+        "password": "tom33!8726648941",
+        "confidence": "0.0001%",
+        "log_score": -21.969350814819336
+    },
+    {
+        "password": "tom33!@#872681",
+        "confidence": "0.0001%",
+        "log_score": -21.973228454589844
+    },
+    {
+        "password": "I don' t' t 't.",
+        "confidence": "0.0001%",
+        "log_score": -21.97328758239746
+    },
+    {
+        "password": "tom33!@#8712984",
+        "confidence": "0.0001%",
+        "log_score": -21.99700927734375
+    },
+    {
+        "password": "tom33!872671989",
+        "confidence": "0.0001%",
+        "log_score": -22.0135555267334
+    },
+    {
+        "password": "tom33!872665123",
+        "confidence": "0.0001%",
+        "log_score": -22.05128288269043
+    },
+    {
+        "password": "tom33@19811231",
+        "confidence": "0.0001%",
+        "log_score": -22.062612533569336
+    },
+    {
+        "password": "I don' t' t ask.",
+        "confidence": "0.0001%",
+        "log_score": -22.062719345092773
+    },
+    {
+        "password": "I don' t' t' d.",
+        "confidence": "0.0001%",
+        "log_score": -22.106138229370117
+    },
+    {
+        "password": "tom33!@#87654123",
+        "confidence": "0.0001%",
+        "log_score": -22.137855529785156
+    },
+    {
+        "password": "tom33!@#874912",
+        "confidence": "0.0001%",
+        "log_score": -22.142833709716797
+    },
+    {
+        "password": "tom33!8726651234",
+        "confidence": "0.0001%",
+        "log_score": -22.157611846923828
+    },
+    {
+        "password": "tom33!@#87456123",
+        "confidence": "0.0001%",
+        "log_score": -22.178091049194336
+    },
+    {
+        "password": "tom33!1981or9876",
+        "confidence": "0.0001%",
+        "log_score": -22.242902755737305
+    },
+    {
+        "password": "I don' t' t' m.",
+        "confidence": "0.0001%",
+        "log_score": -22.328054428100586
+    },
+    {
+        "password": "tom33!8726648900",
+        "confidence": "0.0001%",
+        "log_score": -22.36458969116211
+    },
+    {
+        "password": "tom33!8726648714",
+        "confidence": "0.0001%",
+        "log_score": -22.3773193359375
+    },
+    {
+        "password": "tom33!@#87456129",
+        "confidence": "0.0001%",
+        "log_score": -22.510961532592773
+    },
+    {
+        "password": "tom33!872664891#",
+        "confidence": "0.0001%",
+        "log_score": -22.514022827148438
+    },
+    {
+        "password": "tom33!@#87265914",
+        "confidence": "0.0001%",
+        "log_score": -22.52660369873047
+    },
+    {
+        "password": "tom33@1981or81!",
+        "confidence": "0.0001%",
+        "log_score": -22.562244415283203
+    },
+    {
+        "password": "tom33!1981@exa14",
+        "confidence": "0.0001%",
+        "log_score": -22.56568145751953
+    },
+    {
+        "password": "I don' t' t' s.",
+        "confidence": "0.0001%",
+        "log_score": -22.596858978271484
+    },
+    {
+        "password": "I don' t' t' a.",
+        "confidence": "0.0001%",
+        "log_score": -22.6834716796875
+    },
+    {
+        "password": "tom33!1981@tompw",
+        "confidence": "0.0001%",
+        "log_score": -22.708707809448242
+    },
+    {
+        "password": "I don' t' t' g.",
+        "confidence": "0.0001%",
+        "log_score": -22.713430404663086
+    },
+    {
+        "password": "tom33!@#8726714",
+        "confidence": "0.0001%",
+        "log_score": -22.794063568115234
+    },
+    {
+        "password": "I don' t' t' go.",
+        "confidence": "0.0001%",
+        "log_score": -22.806480407714844
+    },
+    {
+        "password": "tom33@19811230",
+        "confidence": "0.0001%",
+        "log_score": -22.81191062927246
+    },
+    {
+        "password": "tom33!8726648614",
+        "confidence": "0.0001%",
+        "log_score": -22.819656372070312
+    },
+    {
+        "password": "tom33!872664895",
+        "confidence": "0.0001%",
+        "log_score": -22.82946014404297
+    },
+    {
+        "password": "tom33!@#8712914",
+        "confidence": "0.0001%",
+        "log_score": -22.855350494384766
+    },
+    {
+        "password": "tom33!@#87456912",
+        "confidence": "0.0001%",
+        "log_score": -22.892566680908203
+    },
+    {
+        "password": "tom33!@#8726514",
+        "confidence": "0.0001%",
+        "log_score": -22.91503143310547
+    },
+    {
+        "password": "tom33!@#8765421",
+        "confidence": "0.0001%",
+        "log_score": -22.953479766845703
+    },
+    {
+        "password": "tom33!872664831",
+        "confidence": "0.0001%",
+        "log_score": -22.96152114868164
+    },
+    {
+        "password": "I don' t' t can.",
+        "confidence": "0.0001%",
+        "log_score": -22.970779418945312
+    },
+    {
+        "password": "I don' t' t' k.",
+        "confidence": "0.0001%",
+        "log_score": -23.011960983276367
+    },
+    {
+        "password": "tom33!@#874911",
+        "confidence": "0.0001%",
+        "log_score": -23.040184020996094
+    },
+    {
+        "password": "tom33!@#87654312",
+        "confidence": "0.0001%",
+        "log_score": -23.05421257019043
+    },
+    {
+        "password": "tom33!@#8712694",
+        "confidence": "0.0001%",
+        "log_score": -23.060497283935547
+    },
+    {
+        "password": "I don' t' t' e.",
+        "confidence": "0.0001%",
+        "log_score": -23.093555450439453
+    },
+    {
+        "password": "tom33!@#87264914",
+        "confidence": "0.0001%",
+        "log_score": -23.096755981445312
+    },
+    {
+        "password": "tom33!8726648414",
+        "confidence": "0.0001%",
+        "log_score": -23.111371994018555
+    },
+    {
+        "password": "tom33!@#871982",
+        "confidence": "0.0001%",
+        "log_score": -23.11677360534668
+    },
+    {
+        "password": "tom33@1981or8133",
+        "confidence": "0.0001%",
+        "log_score": -23.146276473999023
+    },
+    {
+        "password": "tom33!8726648971",
+        "confidence": "0.0001%",
+        "log_score": -23.16159439086914
+    },
+    {
+        "password": "tom33!872664821",
+        "confidence": "0.0001%",
+        "log_score": -23.219879150390625
+    },
+    {
+        "password": "I don' t' t' l.",
+        "confidence": "0.0001%",
+        "log_score": -23.256635665893555
+    },
+    {
+        "password": "I don' t' t' te.",
+        "confidence": "0.0001%",
+        "log_score": -23.26202964782715
+    },
+    {
+        "password": "tom33!@#87129465",
+        "confidence": "0.0001%",
+        "log_score": -23.266395568847656
+    },
+    {
+        "password": "tom33!@#87129846",
+        "confidence": "0.0001%",
+        "log_score": -23.286846160888672
+    },
+    {
+        "password": "tom33@1981.8181",
+        "confidence": "0.0001%",
+        "log_score": -23.29213523864746
+    },
+    {
+        "password": "I don' t' t' c.",
+        "confidence": "0.0001%",
+        "log_score": -23.312673568725586
+    },
+    {
+        "password": "tom33!@#87654129",
+        "confidence": "0.0001%",
+        "log_score": -23.32856559753418
+    },
+    {
+        "password": "tom33!87266514",
+        "confidence": "0.0001%",
+        "log_score": -23.3293514251709
+    },
+    {
+        "password": "tom33!8726648951",
+        "confidence": "0.0001%",
+        "log_score": -23.338550567626953
+    },
+    {
+        "password": "tom33!@#87129864",
+        "confidence": "0.0001%",
+        "log_score": -23.351972579956055
+    },
+    {
+        "password": "tom33!8726648514",
+        "confidence": "0.0001%",
+        "log_score": -23.3653564453125
+    },
+    {
+        "password": "tom33!8726649014",
+        "confidence": "0.0001%",
+        "log_score": -23.39337730407715
+    },
+    {
+        "password": "tom33!@#87266514",
+        "confidence": "0.0001%",
+        "log_score": -23.399215698242188
+    },
+    {
+        "password": "tom33!@#8726601",
+        "confidence": "0.0001%",
+        "log_score": -23.40255355834961
+    },
+    {
+        "password": "I don' t' t' p.",
+        "confidence": "0.0001%",
+        "log_score": -23.40321159362793
+    },
+    {
+        "password": "tom33!8726648000",
+        "confidence": "0.0001%",
+        "log_score": -23.429594039916992
+    },
+    {
+        "password": "tom33!@#871290",
+        "confidence": "0.0001%",
+        "log_score": -23.43726348876953
+    },
+    {
+        "password": "tom33!87266489#",
+        "confidence": "0.0001%",
+        "log_score": -23.45431137084961
+    },
+    {
+        "password": "tom33!872665111",
+        "confidence": "0.0001%",
+        "log_score": -23.4782772064209
+    },
+    {
+        "password": "tom33!@#87321981",
+        "confidence": "0.0001%",
+        "log_score": -23.48584747314453
+    },
+    {
+        "password": "tom33!1981@tomp2",
+        "confidence": "0.0001%",
+        "log_score": -23.487028121948242
+    },
+    {
+        "password": "tom33!@#874916",
+        "confidence": "0.0001%",
+        "log_score": -23.497997283935547
+    },
+    {
+        "password": "tom33!1981@tompk",
+        "confidence": "0.0001%",
+        "log_score": -23.548124313354492
+    },
+    {
+        "password": "tom33!@#87267914",
+        "confidence": "0.0001%",
+        "log_score": -23.568044662475586
+    },
+    {
+        "password": "tom33!8726648001",
+        "confidence": "0.0001%",
+        "log_score": -23.57158660888672
+    },
+    {
+        "password": "tom33!@#8712904",
+        "confidence": "0.0001%",
+        "log_score": -23.591907501220703
+    },
+    {
+        "password": "I don' t' t ' t.",
+        "confidence": "0.0001%",
+        "log_score": -23.59360122680664
+    },
+    {
+        "password": "tom33!1981@exa22",
+        "confidence": "0.0001%",
+        "log_score": -23.61042594909668
+    },
+    {
+        "password": "tom33!19811230",
+        "confidence": "0.0001%",
+        "log_score": -23.67672348022461
+    },
+    {
+        "password": "tom33!@#8726621",
+        "confidence": "0.0001%",
+        "log_score": -23.682525634765625
+    },
+    {
+        "password": "I don' t' t' tm.",
+        "confidence": "0.0001%",
+        "log_score": -23.690488815307617
+    },
+    {
+        "password": "tom33!@#8745621",
+        "confidence": "0.0001%",
+        "log_score": -23.693382263183594
+    },
+    {
+        "password": "tom33!8726564914",
+        "confidence": "0.0001%",
+        "log_score": -23.69410514831543
+    },
+    {
+        "password": "tom33!@#8749123",
+        "confidence": "0.0001%",
+        "log_score": -23.696836471557617
+    },
+    {
+        "password": "I don' t' t' 't.",
+        "confidence": "0.0001%",
+        "log_score": -23.73202896118164
+    },
+    {
+        "password": "tom33!@#8726633",
+        "confidence": "0.0001%",
+        "log_score": -23.743160247802734
+    },
+    {
+        "password": "tom33!@#87129456",
+        "confidence": "0.0001%",
+        "log_score": -23.749998092651367
+    },
+    {
+        "password": "tom33!@#873214",
+        "confidence": "0.0001%",
+        "log_score": -23.754077911376953
+    },
+    {
+        "password": "tom33@1981.81.81",
+        "confidence": "0.0001%",
+        "log_score": -23.758026123046875
+    },
+    {
+        "password": "tom33!@#8726701",
+        "confidence": "0.0001%",
+        "log_score": -23.767498016357422
+    },
+    {
+        "password": "tom33!@#8726721",
+        "confidence": "0.0001%",
+        "log_score": -23.77179527282715
+    },
+    {
+        "password": "tom33!@#87129486",
+        "confidence": "0.0001%",
+        "log_score": -23.822689056396484
+    },
+    {
+        "password": "tom33!8726648902",
+        "confidence": "0.0001%",
+        "log_score": -23.869159698486328
+    },
+    {
+        "password": "tom33!1981@exa**",
+        "confidence": "0.0001%",
+        "log_score": -23.89608383178711
+    },
+    {
+        "password": "tom33!1981@exa81",
+        "confidence": "0.0001%",
+        "log_score": -23.982757568359375
+    },
+    {
+        "password": "tom33!@#87129894",
+        "confidence": "0.0001%",
+        "log_score": -24.06696319580078
+    },
+    {
+        "password": "tom33!@#873142",
+        "confidence": "0.0001%",
+        "log_score": -24.074893951416016
+    },
+    {
+        "password": "tom33!@#87266314",
+        "confidence": "0.0001%",
+        "log_score": -24.07503318786621
+    },
+    {
+        "password": "tom33!@#874566",
+        "confidence": "0.0001%",
+        "log_score": -24.08502197265625
+    },
+    {
+        "password": "tom33!@#87456914",
+        "confidence": "0.0001%",
+        "log_score": -24.121427536010742
+    },
+    {
+        "password": "tom33!1981@exa#",
+        "confidence": "0.0001%",
+        "log_score": -24.13661766052246
+    },
+    {
+        "password": "tom33!@#871299",
+        "confidence": "0.0001%",
+        "log_score": -24.20745849609375
+    },
+    {
+        "password": "tom33811981@ex!",
+        "confidence": "0.0001%",
+        "log_score": -24.212261199951172
+    },
+    {
+        "password": "tom33!@#8726741",
+        "confidence": "0.0001%",
+        "log_score": -24.231449127197266
+    },
+    {
+        "password": "tom33!8726648932",
+        "confidence": "0.0001%",
+        "log_score": -24.268985748291016
+    },
+    {
+        "password": "tom33!8726648922",
+        "confidence": "0.0001%",
+        "log_score": -24.290206909179688
+    },
+    {
+        "password": "tom33!8726648920",
+        "confidence": "0.0001%",
+        "log_score": -24.31952476501465
+    },
+    {
+        "password": "tom33!8726648905",
+        "confidence": "0.0001%",
+        "log_score": -24.465923309326172
+    },
+    {
+        "password": "tom33!@#87129841",
+        "confidence": "0.0001%",
+        "log_score": -24.591304779052734
+    },
+    {
+        "password": "I don' t' have.",
+        "confidence": "0.0001%",
+        "log_score": -24.645565032958984
+    },
+    {
+        "password": "tom33!8726648903",
+        "confidence": "0.0001%",
+        "log_score": -24.650619506835938
+    },
+    {
+        "password": "tom33!8726648909",
+        "confidence": "0.0001%",
+        "log_score": -24.76901626586914
+    },
+    {
+        "password": "I don' t' t' y.",
+        "confidence": "0.0001%",
+        "log_score": -24.960803985595703
+    },
+    {
+        "password": "I don' t' t, 't.",
+        "confidence": "0.0001%",
+        "log_score": -24.972644805908203
+    },
+    {
+        "password": "I don' t' t 't .",
+        "confidence": "0.0001%",
+        "log_score": -24.985830307006836
+    },
+    {
+        "password": "I don' t' t' f'!",
+        "confidence": "0.0001%",
+        "log_score": -26.861103057861328
+    },
+    {
+        "password": "I don' t' t' 't!",
+        "confidence": "0.0001%",
+        "log_score": -28.308135986328125
+    },
+    {
+        "password": "I don' t' t' k'!",
+        "confidence": "0.0001%",
+        "log_score": -28.872234344482422
+    },
+    {
+        "password": "I don' t know!I.",
+        "confidence": "0.0001%",
+        "log_score": -32.63060760498047
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "password": "NULL",
+        "confidence": "0.0001%",
+        "log_score": -16.157426834106445
+    },
+    {
+        "password": " nulla",
+        "confidence": "0.0001%",
+        "log_score": -16.93062973022461
+    },
+    {
+        "password": "I donno, I dona.",
+        "confidence": "0.0001%",
+        "log_score": -20.211721420288086
+    },
+    {
+        "password": "I donno, I donu.",
+        "confidence": "0.0001%",
+        "log_score": -20.314685821533203
+    },
+    {
+        "password": "I donno, I dons.",
+        "confidence": "0.0001%",
+        "log_score": -21.739959716796875
+    },
+    {
+        "password": "I donno, I dona!",
+        "confidence": "0.0001%",
+        "log_score": -21.82965660095215
+    },
+    {
+        "password": "I donno, I donk.",
+        "confidence": "0.0001%",
+        "log_score": -21.982059478759766
+    },
+    {
+        "password": "I donno, I donu!",
+        "confidence": "0.0001%",
+        "log_score": -22.389026641845703
+    },
+    {
+        "password": "I donno, I donr.",
+        "confidence": "0.0001%",
+        "log_score": -23.122289657592773
+    },
+    {
+        "password": "I donno, I donn.",
+        "confidence": "0.0001%",
+        "log_score": -23.425464630126953
+    },
+    {
+        "password": "I donno, I donk!",
+        "confidence": "0.0001%",
+        "log_score": -23.678722381591797
+    },
+    {
+        "password": "I donno, I dons!",
+        "confidence": "0.0001%",
+        "log_score": -23.7164306640625
+    },
+    {
+        "password": "I donno, I donn!",
+        "confidence": "0.0001%",
+        "log_score": -24.59187889099121
+    },
+    {
+        "password": "I don'f know. -1",
+        "confidence": "0.0001%",
+        "log_score": -26.516332626342773
+    },
+    {
+        "password": "I don'f know. A.",
+        "confidence": "0.0001%",
+        "log_score": -27.95425796508789
+    },
+    {
+        "password": "I don' t know!I.",
+        "confidence": "0.0001%",
+        "log_score": -31.854780197143555
+    }
+]
