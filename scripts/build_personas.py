@@ -27,7 +27,7 @@ from pathlib import Path
 
 from osint_ai_pwg.personas.schema import GroundTruth
 
-EXCLUDED = {"max", "max2", "rafiqah nailaturrahmah"}
+EXCLUDED = {"max", "max2"}
 
 TEMPLATE = """<!doctype html>
 <html lang="en">

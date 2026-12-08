@@ -13,6 +13,7 @@
     --radius:12px; --font:'Segoe UI',system-ui,sans-serif;
   }
   * { box-sizing:border-box; margin:0; padding:0; }
+  [hidden] { display:none !important; }
   body { background:var(--bg); color:var(--ink); font:14px/1.55 var(--font);
          padding-bottom:env(safe-area-inset-bottom,0px); }
   a { color:var(--accent); }
@@ -23,8 +24,7 @@
   header .wrap { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
   h1 { font-size:18px; color:var(--accent); font-weight:600; }
   .sub { color:var(--mut); font-size:13px; }
-  .demo { margin-left:auto; font-size:11px; font-weight:600; color:#ffd7a0;
-          background:#3a2a12; border:1px solid #5a4420; padding:3px 10px; border-radius:999px; }
+  .tools-row { margin-top:10px; padding-top:10px; border-top:1px dashed var(--line); }
 
   main { padding:20px 0 60px; }
   .panel { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
@@ -91,8 +91,7 @@
 <header>
   <div class="wrap">
     <h1>OSINT-AI-PWG</h1>
-    <span class="sub">collect → normalize → guess → evaluate · one target</span>
-    <span class="demo">DEMO · synthetic only</span>
+    <span class="sub">collect → normalize → guess → evaluate</span>
   </div>
 </header>
 
@@ -104,11 +103,14 @@
       <button class="primary" id="run">Run (demo)</button>
       <button class="ghost" id="runReal" hidden>Run — REAL OSINT</button>
       <button class="ghost" id="passllmLive">⚡ PassLLM live</button>
+      <button class="ghost" id="viewGraph">◈ Entity graph</button>
+      <button class="ghost" id="toolsToggle">⋯ Tools</button>
+      <span id="status" class="mut"></span>
+    </div>
+    <div class="controls tools-row" id="toolsRow" hidden>
       <button class="ghost" id="toggleAdd">＋ Add self-target</button>
       <button class="ghost" id="togglePassllm">⇪ Load PassLLM results</button>
-      <button class="ghost" id="viewGraph">◈ Entity graph</button>
       <button class="ghost" id="loadLast">↻ Last run</button>
-      <span id="status" class="mut"></span>
     </div>
   </div>
 
@@ -305,6 +307,13 @@ $('#loadLast').onclick = async () => {
   $('#status').textContent = 'loaded saved run' + (d.saved_at ? ' · ' + new Date(d.saved_at).toLocaleString() : '');
 };
 
+$('#toolsToggle').onclick = (e) => {
+  e.stopPropagation();
+  const row = $('#toolsRow');
+  row.hidden = !row.hidden;
+  $('#toolsToggle').style.borderColor = row.hidden ? '' : 'var(--accent)';
+};
+
 $('#passllmLive').onclick = () => {
   const card = $('#passllmLiveCard');
   card.hidden = !card.hidden;
@@ -428,11 +437,10 @@ async function initMode(){
   try {
     const c = await (await fetch('/api/config')).json();
     if (c.real_available) {
+      $('#run').hidden = true;
       $('#runReal').hidden = false;
-      $('.demo').textContent = 'REAL MODE · live OSINT';
-      $('.demo').style.color = '#ffb3b3';
-      $('.demo').style.background = '#3a1414';
-      $('.demo').style.borderColor = '#5a2020';
+      $('#runReal').className = 'primary';
+      $('#runReal').textContent = '▶ Run collection';
     }
   } catch(e) {}
 }
